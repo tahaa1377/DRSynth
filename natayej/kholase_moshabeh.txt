@@ -1,0 +1,21 @@
+== Main experiment, 48 instances
+stored results of OPP, LINK, PIN, GREEDY and STATIC reproduced exactly: 48 of 48
+SMT verifier agrees on every instance: True | constraint violations other than deadlines: 0 | deadline violations of DEPEND: 0
+verified, DEPEND: n 33 | exposure 879 of 954 committed = 92.1 % | outage 511 of 9240 = 5.5 % | missed 0 of 954 required = 0.0 % | correct 0 of 33
+verified, GATE: n 33 | exposure 0 of 1272 committed = 0.0 % | outage 5 of 9240 = 0.1 % | missed 35 of 954 required = 3.7 % | correct 16 of 33
+infeasible, DEPEND: n 15 | exposure 389 of 447 committed = 87.0 % | outage 240 of 4200 = 5.7 % | missed 0 of 447 required = 0.0 % | correct 0 of 15
+infeasible, GATE: n 15 | exposure 0 of 549 committed = 0.0 % | outage 83 of 4200 = 2.0 % | missed 34 of 447 required = 7.6 % | correct 0 of 15
+vectors of the exposed pairs of DEPEND, all 48 instances: {'istaa': '0 of 1268 = 0.0 %', 'aghabneshini': '1124 of 1268 = 88.6 %', 'jaygozini': '0 of 1268 = 0.0 %', 'tozi_kelid': '786 of 1268 = 62.0 %'}
+== Extended benchmark, 160 instances
+stored results of OPP, LINK, PIN, GREEDY and STATIC reproduced exactly: 160 of 160 | SMT verifier agrees on every instance: True | constraint violations other than deadlines: 0
+feasible 122, infeasible 38, required pairs 4774, all pairs 44800
+OPP: exposure 4628 of 4774 = 96.9 % [95.3, 98.4] | outage 0 of 44800 = 0.00 % [0.00, 0.00], feasible 0.00 % | correct 0 of 122
+STATIC: exposure 3936 of 4774 = 82.4 % [80.5, 84.3] | outage 2664 of 44800 = 5.95 % [4.91, 6.89], feasible 5.74 % | correct 0 of 122
+DEPEND: exposure 4336 of 4774 = 90.8 % [88.2, 93.4] | outage 2440 of 44800 = 5.45 % [4.40, 6.40], feasible 5.20 % | missed 0 of 4774 = 0.0 % [0.0, 0.0], feasible 0 of 3609 = 0.0 % | correct 0 of 122
+LINK: exposure 2411 of 4774 = 50.5 % [45.8, 55.4] | outage 2664 of 44800 = 5.95 % [4.91, 6.89], feasible 5.74 % | correct 0 of 122
+PIN: exposure 0 of 4774 = 0.0 % [0.0, 0.0] | outage 2794 of 44800 = 6.24 % [5.17, 7.21], feasible 5.78 % | correct 1 of 122
+GATE: exposure 0 of 6151 = 0.0 % [0.0, 0.0] | outage 143 of 44800 = 0.32 % [0.17, 0.47], feasible 0.01 % | missed 237 of 4774 = 5.0 % [3.6, 6.4], feasible 142 of 3609 = 3.9 % | correct 45 of 122
+GREEDY: exposure 0 of 4774 = 0.0 % [0.0, 0.0] | outage 229 of 44800 = 0.51 % [0.33, 0.69], feasible 0.08 % | correct 105 of 122
+portfolio of all seven strategies with an audit: solves 105 of 122 feasible and 0 of 38 infeasible instances
+feasible instances that no strategy solves: 17 [('AttMpls', 1), ('AttMpls', 2), ('Bellcanada', 3), ('Bellcanada', 9), ('Bics', 10), ('Cogentco', 8), ('Garr201201', 2), ('Garr201201', 4), ('Garr201201', 5), ('Garr201201', 8), ('Geant2012', 9), ('GtsCe', 5), ('Interoute', 8), ('Ion', 10), ('Surfnet', 3), ('Surfnet', 7), ('Surfnet', 9)]
+GREEDY correct but GATE not: 60 | GATE correct but GREEDY not: 0

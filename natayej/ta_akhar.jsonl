@@ -1,0 +1,15 @@
+{"topoloji": "Abilene", "bazr": 2, "vaziat": "verified", "tekrar": 7, "senario": 16, "zaman": 0.205, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Garr201201", "bazr": 1, "vaziat": "verified", "tekrar": 15, "senario": 33, "zaman": 0.447, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Garr201201", "bazr": 3, "vaziat": "infeasible", "tekrar": 4, "senario": 8, "zaman": 0.1}
+{"topoloji": "Bics", "bazr": 1, "vaziat": "infeasible", "tekrar": 3, "senario": 5, "zaman": 0.057}
+{"topoloji": "AttMpls", "bazr": 3, "vaziat": "verified", "tekrar": 19, "senario": 41, "zaman": 0.556, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Bics", "bazr": 3, "vaziat": "infeasible", "tekrar": 14, "senario": 32, "zaman": 0.497}
+{"topoloji": "Bellcanada", "bazr": 1, "vaziat": "verified", "tekrar": 21, "senario": 37, "zaman": 1.247, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Bellcanada", "bazr": 2, "vaziat": "verified", "tekrar": 24, "senario": 40, "zaman": 1.505, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Uninett2011", "bazr": 1, "vaziat": "infeasible", "tekrar": 25, "senario": 56, "zaman": 0.926}
+{"topoloji": "Uninett2011", "bazr": 3, "vaziat": "infeasible", "tekrar": 17, "senario": 40, "zaman": 0.754}
+{"topoloji": "Colt", "bazr": 3, "vaziat": "infeasible", "tekrar": 11, "senario": 29, "zaman": 0.6}
+{"topoloji": "Interoute", "bazr": 2, "vaziat": "infeasible", "tekrar": 21, "senario": 44, "zaman": 2.306}
+{"topoloji": "Deltacom", "bazr": 2, "vaziat": "infeasible", "tekrar": 11, "senario": 25, "zaman": 0.757}
+{"topoloji": "Ion", "bazr": 2, "vaziat": "infeasible", "tekrar": 20, "senario": 32, "zaman": 2.427}
+{"topoloji": "Ion", "bazr": 3, "vaziat": "infeasible", "tekrar": 30, "senario": 52, "zaman": 2.273}

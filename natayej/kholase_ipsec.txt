@@ -1,0 +1,20 @@
+Abilene seed 1: networks 20, runs 221, flow outcomes 8840, equal to the model 8840, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 0
+Garr201201 seed 2: networks 27, runs 260, flow outcomes 10400, equal to the model 10400, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 2
+AttMpls seed 1: networks 26, runs 248, flow outcomes 9920, equal to the model 9920, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 0
+Bics seed 2: networks 25, runs 234, flow outcomes 9360, equal to the model 9360, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 1
+Janetbackbone seed 1: networks 25, runs 235, flow outcomes 9400, equal to the model 9400, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 0
+Geant2012 seed 1: networks 26, runs 263, flow outcomes 10520, equal to the model 10520, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 0
+Surfnet seed 1: networks 25, runs 239, flow outcomes 9560, equal to the model 9560, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 0
+all: networks 174, runs 1700, flow outcomes 68000, equal to the model 68000, differing 0
+IKE daemons 181, IPsec links 212, IKE messages 112861, ESP packets 1246553, dropped messages with the ML-KEM exchange 2478, their largest datagram 1252 bytes
+TLS sessions of the set-ups 10122, disrupted hybrid handshakes 170
+DEPEND: attack runs 171, target exposed 171 of 171 | benign runs 0, target disconnected 0 of 0 | nominal runs 0
+DRSynth: attack runs 491, target exposed 0 of 491 | benign runs 490, target disconnected 0 of 0 | nominal runs 49
+OPP: attack runs 187, target exposed 187 of 187 | benign runs 0, target disconnected 0 of 0 | nominal runs 0
+PIN: attack runs 0, target exposed 0 of 0 | benign runs 80, target disconnected 80 of 80 | nominal runs 0
+STATIC: attack runs 160, target exposed 160 of 160 | benign runs 0, target disconnected 0 of 0 | nominal runs 0
+LINK: attack runs 72, target exposed 72 of 72 | benign runs 0, target disconnected 0 of 0 | nominal runs 0
+DRSynth: committed flows exposed in any run 0, flows disconnected in nominal or benign runs 0
+negative test: pinned channels that refuse a classical offer 318 of 318, unpinned capable channels that accept it 999 of 999
+ClientHello bytes: hybrid [1409, 1419], classical [233]
+versions: [('OpenSSL 3.5.7 9 Jun 2026', '3.15.0b4'), ('strongSwan 6.2.0',)]

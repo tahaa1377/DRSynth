@@ -1,0 +1,414 @@
+{
+"topoloji": "Dfn",
+"eslah": [],
+"gereh": [
+{
+"nam": "HAN",
+"lon": 9.73322,
+"lat": 52.37052,
+"jamiat": 515140,
+"shahr": "Hannover",
+"keshvar": "DE"
+},
+{
+"nam": "FRA",
+"lon": 8.68333,
+"lat": 50.11667,
+"jamiat": 650000,
+"shahr": "Frankfurt am Main",
+"keshvar": "DE"
+},
+{
+"nam": "POT",
+"lon": 13.06566,
+"lat": 52.39886,
+"jamiat": 184754,
+"shahr": "Potsdam",
+"keshvar": "DE"
+},
+{
+"nam": "ERL",
+"lon": 11.00389,
+"lat": 49.58972,
+"jamiat": 515543,
+"shahr": "Nuremberg",
+"keshvar": "DE"
+},
+{
+"nam": "BAY",
+"lon": 11.57833,
+"lat": 49.94806,
+"jamiat": 72940,
+"shahr": "Bayreuth",
+"keshvar": "DE"
+},
+{
+"nam": "FFO",
+"lon": 14.55062,
+"lat": 52.34714,
+"jamiat": 57107,
+"shahr": "Frankfurt (Oder)",
+"keshvar": "DE"
+},
+{
+"nam": "ZIB",
+"lon": 13.41053,
+"lat": 52.52437,
+"jamiat": 3426354,
+"shahr": "Berlin",
+"keshvar": "DE"
+},
+{
+"nam": "ZEU",
+"lon": 13.61667,
+"lat": 52.36667,
+"jamiat": 3426354,
+"shahr": "Berlin",
+"keshvar": "DE"
+},
+{
+"nam": "TUB",
+"lon": 13.41053,
+"lat": 52.52437,
+"jamiat": 3426354,
+"shahr": "Berlin",
+"keshvar": "DE"
+},
+{
+"nam": "HUB",
+"lon": 13.41053,
+"lat": 52.52437,
+"jamiat": 3426354,
+"shahr": "Berlin",
+"keshvar": "DE"
+},
+{
+"nam": "ADH",
+"lon": 13.41053,
+"lat": 52.52437,
+"jamiat": 3426354,
+"shahr": "Berlin",
+"keshvar": "DE"
+},
+{
+"nam": "DRE",
+"lon": 13.73832,
+"lat": 51.05089,
+"jamiat": 564904,
+"shahr": "Dresden",
+"keshvar": "DE"
+},
+{
+"nam": "CHE",
+"lon": 12.91667,
+"lat": 50.83333,
+"jamiat": 247220,
+"shahr": "Chemnitz",
+"keshvar": "DE"
+},
+{
+"nam": "LEI",
+"lon": 12.37129,
+"lat": 51.33962,
+"jamiat": 504971,
+"shahr": "Leipzig",
+"keshvar": "DE"
+},
+{
+"nam": "JEN",
+"lon": 11.58333,
+"lat": 50.93333,
+"jamiat": 104712,
+"shahr": "Jena",
+"keshvar": "DE"
+},
+{
+"nam": "ILM",
+"lon": 10.9,
+"lat": 50.68333,
+"jamiat": 43509,
+"shahr": "Suhl",
+"keshvar": "DE"
+},
+{
+"nam": "GSI",
+"lon": 8.64944,
+"lat": 49.87056,
+"jamiat": 167029,
+"shahr": "Darmstadt",
+"keshvar": "DE"
+},
+{
+"nam": "HEI",
+"lon": 8.69079,
+"lat": 49.40768,
+"jamiat": 307960,
+"shahr": "Mannheim",
+"keshvar": "DE"
+},
+{
+"nam": "FZK",
+"lon": 8.38583,
+"lat": 49.00472,
+"jamiat": 283799,
+"shahr": "Karlsruhe",
+"keshvar": "DE"
+},
+{
+"nam": "STU",
+"lon": 9.17702,
+"lat": 48.78232,
+"jamiat": 612663,
+"shahr": "Stuttgart",
+"keshvar": "DE"
+},
+{
+"nam": "GAR",
+"lon": 11.65,
+"lat": 48.25,
+"jamiat": 1505005,
+"shahr": "Munich",
+"keshvar": "DE"
+},
+{
+"nam": "AUG",
+"lon": 10.88333,
+"lat": 48.36667,
+"jamiat": 301105,
+"shahr": "Augsburg",
+"keshvar": "DE"
+},
+{
+"nam": "REG",
+"lon": 12.09556,
+"lat": 49.015,
+"jamiat": 151389,
+"shahr": "Regensburg",
+"keshvar": "DE"
+},
+{
+"nam": "FHM",
+"lon": 11.57549,
+"lat": 48.13743,
+"jamiat": 1505005,
+"shahr": "Munich",
+"keshvar": "DE"
+},
+{
+"nam": "WUE",
+"lon": 9.93611,
+"lat": 49.78778,
+"jamiat": 133731,
+"shahr": "Würzburg",
+"keshvar": "DE"
+},
+{
+"nam": "AAC",
+"lon": 6.08342,
+"lat": 50.77664,
+"jamiat": 265208,
+"shahr": "Aachen",
+"keshvar": "DE"
+},
+{
+"nam": "FZJ",
+"lon": 6.36667,
+"lat": 50.93333,
+"jamiat": 93440,
+"shahr": "Düren",
+"keshvar": "DE"
+},
+{
+"nam": "DUI",
+"lon": 7.01667,
+"lat": 51.45,
+"jamiat": 593085,
+"shahr": "Essen",
+"keshvar": "DE"
+},
+{
+"nam": "BOC",
+"lon": 7.21667,
+"lat": 51.48333,
+"jamiat": 593085,
+"shahr": "Essen",
+"keshvar": "DE"
+},
+{
+"nam": "DOR",
+"lon": 7.45,
+"lat": 51.51667,
+"jamiat": 588462,
+"shahr": "Dortmund",
+"keshvar": "DE"
+},
+{
+"nam": "WUP",
+"lon": 7.18333,
+"lat": 51.26667,
+"jamiat": 593085,
+"shahr": "Essen",
+"keshvar": "DE"
+},
+{
+"nam": "BIR",
+"lon": 6.95,
+"lat": 50.93333,
+"jamiat": 1024621,
+"shahr": "Köln",
+"keshvar": "DE"
+},
+{
+"nam": "BON",
+"lon": 7.1,
+"lat": 50.73333,
+"jamiat": 1024621,
+"shahr": "Köln",
+"keshvar": "DE"
+},
+{
+"nam": "MAR",
+"lon": 8.76667,
+"lat": 50.81667,
+"jamiat": 78895,
+"shahr": "Marburg an der Lahn",
+"keshvar": "DE"
+},
+{
+"nam": "GIE",
+"lon": 8.65,
+"lat": 50.58333,
+"jamiat": 89179,
+"shahr": "Gießen",
+"keshvar": "DE"
+},
+{
+"nam": "KAS",
+"lon": 9.5,
+"lat": 51.31667,
+"jamiat": 197230,
+"shahr": "Kassel",
+"keshvar": "DE"
+},
+{
+"nam": "PAD",
+"lon": 8.75439,
+"lat": 51.71905,
+"jamiat": 142161,
+"shahr": "Paderborn",
+"keshvar": "DE"
+},
+{
+"nam": "EWE",
+"lon": 8.2,
+"lat": 53.16667,
+"jamiat": 159218,
+"shahr": "Oldenburg",
+"keshvar": "DE"
+},
+{
+"nam": "GOE",
+"lon": 9.93333,
+"lat": 51.53333,
+"jamiat": 122149,
+"shahr": "Göttingen",
+"keshvar": "DE"
+},
+{
+"nam": "BRE",
+"lon": 8.80777,
+"lat": 53.07516,
+"jamiat": 546501,
+"shahr": "Bremen",
+"keshvar": "DE"
+},
+{
+"nam": "HAM",
+"lon": 10.0,
+"lat": 53.55,
+"jamiat": 1973896,
+"shahr": "Hamburg",
+"keshvar": "DE"
+},
+{
+"nam": "DES",
+"lon": 10.0,
+"lat": 53.55,
+"jamiat": 1973896,
+"shahr": "Hamburg",
+"keshvar": "DE"
+},
+{
+"nam": "ROS",
+"lon": 12.14049,
+"lat": 54.0887,
+"jamiat": 198293,
+"shahr": "Rostock",
+"keshvar": "DE"
+},
+{
+"nam": "KIE",
+"lon": 10.13489,
+"lat": 54.32133,
+"jamiat": 252668,
+"shahr": "Kiel",
+"keshvar": "DE"
+},
+{
+"nam": "BRA",
+"lon": 10.53333,
+"lat": 52.26667,
+"jamiat": 244715,
+"shahr": "Braunschweig",
+"keshvar": "DE"
+},
+{
+"nam": "MAG",
+"lon": 11.66667,
+"lat": 52.16667,
+"jamiat": 244329,
+"shahr": "Magdeburg",
+"keshvar": "DE"
+},
+{
+"nam": "GRE",
+"lon": 13.38333,
+"lat": 54.1,
+"jamiat": 52731,
+"shahr": "Universitäts- und Hansestadt Greifswald",
+"keshvar": "DE"
+},
+{
+"nam": "KAI",
+"lon": 7.75,
+"lat": 49.45,
+"jamiat": 98732,
+"shahr": "Kaiserslautern",
+"keshvar": "DE"
+},
+{
+"nam": "SAA",
+"lon": 7.0,
+"lat": 49.23333,
+"jamiat": 182971,
+"shahr": "Saarbrücken",
+"keshvar": "DE"
+},
+{
+"nam": "MUE",
+"lon": 7.62571,
+"lat": 51.96236,
+"jamiat": 308258,
+"shahr": "Münster",
+"keshvar": "DE"
+},
+{
+"nam": "BIE",
+"lon": 8.53333,
+"lat": 52.03333,
+"jamiat": 331906,
+"shahr": "Bielefeld",
+"keshvar": "DE"
+}
+]
+}

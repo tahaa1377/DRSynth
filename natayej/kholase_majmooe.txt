@@ -1,0 +1,10 @@
+instances 160, plans 1242, kill sets 1464083, longest candidate path 39 links, at most 8 candidate paths
+largest kill set 39 events, 47 with redundant events, largest share of the bound 0.667, same verdicts with and without redundant events True
+OPP: plans 160, R1 sets 3363 mean 2.12 largest 14 raw 14 share 0.483, R2 sets 186599 mean 7.06 largest 39 raw 39 share 0.494
+DEPEND: plans 160, R1 sets 4395 mean 1.8 largest 14 raw 14 share 0.483, R2 sets 185829 mean 7.02 largest 39 raw 39 share 0.494
+STATIC: plans 160, R1 sets 3860 mean 1.79 largest 14 raw 14 share 0.483, R2 sets 184393 mean 7.03 largest 39 raw 39 share 0.494
+LINK: plans 160, R1 sets 3860 mean 1.79 largest 14 raw 15 share 0.483, R2 sets 184393 mean 7.03 largest 39 raw 47 share 0.494
+PIN: plans 160, R1 sets 3860 mean 1.81 largest 14 raw 15 share 0.667, R2 sets 184393 mean 7.1 largest 39 raw 47 share 0.667
+GATE: plans 160, R1 sets 3625 mean 2.17 largest 14 raw 15 share 0.667, R2 sets 185612 mean 7.13 largest 39 raw 43 share 0.667
+GREEDY: plans 160, R1 sets 3288 mean 2.15 largest 14 raw 15 share 0.667, R2 sets 186278 mean 7.13 largest 39 raw 43 share 0.667
+DRSynth: plans 122, R1 sets 1904 mean 2.31 largest 14 raw 15 share 0.667, R2 sets 138431 mean 7.14 largest 39 raw 42 share 0.667

@@ -1,0 +1,2 @@
+vaghei: 1600 sensitive flows, switches on the shortest pair of link-disjoint paths without legacy devices: mean 12.1, largest 57
+vaghei_se_barabar: 1600 sensitive flows, switches on the shortest pair of link-disjoint paths without legacy devices: mean 9.9, largest 46

@@ -1,0 +1,94 @@
+{
+"topoloji": "Abilene",
+"eslah": [],
+"gereh": [
+{
+"nam": "Seattle",
+"lon": -122.33207,
+"lat": 47.60621,
+"jamiat": 780995,
+"shahr": "Seattle",
+"keshvar": "US"
+},
+{
+"nam": "Sunnyvale",
+"lon": -122.03635,
+"lat": 37.36883,
+"jamiat": 997368,
+"shahr": "San Jose",
+"keshvar": "US"
+},
+{
+"nam": "Los Angeles",
+"lon": -118.24368,
+"lat": 34.05223,
+"jamiat": 3820914,
+"shahr": "Los Angeles",
+"keshvar": "US"
+},
+{
+"nam": "Denver",
+"lon": -104.9847,
+"lat": 39.73915,
+"jamiat": 729019,
+"shahr": "Denver",
+"keshvar": "US"
+},
+{
+"nam": "Kansas City",
+"lon": -94.62746,
+"lat": 39.11417,
+"jamiat": 475378,
+"shahr": "Kansas City",
+"keshvar": "US"
+},
+{
+"nam": "Houston",
+"lon": -95.36327,
+"lat": 29.76328,
+"jamiat": 2314157,
+"shahr": "Houston",
+"keshvar": "US"
+},
+{
+"nam": "Atlanta",
+"lon": -84.38798,
+"lat": 33.749,
+"jamiat": 510823,
+"shahr": "Atlanta",
+"keshvar": "US"
+},
+{
+"nam": "Indianapolis",
+"lon": -86.15804,
+"lat": 39.76838,
+"jamiat": 887642,
+"shahr": "Indianapolis",
+"keshvar": "US"
+},
+{
+"nam": "Chicago",
+"lon": -87.65005,
+"lat": 41.85003,
+"jamiat": 2664452,
+"shahr": "Chicago",
+"keshvar": "US"
+},
+{
+"nam": "Washington DC",
+"lon": -77.03637,
+"lat": 38.89511,
+"jamiat": 689545,
+"shahr": "Washington",
+"keshvar": "US"
+},
+{
+"nam": "New York",
+"lon": -74.00597,
+"lat": 40.71427,
+"jamiat": 8804190,
+"shahr": "New York City",
+"keshvar": "US"
+}
+]
+}

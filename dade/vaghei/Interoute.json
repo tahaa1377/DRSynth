@@ -1,0 +1,859 @@
+{
+"topoloji": "Interoute",
+"eslah": [
+[
+64,
+"az_nam"
+],
+[
+80,
+"az_nam"
+],
+[
+8,
+"miangin_hamsaye"
+],
+[
+94,
+"miangin_hamsaye"
+],
+[
+95,
+"miangin_hamsaye"
+],
+[
+96,
+"miangin_hamsaye"
+],
+[
+97,
+"miangin_hamsaye"
+],
+[
+100,
+"miangin_hamsaye"
+],
+[
+101,
+"miangin_hamsaye"
+]
+],
+"gereh": [
+{
+"nam": "Essen",
+"lon": 7.01667,
+"lat": 51.45,
+"jamiat": 593085,
+"shahr": "Essen",
+"keshvar": "DE"
+},
+{
+"nam": "Dortmund",
+"lon": 7.45,
+"lat": 51.51667,
+"jamiat": 588462,
+"shahr": "Dortmund",
+"keshvar": "DE"
+},
+{
+"nam": "Utrecht",
+"lon": 5.12222,
+"lat": 52.09083,
+"jamiat": 376435,
+"shahr": "Utrecht",
+"keshvar": "NL"
+},
+{
+"nam": "Rotterdam",
+"lon": 4.47917,
+"lat": 51.9225,
+"jamiat": 868135,
+"shahr": "Rotterdam",
+"keshvar": "NL"
+},
+{
+"nam": "Antwerp",
+"lon": 4.41667,
+"lat": 51.21667,
+"jamiat": 529247,
+"shahr": "Antwerp",
+"keshvar": "BE"
+},
+{
+"nam": "Ghent",
+"lon": 3.71667,
+"lat": 51.05,
+"jamiat": 265086,
+"shahr": "Gent",
+"keshvar": "BE"
+},
+{
+"nam": "Bruges",
+"lon": 3.22424,
+"lat": 51.20892,
+"jamiat": 118509,
+"shahr": "Brugge",
+"keshvar": "BE"
+},
+{
+"nam": "Zandvort",
+"lon": 4.53409,
+"lat": 52.37487,
+"jamiat": 741636,
+"shahr": "Amsterdam",
+"keshvar": "NL"
+},
+{
+"nam": "Washington DC",
+"lon": -0.13291,
+"lat": 52.29375,
+"jamiat": 145674,
+"shahr": "Cambridge",
+"keshvar": "GB"
+},
+{
+"nam": "New York",
+"lon": -0.14008,
+"lat": 53.07897,
+"jamiat": 45339,
+"shahr": "Boston",
+"keshvar": "GB"
+},
+{
+"nam": "Slough",
+"lon": -0.58333,
+"lat": 51.5,
+"jamiat": 329100,
+"shahr": "Brent",
+"keshvar": "GB"
+},
+{
+"nam": "Calais",
+"lon": 1.85205,
+"lat": 50.9581,
+"jamiat": 74433,
+"shahr": "Calais",
+"keshvar": "FR"
+},
+{
+"nam": "Liege",
+"lon": 5.57178,
+"lat": 50.64119,
+"jamiat": 195278,
+"shahr": "Liège",
+"keshvar": "BE"
+},
+{
+"nam": "Karlsruhe",
+"lon": 8.38583,
+"lat": 49.00472,
+"jamiat": 283799,
+"shahr": "Karlsruhe",
+"keshvar": "DE"
+},
+{
+"nam": "Strasbourg",
+"lon": 7.75,
+"lat": 48.58333,
+"jamiat": 274845,
+"shahr": "Strasbourg",
+"keshvar": "FR"
+},
+{
+"nam": "Nancy",
+"lon": 6.2,
+"lat": 48.68333,
+"jamiat": 105058,
+"shahr": "Nancy",
+"keshvar": "FR"
+},
+{
+"nam": "Basle",
+"lon": 7.6,
+"lat": 47.56667,
+"jamiat": 177595,
+"shahr": "Basel",
+"keshvar": "CH"
+},
+{
+"nam": "Berne",
+"lon": 7.44744,
+"lat": 46.94809,
+"jamiat": 121631,
+"shahr": "Bern",
+"keshvar": "CH"
+},
+{
+"nam": "Lausanne",
+"lon": 6.63282,
+"lat": 46.516,
+"jamiat": 139111,
+"shahr": "Lausanne",
+"keshvar": "CH"
+},
+{
+"nam": "Poltiers",
+"lon": 0.33333,
+"lat": 46.58333,
+"jamiat": 85960,
+"shahr": "Poitiers",
+"keshvar": "FR"
+},
+{
+"nam": "Bilbao",
+"lon": -2.92528,
+"lat": 43.26271,
+"jamiat": 347342,
+"shahr": "Bilbao",
+"keshvar": "ES"
+},
+{
+"nam": "Seville",
+"lon": -5.98694,
+"lat": 37.37722,
+"jamiat": 686741,
+"shahr": "Sevilla",
+"keshvar": "ES"
+},
+{
+"nam": "Valencia",
+"lon": -0.37739,
+"lat": 39.46975,
+"jamiat": 824340,
+"shahr": "Valencia",
+"keshvar": "ES"
+},
+{
+"nam": "Toulouse",
+"lon": 1.44367,
+"lat": 43.60426,
+"jamiat": 511684,
+"shahr": "Toulouse",
+"keshvar": "FR"
+},
+{
+"nam": "Nice",
+"lon": 7.26608,
+"lat": 43.70313,
+"jamiat": 342669,
+"shahr": "Nice",
+"keshvar": "FR"
+},
+{
+"nam": "Olbia",
+"lon": 9.48563,
+"lat": 40.92137,
+"jamiat": 60345,
+"shahr": "Olbia",
+"keshvar": "IT"
+},
+{
+"nam": "Cagliari",
+"lon": 9.13462,
+"lat": 39.20738,
+"jamiat": 149257,
+"shahr": "Cagliari",
+"keshvar": "IT"
+},
+{
+"nam": "Mazara del Vallo",
+"lon": 12.58804,
+"lat": 37.66414,
+"jamiat": 77915,
+"shahr": "Marsala",
+"keshvar": "IT"
+},
+{
+"nam": "Naples",
+"lon": 14.25,
+"lat": 40.83333,
+"jamiat": 909048,
+"shahr": "Naples",
+"keshvar": "IT"
+},
+{
+"nam": "Pisa",
+"lon": 10.39659,
+"lat": 43.71553,
+"jamiat": 157017,
+"shahr": "Livorno",
+"keshvar": "IT"
+},
+{
+"nam": "Florence",
+"lon": 11.25,
+"lat": 43.76667,
+"jamiat": 367150,
+"shahr": "Florence",
+"keshvar": "IT"
+},
+{
+"nam": "Udine",
+"lon": 13.24222,
+"lat": 46.06194,
+"jamiat": 100170,
+"shahr": "Udine",
+"keshvar": "IT"
+},
+{
+"nam": "Graz",
+"lon": 15.45,
+"lat": 47.06667,
+"jamiat": 303270,
+"shahr": "Graz",
+"keshvar": "AT"
+},
+{
+"nam": "Salzburg",
+"lon": 13.04399,
+"lat": 47.79941,
+"jamiat": 157245,
+"shahr": "Salzburg",
+"keshvar": "AT"
+},
+{
+"nam": "Nuremberg",
+"lon": 11.06833,
+"lat": 49.44778,
+"jamiat": 515543,
+"shahr": "Nuremberg",
+"keshvar": "DE"
+},
+{
+"nam": "Leipzig",
+"lon": 12.37129,
+"lat": 51.33962,
+"jamiat": 504971,
+"shahr": "Leipzig",
+"keshvar": "DE"
+},
+{
+"nam": "Dresden",
+"lon": 13.73832,
+"lat": 51.05089,
+"jamiat": 564904,
+"shahr": "Dresden",
+"keshvar": "DE"
+},
+{
+"nam": "Bremen",
+"lon": 8.80777,
+"lat": 53.07516,
+"jamiat": 546501,
+"shahr": "Bremen",
+"keshvar": "DE"
+},
+{
+"nam": "Poznan",
+"lon": 16.96667,
+"lat": 52.41667,
+"jamiat": 536151,
+"shahr": "Poznań",
+"keshvar": "PL"
+},
+{
+"nam": "Warsaw",
+"lon": 21.01178,
+"lat": 52.22977,
+"jamiat": 1702139,
+"shahr": "Warsaw",
+"keshvar": "PL"
+},
+{
+"nam": "Prague",
+"lon": 14.42076,
+"lat": 50.08804,
+"jamiat": 1165581,
+"shahr": "Prague",
+"keshvar": "CZ"
+},
+{
+"nam": "Krakow",
+"lon": 19.91667,
+"lat": 50.08333,
+"jamiat": 816614,
+"shahr": "Kraków",
+"keshvar": "PL"
+},
+{
+"nam": "Szolnok",
+"lon": 20.2,
+"lat": 47.18333,
+"jamiat": 71285,
+"shahr": "Szolnok",
+"keshvar": "HU"
+},
+{
+"nam": "Szeged",
+"lon": 20.14824,
+"lat": 46.253,
+"jamiat": 160766,
+"shahr": "Szeged",
+"keshvar": "HU"
+},
+{
+"nam": "Ruse",
+"lon": 25.97083,
+"lat": 43.85639,
+"jamiat": 121168,
+"shahr": "Ruse",
+"keshvar": "BG"
+},
+{
+"nam": "Thessalonika",
+"lon": 22.94389,
+"lat": 40.64028,
+"jamiat": 317778,
+"shahr": "Thessaloníki",
+"keshvar": "GR"
+},
+{
+"nam": "Pescara",
+"lon": 14.21021,
+"lat": 42.46024,
+"jamiat": 119554,
+"shahr": "Pescara",
+"keshvar": "IT"
+},
+{
+"nam": "Bari",
+"lon": 16.85118,
+"lat": 41.11773,
+"jamiat": 316491,
+"shahr": "Bari",
+"keshvar": "IT"
+},
+{
+"nam": "Veliko Turnovo",
+"lon": 25.62904,
+"lat": 43.08124,
+"jamiat": 59166,
+"shahr": "Veliko Tŭrnovo",
+"keshvar": "BG"
+},
+{
+"nam": "Plovdiv",
+"lon": 24.75,
+"lat": 42.15,
+"jamiat": 329489,
+"shahr": "Plovdiv",
+"keshvar": "BG"
+},
+{
+"nam": "Varna",
+"lon": 27.91667,
+"lat": 43.21667,
+"jamiat": 318737,
+"shahr": "Varna",
+"keshvar": "BG"
+},
+{
+"nam": "Haskovo",
+"lon": 25.56944,
+"lat": 41.94028,
+"jamiat": 64564,
+"shahr": "Haskovo",
+"keshvar": "BG"
+},
+{
+"nam": "Madrid",
+"lon": -3.70256,
+"lat": 40.4165,
+"jamiat": 3255944,
+"shahr": "Madrid",
+"keshvar": "ES"
+},
+{
+"nam": "Geneva",
+"lon": 6.14569,
+"lat": 46.20222,
+"jamiat": 201741,
+"shahr": "Geneva",
+"keshvar": "CH"
+},
+{
+"nam": "Bratislava",
+"lon": 17.10674,
+"lat": 48.14816,
+"jamiat": 423737,
+"shahr": "Bratislava",
+"keshvar": "SK"
+},
+{
+"nam": "Hannover",
+"lon": 9.73322,
+"lat": 52.37052,
+"jamiat": 515140,
+"shahr": "Hannover",
+"keshvar": "DE"
+},
+{
+"nam": "Lille",
+"lon": 3.06667,
+"lat": 50.63333,
+"jamiat": 238695,
+"shahr": "Lille",
+"keshvar": "FR"
+},
+{
+"nam": "Luxembourg",
+"lon": 6.13,
+"lat": 49.61167,
+"jamiat": 76684,
+"shahr": "Luxembourg",
+"keshvar": "LU"
+},
+{
+"nam": "Bonn",
+"lon": 7.1,
+"lat": 50.73333,
+"jamiat": 1024621,
+"shahr": "Köln",
+"keshvar": "DE"
+},
+{
+"nam": "Cologne",
+"lon": 6.95,
+"lat": 50.93333,
+"jamiat": 1024621,
+"shahr": "Köln",
+"keshvar": "DE"
+},
+{
+"nam": "Brno",
+"lon": 16.60796,
+"lat": 49.19522,
+"jamiat": 379466,
+"shahr": "Brno",
+"keshvar": "CZ"
+},
+{
+"nam": "Stockholm",
+"lon": 18.0649,
+"lat": 59.33258,
+"jamiat": 1515017,
+"shahr": "Stockholm",
+"keshvar": "SE"
+},
+{
+"nam": "Timisoara",
+"lon": 21.22722,
+"lat": 45.74944,
+"jamiat": 250849,
+"shahr": "Timişoara",
+"keshvar": "RO"
+},
+{
+"nam": "Bucharest",
+"lon": 26.10626,
+"lat": 44.43225,
+"jamiat": 1877155,
+"shahr": "Bucharest",
+"keshvar": "RO"
+},
+{
+"nam": "Edirne",
+"lon": 26.55597,
+"lat": 41.67719,
+"jamiat": 180002,
+"shahr": "Edirne",
+"keshvar": "TR"
+},
+{
+"nam": "Sofia",
+"lon": 23.32415,
+"lat": 42.69751,
+"jamiat": 1152556,
+"shahr": "Sofia",
+"keshvar": "BG"
+},
+{
+"nam": "Bologna",
+"lon": 11.33875,
+"lat": 44.49381,
+"jamiat": 394843,
+"shahr": "Bologna",
+"keshvar": "IT"
+},
+{
+"nam": "Venice",
+"lon": 12.32667,
+"lat": 45.43861,
+"jamiat": 147662,
+"shahr": "Mestre",
+"keshvar": "IT"
+},
+{
+"nam": "Turin",
+"lon": 7.68682,
+"lat": 45.07049,
+"jamiat": 847287,
+"shahr": "Turin",
+"keshvar": "IT"
+},
+{
+"nam": "Genoa",
+"lon": 8.93386,
+"lat": 44.40632,
+"jamiat": 580097,
+"shahr": "Genoa",
+"keshvar": "IT"
+},
+{
+"nam": "Lyon",
+"lon": 4.85,
+"lat": 45.75,
+"jamiat": 520774,
+"shahr": "Lyon",
+"keshvar": "FR"
+},
+{
+"nam": "Marseille",
+"lon": 5.38107,
+"lat": 43.29695,
+"jamiat": 877215,
+"shahr": "Marseille",
+"keshvar": "FR"
+},
+{
+"nam": "Narborne",
+"lon": 3.0,
+"lat": 43.18333,
+"jamiat": 74081,
+"shahr": "Béziers",
+"keshvar": "FR"
+},
+{
+"nam": "Bordeaux",
+"lon": -0.56667,
+"lat": 44.83333,
+"jamiat": 265328,
+"shahr": "Bordeaux",
+"keshvar": "FR"
+},
+{
+"nam": "Zurich",
+"lon": 8.55,
+"lat": 47.36667,
+"jamiat": 415367,
+"shahr": "Zürich",
+"keshvar": "CH"
+},
+{
+"nam": "Copenhagen",
+"lon": 12.56553,
+"lat": 55.67594,
+"jamiat": 1153615,
+"shahr": "Copenhagen",
+"keshvar": "DK"
+},
+{
+"nam": "Gotenburg",
+"lon": 11.96679,
+"lat": 57.70716,
+"jamiat": 608462,
+"shahr": "Gothenburg",
+"keshvar": "SE"
+},
+{
+"nam": "Oslo",
+"lon": 10.74609,
+"lat": 59.91273,
+"jamiat": 1082575,
+"shahr": "Oslo",
+"keshvar": "NO"
+},
+{
+"nam": "Helsinki",
+"lon": 24.93545,
+"lat": 60.16952,
+"jamiat": 658864,
+"shahr": "Helsinki",
+"keshvar": "FI"
+},
+{
+"nam": "Moscow",
+"lon": 37.61556,
+"lat": 55.75222,
+"jamiat": 10381222,
+"shahr": "Moscow",
+"keshvar": "RU"
+},
+{
+"nam": "Dubai",
+"lon": 55.30927,
+"lat": 25.07725,
+"jamiat": 3790000,
+"shahr": "Dubai",
+"keshvar": "AE"
+},
+{
+"nam": "Paris",
+"lon": 2.3488,
+"lat": 48.85341,
+"jamiat": 2138551,
+"shahr": "Paris",
+"keshvar": "FR"
+},
+{
+"nam": "Brussels",
+"lon": 4.34878,
+"lat": 50.85045,
+"jamiat": 1019022,
+"shahr": "Brussels",
+"keshvar": "BE"
+},
+{
+"nam": "London",
+"lon": -0.12574,
+"lat": 51.50853,
+"jamiat": 8961989,
+"shahr": "London",
+"keshvar": "GB"
+},
+{
+"nam": "Amsterdam",
+"lon": 4.88969,
+"lat": 52.37403,
+"jamiat": 741636,
+"shahr": "Amsterdam",
+"keshvar": "NL"
+},
+{
+"nam": "Stuttgart",
+"lon": 9.17702,
+"lat": 48.78232,
+"jamiat": 612663,
+"shahr": "Stuttgart",
+"keshvar": "DE"
+},
+{
+"nam": "Munich",
+"lon": 11.57549,
+"lat": 48.13743,
+"jamiat": 1505005,
+"shahr": "Munich",
+"keshvar": "DE"
+},
+{
+"nam": "Frankfurt",
+"lon": 8.68333,
+"lat": 50.11667,
+"jamiat": 650000,
+"shahr": "Frankfurt am Main",
+"keshvar": "DE"
+},
+{
+"nam": "Dusseldorf",
+"lon": 6.77616,
+"lat": 51.22172,
+"jamiat": 618685,
+"shahr": "Düsseldorf",
+"keshvar": "DE"
+},
+{
+"nam": "Hamburg",
+"lon": 10.0,
+"lat": 53.55,
+"jamiat": 1973896,
+"shahr": "Hamburg",
+"keshvar": "DE"
+},
+{
+"nam": "Budapest",
+"lon": 19.03991,
+"lat": 47.49801,
+"jamiat": 1741041,
+"shahr": "Budapest",
+"keshvar": "HU"
+},
+{
+"nam": "Vienna",
+"lon": 16.37208,
+"lat": 48.20849,
+"jamiat": 1691468,
+"shahr": "Vienna",
+"keshvar": "AT"
+},
+{
+"nam": "Milan",
+"lon": 9.18951,
+"lat": 45.46427,
+"jamiat": 1371498,
+"shahr": "Milan",
+"keshvar": "IT"
+},
+{
+"nam": "Berlin",
+"lon": 13.41053,
+"lat": 52.52437,
+"jamiat": 3426354,
+"shahr": "Berlin",
+"keshvar": "DE"
+},
+{
+"nam": "",
+"lon": 11.903093333333333,
+"lat": 53.52361,
+"jamiat": 19161,
+"shahr": "Parchim",
+"keshvar": "DE"
+},
+{
+"nam": "",
+"lon": 2.5441966666666667,
+"lat": 51.69744,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "BE"
+},
+{
+"nam": "",
+"lon": 13.41902,
+"lat": 39.248734999999996,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "IT"
+},
+{
+"nam": "",
+"lon": 0.3809933333333333,
+"lat": 51.322210000000005,
+"jamiat": 228000,
+"shahr": "Bexley",
+"keshvar": "GB"
+},
+{
+"nam": "Rome",
+"lon": 12.4839,
+"lat": 41.89474,
+"jamiat": 2318895,
+"shahr": "Rome",
+"keshvar": "IT"
+},
+{
+"nam": "Barcelona",
+"lon": 2.15899,
+"lat": 41.38879,
+"jamiat": 1686208,
+"shahr": "Barcelona",
+"keshvar": "ES"
+},
+{
+"nam": "",
+"lon": -3.182165,
+"lat": 38.423485,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "ES"
+},
+{
+"nam": "",
+"lon": 22.1515,
+"lat": 45.95619333333334,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "RO"
+}
+]
+}

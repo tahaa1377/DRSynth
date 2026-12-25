@@ -1,0 +1,462 @@
+{
+"topoloji": "Uninett2011",
+"eslah": [],
+"gereh": [
+{
+"nam": "NTNU Hovedbygget",
+"lon": 10.39506,
+"lat": 63.43049,
+"jamiat": 216518,
+"shahr": "Trondheim",
+"keshvar": "NO"
+},
+{
+"nam": "NTNU Realfagbygget",
+"lon": 10.39506,
+"lat": 63.43049,
+"jamiat": 216518,
+"shahr": "Trondheim",
+"keshvar": "NO"
+},
+{
+"nam": "UNINETT Teknobyen",
+"lon": 10.39506,
+"lat": 63.43049,
+"jamiat": 216518,
+"shahr": "Trondheim",
+"keshvar": "NO"
+},
+{
+"nam": "HH Tynset",
+"lon": 10.78241,
+"lat": 62.27594,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "HH Evenstad",
+"lon": 11.11667,
+"lat": 64.86667,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "HH Rena",
+"lon": 11.36409,
+"lat": 61.13484,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "HH Elverum",
+"lon": 11.56231,
+"lat": 60.88191,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "HH Kongsvinger",
+"lon": 11.99772,
+"lat": 60.19049,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "HH Hamar",
+"lon": 11.06798,
+"lat": 60.7945,
+"jamiat": 29479,
+"shahr": "Hamar",
+"keshvar": "NO"
+},
+{
+"nam": "HiL Lillehammer",
+"lon": 10.46628,
+"lat": 61.11514,
+"jamiat": 29011,
+"shahr": "Lillehammer",
+"keshvar": "NO"
+},
+{
+"nam": "HiG Gjovik",
+"lon": 10.69155,
+"lat": 60.79574,
+"jamiat": 29479,
+"shahr": "Hamar",
+"keshvar": "NO"
+},
+{
+"nam": "UiO St Olavsplass 5",
+"lon": 10.74609,
+"lat": 59.91273,
+"jamiat": 1082575,
+"shahr": "Oslo",
+"keshvar": "NO"
+},
+{
+"nam": "UiO",
+"lon": 10.74609,
+"lat": 59.91273,
+"jamiat": 1082575,
+"shahr": "Oslo",
+"keshvar": "NO"
+},
+{
+"nam": "UiO",
+"lon": 10.74609,
+"lat": 59.91273,
+"jamiat": 1082575,
+"shahr": "Oslo",
+"keshvar": "NO"
+},
+{
+"nam": "UNIK Kjeller",
+"lon": 11.03333,
+"lat": 59.98333,
+"jamiat": 1082575,
+"shahr": "Oslo",
+"keshvar": "NO"
+},
+{
+"nam": "HiBu Honefoss",
+"lon": 10.25647,
+"lat": 60.16804,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "HiBU Kongsberg",
+"lon": 9.65017,
+"lat": 59.66858,
+"jamiat": 17667,
+"shahr": "Kongsberg",
+"keshvar": "NO"
+},
+{
+"nam": "HiBU Drammen",
+"lon": 10.20449,
+"lat": 59.74389,
+"jamiat": 106013,
+"shahr": "Drammen",
+"keshvar": "NO"
+},
+{
+"nam": "HVE Borre",
+"lon": 10.43,
+"lat": 59.41111,
+"jamiat": 55387,
+"shahr": "Tønsberg",
+"keshvar": "NO"
+},
+{
+"nam": "HiAK Kjeller",
+"lon": 11.03333,
+"lat": 59.98333,
+"jamiat": 1082575,
+"shahr": "Oslo",
+"keshvar": "NO"
+},
+{
+"nam": "HiO Fredrikstad",
+"lon": 10.9298,
+"lat": 59.2181,
+"jamiat": 83761,
+"shahr": "Fredrikstad",
+"keshvar": "NO"
+},
+{
+"nam": "UMB As",
+"lon": 10.2,
+"lat": 63.96667,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "HiO Halden",
+"lon": 11.38754,
+"lat": 59.12478,
+"jamiat": 59038,
+"shahr": "Sarpsborg",
+"keshvar": "NO"
+},
+{
+"nam": "HiT Bo",
+"lon": 9.06667,
+"lat": 59.43333,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "HiT Porsgrunn",
+"lon": 9.6561,
+"lat": 59.14054,
+"jamiat": 50595,
+"shahr": "Skien",
+"keshvar": "NO"
+},
+{
+"nam": "UiA Grimstad",
+"lon": 8.59343,
+"lat": 58.3405,
+"jamiat": 30916,
+"shahr": "Arendal",
+"keshvar": "NO"
+},
+{
+"nam": "UiA Kristiansand",
+"lon": 7.9956,
+"lat": 58.14671,
+"jamiat": 117237,
+"shahr": "Kristiansand",
+"keshvar": "NO"
+},
+{
+"nam": "UiS Stavanger",
+"lon": 5.73332,
+"lat": 58.97005,
+"jamiat": 151669,
+"shahr": "Stavanger",
+"keshvar": "NO"
+},
+{
+"nam": "HSH Haugesund",
+"lon": 5.268,
+"lat": 59.41378,
+"jamiat": 40321,
+"shahr": "Haugesund",
+"keshvar": "NO"
+},
+{
+"nam": "HSH Stord",
+"lon": 5.48333,
+"lat": 59.75,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "UiB Hoyteklogibygget",
+"lon": 5.32415,
+"lat": 60.39299,
+"jamiat": 294029,
+"shahr": "Bergen",
+"keshvar": "NO"
+},
+{
+"nam": "UiB BT",
+"lon": 5.32415,
+"lat": 60.39299,
+"jamiat": 294029,
+"shahr": "Bergen",
+"keshvar": "NO"
+},
+{
+"nam": "HSF Songdal",
+"lon": 7.10026,
+"lat": 61.22829,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "HSF Forde",
+"lon": 5.85717,
+"lat": 61.45217,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "HiA Alesund",
+"lon": 6.15492,
+"lat": 62.47225,
+"jamiat": 52626,
+"shahr": "Ålesund",
+"keshvar": "NO"
+},
+{
+"nam": "HVO Volda",
+"lon": 6.07408,
+"lat": 62.14762,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "HSM Molde",
+"lon": 7.15912,
+"lat": 62.73752,
+"jamiat": 22410,
+"shahr": "Molde",
+"keshvar": "NO"
+},
+{
+"nam": "HSM Kristiansun",
+"lon": 7.72795,
+"lat": 63.11045,
+"jamiat": 24013,
+"shahr": "Kristiansund",
+"keshvar": "NO"
+},
+{
+"nam": "UiTo",
+"lon": 18.95508,
+"lat": 69.6489,
+"jamiat": 41915,
+"shahr": "Tromsø",
+"keshvar": "NO"
+},
+{
+"nam": "HiF Hammerfest",
+"lon": 23.68209,
+"lat": 70.66336,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "HiF Alta",
+"lon": 23.27165,
+"lat": 69.96887,
+"jamiat": 15094,
+"shahr": "Alta",
+"keshvar": "NO"
+},
+{
+"nam": "HiF Vadso",
+"lon": 29.74872,
+"lat": 70.07436,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "RU"
+},
+{
+"nam": "HiF Kirkenes",
+"lon": 30.04578,
+"lat": 69.72706,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "RU"
+},
+{
+"nam": "SA/SH Kautokeino",
+"lon": 23.04116,
+"lat": 69.01247,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "UiTo Karasjok",
+"lon": 25.51122,
+"lat": 69.47187,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "UiTo",
+"lon": 18.95508,
+"lat": 69.6489,
+"jamiat": 41915,
+"shahr": "Tromsø",
+"keshvar": "NO"
+},
+{
+"nam": "HiN Narvik",
+"lon": 17.4272,
+"lat": 68.43838,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "HiH Harstad",
+"lon": 16.54165,
+"lat": 68.79833,
+"jamiat": 20953,
+"shahr": "Harstad",
+"keshvar": "NO"
+},
+{
+"nam": "HBO Bodo",
+"lon": 14.40501,
+"lat": 67.28,
+"jamiat": 34073,
+"shahr": "Bodø",
+"keshvar": "NO"
+},
+{
+"nam": "NB Mo i Rana",
+"lon": 14.14278,
+"lat": 66.31278,
+"jamiat": 18866,
+"shahr": "Mo i Rana",
+"keshvar": "NO"
+},
+{
+"nam": "HiNe Nesna",
+"lon": 13.02133,
+"lat": 66.19672,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "HiNe Sandnesjoen",
+"lon": 12.63158,
+"lat": 66.02166,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "HiNT Steinkjer",
+"lon": 11.49537,
+"lat": 64.01487,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "HiNT Namsos",
+"lon": 11.49572,
+"lat": 64.46624,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "NO"
+},
+{
+"nam": "HiNT Levanger",
+"lon": 10.96667,
+"lat": 63.6,
+"jamiat": 20171,
+"shahr": "Levanger",
+"keshvar": "NO"
+},
+{
+"nam": "Hing Stjordal",
+"lon": 10.95,
+"lat": 63.41667,
+"jamiat": 15693,
+"shahr": "Stjørdalshalsen",
+"keshvar": "NO"
+},
+{
+"nam": "Stockholm",
+"lon": 18.0649,
+"lat": 59.33258,
+"jamiat": 1515017,
+"shahr": "Stockholm",
+"keshvar": "SE"
+}
+]
+}

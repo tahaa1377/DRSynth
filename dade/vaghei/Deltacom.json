@@ -1,0 +1,879 @@
+{
+"topoloji": "Deltacom",
+"eslah": [
+[
+91,
+"miangin_hamsaye"
+],
+[
+93,
+"miangin_hamsaye"
+],
+[
+94,
+"miangin_hamsaye"
+],
+[
+95,
+"miangin_hamsaye"
+],
+[
+96,
+"miangin_hamsaye"
+],
+[
+97,
+"miangin_hamsaye"
+],
+[
+98,
+"miangin_hamsaye"
+],
+[
+99,
+"miangin_hamsaye"
+],
+[
+100,
+"miangin_hamsaye"
+],
+[
+101,
+"miangin_hamsaye"
+],
+[
+102,
+"miangin_hamsaye"
+],
+[
+92,
+"miangin_hamsaye"
+]
+],
+"gereh": [
+{
+"nam": "Dallas",
+"lon": -96.80667,
+"lat": 32.78306,
+"jamiat": 1326087,
+"shahr": "Dallas",
+"keshvar": "US"
+},
+{
+"nam": "Waco",
+"lon": -97.14667,
+"lat": 31.54933,
+"jamiat": 132356,
+"shahr": "Waco",
+"keshvar": "US"
+},
+{
+"nam": "Bryan",
+"lon": -96.36996,
+"lat": 30.67436,
+"jamiat": 107889,
+"shahr": "College Station",
+"keshvar": "US"
+},
+{
+"nam": "Austin",
+"lon": -97.74306,
+"lat": 30.26715,
+"jamiat": 974447,
+"shahr": "Austin",
+"keshvar": "US"
+},
+{
+"nam": "San Marcos",
+"lon": -97.94139,
+"lat": 29.88327,
+"jamiat": 60684,
+"shahr": "San Marcos",
+"keshvar": "US"
+},
+{
+"nam": "San Antonia",
+"lon": -98.49363,
+"lat": 29.42412,
+"jamiat": 1526656,
+"shahr": "San Antonio",
+"keshvar": "US"
+},
+{
+"nam": "Houston",
+"lon": -95.36327,
+"lat": 29.76328,
+"jamiat": 2314157,
+"shahr": "Houston",
+"keshvar": "US"
+},
+{
+"nam": "Beaumont",
+"lon": -94.10185,
+"lat": 30.08605,
+"jamiat": 115282,
+"shahr": "Beaumont",
+"keshvar": "US"
+},
+{
+"nam": "Lake Charles",
+"lon": -93.2044,
+"lat": 30.21309,
+"jamiat": 76070,
+"shahr": "Lake Charles",
+"keshvar": "US"
+},
+{
+"nam": "Lafayette",
+"lon": -92.01984,
+"lat": 30.22409,
+"jamiat": 121374,
+"shahr": "Lafayette",
+"keshvar": "US"
+},
+{
+"nam": "Alexandria",
+"lon": -92.44514,
+"lat": 31.31129,
+"jamiat": 47889,
+"shahr": "Alexandria",
+"keshvar": "US"
+},
+{
+"nam": "Longview",
+"lon": -94.74049,
+"lat": 32.5007,
+"jamiat": 82287,
+"shahr": "Longview",
+"keshvar": "US"
+},
+{
+"nam": "Shreveport",
+"lon": -93.75018,
+"lat": 32.52515,
+"jamiat": 187593,
+"shahr": "Shreveport",
+"keshvar": "US"
+},
+{
+"nam": "Monroe",
+"lon": -92.1193,
+"lat": 32.50931,
+"jamiat": 49598,
+"shahr": "Monroe",
+"keshvar": "US"
+},
+{
+"nam": "Vicksburg",
+"lon": -90.87788,
+"lat": 32.35265,
+"jamiat": 23131,
+"shahr": "Vicksburg",
+"keshvar": "US"
+},
+{
+"nam": "Baton Rouge",
+"lon": -91.15455,
+"lat": 30.45075,
+"jamiat": 227470,
+"shahr": "Baton Rouge",
+"keshvar": "US"
+},
+{
+"nam": "New Orleans",
+"lon": -90.07507,
+"lat": 29.95465,
+"jamiat": 362701,
+"shahr": "New Orleans",
+"keshvar": "US"
+},
+{
+"nam": "Jackson",
+"lon": -90.18481,
+"lat": 32.29876,
+"jamiat": 153701,
+"shahr": "Jackson",
+"keshvar": "US"
+},
+{
+"nam": "Pine Bluff",
+"lon": -92.0032,
+"lat": 34.22843,
+"jamiat": 44772,
+"shahr": "Pine Bluff",
+"keshvar": "US"
+},
+{
+"nam": "Little Rock",
+"lon": -92.28959,
+"lat": 34.74648,
+"jamiat": 202591,
+"shahr": "Little Rock",
+"keshvar": "US"
+},
+{
+"nam": "Memphis",
+"lon": -90.04898,
+"lat": 35.14953,
+"jamiat": 641608,
+"shahr": "New South Memphis",
+"keshvar": "US"
+},
+{
+"nam": "Jackson",
+"lon": -88.81395,
+"lat": 35.61452,
+"jamiat": 66975,
+"shahr": "Jackson",
+"keshvar": "US"
+},
+{
+"nam": "Tuscaloosa",
+"lon": -87.56917,
+"lat": 33.20984,
+"jamiat": 111338,
+"shahr": "Tuscaloosa",
+"keshvar": "US"
+},
+{
+"nam": "Meridian",
+"lon": -88.70366,
+"lat": 32.36431,
+"jamiat": 39661,
+"shahr": "Meridian",
+"keshvar": "US"
+},
+{
+"nam": "Hattiesburg",
+"lon": -89.29034,
+"lat": 31.32712,
+"jamiat": 46805,
+"shahr": "Hattiesburg",
+"keshvar": "US"
+},
+{
+"nam": "Gulfport",
+"lon": -89.09282,
+"lat": 30.36742,
+"jamiat": 71856,
+"shahr": "Gulfport",
+"keshvar": "US"
+},
+{
+"nam": "Mobile",
+"lon": -88.04305,
+"lat": 30.69436,
+"jamiat": 183289,
+"shahr": "Mobile",
+"keshvar": "US"
+},
+{
+"nam": "Pensacola",
+"lon": -87.21691,
+"lat": 30.42131,
+"jamiat": 54104,
+"shahr": "East Pensacola Heights",
+"keshvar": "US"
+},
+{
+"nam": "Crestview",
+"lon": -86.57051,
+"lat": 30.76213,
+"jamiat": 23270,
+"shahr": "Crestview",
+"keshvar": "US"
+},
+{
+"nam": "Panama City",
+"lon": -85.66021,
+"lat": 30.15881,
+"jamiat": 38286,
+"shahr": "Panama City",
+"keshvar": "US"
+},
+{
+"nam": "Dothan",
+"lon": -85.39049,
+"lat": 31.22323,
+"jamiat": 68567,
+"shahr": "Dothan",
+"keshvar": "US"
+},
+{
+"nam": "Tallahassee",
+"lon": -84.28073,
+"lat": 30.43826,
+"jamiat": 201731,
+"shahr": "Tallahassee",
+"keshvar": "US"
+},
+{
+"nam": "Lake City",
+"lon": -82.63929,
+"lat": 30.18968,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Valdosta",
+"lon": -83.27849,
+"lat": 30.8327,
+"jamiat": 55724,
+"shahr": "Valdosta",
+"keshvar": "US"
+},
+{
+"nam": "Jacksonville",
+"lon": -81.65565,
+"lat": 30.33218,
+"jamiat": 1009833,
+"shahr": "Jacksonville",
+"keshvar": "US"
+},
+{
+"nam": "Gainesville",
+"lon": -82.32483,
+"lat": 29.65163,
+"jamiat": 145214,
+"shahr": "Gainesville",
+"keshvar": "US"
+},
+{
+"nam": "Ocala",
+"lon": -82.14009,
+"lat": 29.1872,
+"jamiat": 58218,
+"shahr": "Ocala",
+"keshvar": "US"
+},
+{
+"nam": "Winter Haven",
+"lon": -81.73286,
+"lat": 28.02224,
+"jamiat": 104401,
+"shahr": "Lakeland",
+"keshvar": "US"
+},
+{
+"nam": "Tampa",
+"lon": -82.45843,
+"lat": 27.94752,
+"jamiat": 414547,
+"shahr": "Tampa",
+"keshvar": "US"
+},
+{
+"nam": "Sarasota",
+"lon": -82.53065,
+"lat": 27.33643,
+"jamiat": 55118,
+"shahr": "Sarasota",
+"keshvar": "US"
+},
+{
+"nam": "Ft Myers",
+"lon": -81.84059,
+"lat": 26.62168,
+"jamiat": 175229,
+"shahr": "Cape Coral",
+"keshvar": "US"
+},
+{
+"nam": "Miami",
+"lon": -80.19366,
+"lat": 25.77427,
+"jamiat": 487014,
+"shahr": "Miami",
+"keshvar": "US"
+},
+{
+"nam": "Hollywood",
+"lon": -80.14949,
+"lat": 26.0112,
+"jamiat": 237069,
+"shahr": "Hialeah",
+"keshvar": "US"
+},
+{
+"nam": "Fort Lauderdale",
+"lon": -80.14338,
+"lat": 26.12231,
+"jamiat": 183146,
+"shahr": "Fort Lauderdale",
+"keshvar": "US"
+},
+{
+"nam": "West Palm Beach",
+"lon": -80.05337,
+"lat": 26.71534,
+"jamiat": 120932,
+"shahr": "West Palm Beach",
+"keshvar": "US"
+},
+{
+"nam": "Vero Beach",
+"lon": -80.39727,
+"lat": 27.63864,
+"jamiat": 44484,
+"shahr": "Fort Pierce",
+"keshvar": "US"
+},
+{
+"nam": "Melbourne",
+"lon": -80.60811,
+"lat": 28.08363,
+"jamiat": 119760,
+"shahr": "Palm Bay",
+"keshvar": "US"
+},
+{
+"nam": "Cocoa Beach",
+"lon": -80.60755,
+"lat": 28.32001,
+"jamiat": 34743,
+"shahr": "Merritt Island",
+"keshvar": "US"
+},
+{
+"nam": "Orlando",
+"lon": -81.37924,
+"lat": 28.53834,
+"jamiat": 334854,
+"shahr": "Orlando",
+"keshvar": "US"
+},
+{
+"nam": "Daytona Beach",
+"lon": -81.02283,
+"lat": 29.21081,
+"jamiat": 72647,
+"shahr": "Daytona Beach",
+"keshvar": "US"
+},
+{
+"nam": "Saunt Augustine",
+"lon": -81.31452,
+"lat": 29.89469,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Savannah",
+"lon": -81.09983,
+"lat": 32.08354,
+"jamiat": 147780,
+"shahr": "Savannah",
+"keshvar": "US"
+},
+{
+"nam": "Orangeburg",
+"lon": -80.85565,
+"lat": 33.49182,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Charleston",
+"lon": -79.93092,
+"lat": 32.77657,
+"jamiat": 132609,
+"shahr": "Charleston",
+"keshvar": "US"
+},
+{
+"nam": "Sumter",
+"lon": -80.34147,
+"lat": 33.92044,
+"jamiat": 40816,
+"shahr": "Sumter",
+"keshvar": "US"
+},
+{
+"nam": "Columbia",
+"lon": -81.03481,
+"lat": 34.00071,
+"jamiat": 142416,
+"shahr": "Columbia",
+"keshvar": "US"
+},
+{
+"nam": "Augusta",
+"lon": -81.97484,
+"lat": 33.47097,
+"jamiat": 43459,
+"shahr": "Augusta",
+"keshvar": "US"
+},
+{
+"nam": "Athens",
+"lon": -83.37794,
+"lat": 33.96095,
+"jamiat": 127315,
+"shahr": "Athens",
+"keshvar": "US"
+},
+{
+"nam": "Atlanta",
+"lon": -84.38798,
+"lat": 33.749,
+"jamiat": 510823,
+"shahr": "Atlanta",
+"keshvar": "US"
+},
+{
+"nam": "Macon",
+"lon": -83.6324,
+"lat": 32.84069,
+"jamiat": 91351,
+"shahr": "Macon",
+"keshvar": "US"
+},
+{
+"nam": "Albany",
+"lon": -84.15574,
+"lat": 31.57851,
+"jamiat": 74843,
+"shahr": "Albany",
+"keshvar": "US"
+},
+{
+"nam": "Lagrange",
+"lon": -85.03133,
+"lat": 33.03929,
+"jamiat": 29588,
+"shahr": "LaGrange",
+"keshvar": "US"
+},
+{
+"nam": "Opelika",
+"lon": -85.37828,
+"lat": 32.64541,
+"jamiat": 62059,
+"shahr": "Auburn",
+"keshvar": "US"
+},
+{
+"nam": "Auburn",
+"lon": -85.48078,
+"lat": 32.60986,
+"jamiat": 62059,
+"shahr": "Auburn",
+"keshvar": "US"
+},
+{
+"nam": "Alexander City",
+"lon": -85.95385,
+"lat": 32.94401,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Anniston",
+"lon": -85.83163,
+"lat": 33.65983,
+"jamiat": 22347,
+"shahr": "Anniston",
+"keshvar": "US"
+},
+{
+"nam": "Gadsden",
+"lon": -86.00664,
+"lat": 34.01426,
+"jamiat": 36084,
+"shahr": "Gadsden",
+"keshvar": "US"
+},
+{
+"nam": "Birmingham",
+"lon": -86.80249,
+"lat": 33.52066,
+"jamiat": 196357,
+"shahr": "Birmingham",
+"keshvar": "US"
+},
+{
+"nam": "Montgomery",
+"lon": -86.29997,
+"lat": 32.36681,
+"jamiat": 195287,
+"shahr": "Montgomery",
+"keshvar": "US"
+},
+{
+"nam": "Arab",
+"lon": -86.49582,
+"lat": 34.31815,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Huntsville",
+"lon": -86.5861,
+"lat": 34.73037,
+"jamiat": 215006,
+"shahr": "Huntsville",
+"keshvar": "US"
+},
+{
+"nam": "Nashville",
+"lon": -86.78444,
+"lat": 36.16589,
+"jamiat": 689447,
+"shahr": "Nashville",
+"keshvar": "US"
+},
+{
+"nam": "Chattanooga",
+"lon": -85.30968,
+"lat": 35.04563,
+"jamiat": 181099,
+"shahr": "Chattanooga",
+"keshvar": "US"
+},
+{
+"nam": "Knoxville",
+"lon": -83.92074,
+"lat": 35.96064,
+"jamiat": 190740,
+"shahr": "Knoxville",
+"keshvar": "US"
+},
+{
+"nam": "Sylva",
+"lon": -83.22598,
+"lat": 35.37371,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Ashville",
+"lon": -82.55402,
+"lat": 35.60095,
+"jamiat": 95056,
+"shahr": "Asheville",
+"keshvar": "US"
+},
+{
+"nam": "Greenville",
+"lon": -82.39401,
+"lat": 34.85262,
+"jamiat": 64579,
+"shahr": "Greenville",
+"keshvar": "US"
+},
+{
+"nam": "Gainesville",
+"lon": -83.82407,
+"lat": 34.29788,
+"jamiat": 38712,
+"shahr": "Gainesville",
+"keshvar": "US"
+},
+{
+"nam": "Newnah?",
+"lon": -84.79966,
+"lat": 33.38067,
+"jamiat": 37291,
+"shahr": "Newnan",
+"keshvar": "US"
+},
+{
+"nam": "Lagrange?",
+"lon": -85.03133,
+"lat": 33.03929,
+"jamiat": 29588,
+"shahr": "LaGrange",
+"keshvar": "US"
+},
+{
+"nam": "Hickory",
+"lon": -81.3412,
+"lat": 35.73319,
+"jamiat": 40374,
+"shahr": "Hickory",
+"keshvar": "US"
+},
+{
+"nam": "Lexington",
+"lon": -80.25338,
+"lat": 35.82403,
+"jamiat": 27061,
+"shahr": "Thomasville",
+"keshvar": "US"
+},
+{
+"nam": "Winston-Salem",
+"lon": -80.24422,
+"lat": 36.09986,
+"jamiat": 241218,
+"shahr": "Winston-Salem",
+"keshvar": "US"
+},
+{
+"nam": "Greensboro",
+"lon": -79.79198,
+"lat": 36.07264,
+"jamiat": 285342,
+"shahr": "Greensboro",
+"keshvar": "US"
+},
+{
+"nam": "Durham",
+"lon": -78.89862,
+"lat": 35.99403,
+"jamiat": 257636,
+"shahr": "Durham",
+"keshvar": "US"
+},
+{
+"nam": "Raleigh",
+"lon": -78.63861,
+"lat": 35.7721,
+"jamiat": 482295,
+"shahr": "Raleigh",
+"keshvar": "US"
+},
+{
+"nam": "Wilmington",
+"lon": -77.94471,
+"lat": 34.22573,
+"jamiat": 115933,
+"shahr": "Wilmington",
+"keshvar": "US"
+},
+{
+"nam": "Fayatteville",
+"lon": -78.87836,
+"lat": 35.05266,
+"jamiat": 201963,
+"shahr": "Fayetteville",
+"keshvar": "US"
+},
+{
+"nam": "Myrtle Beach",
+"lon": -78.88669,
+"lat": 33.68906,
+"jamiat": 31035,
+"shahr": "Myrtle Beach",
+"keshvar": "US"
+},
+{
+"nam": "Florence",
+"lon": -79.76256,
+"lat": 34.19543,
+"jamiat": 38228,
+"shahr": "Florence",
+"keshvar": "US"
+},
+{
+"nam": "Charlotte",
+"lon": -80.84313,
+"lat": 35.22709,
+"jamiat": 911311,
+"shahr": "Charlotte",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -79.71969333333334,
+"lat": 33.46202333333333,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -80.7465575,
+"lat": 32.6088675,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -81.09983,
+"lat": 32.08354,
+"jamiat": 147780,
+"shahr": "Savannah",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -80.39328499999999,
+"lat": 33.134195,
+"jamiat": 48848,
+"shahr": "Summerville",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -80.84313,
+"lat": 35.22709,
+"jamiat": 911311,
+"shahr": "Charlotte",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -82.110535,
+"lat": 34.59402,
+"jamiat": 20736,
+"shahr": "Simpsonville",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -82.776205,
+"lat": 34.58150666666666,
+"jamiat": 27335,
+"shahr": "Anderson",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -80.31572,
+"lat": 34.447653333333335,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -85.83014666666668,
+"lat": 33.212156666666665,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -85.00642333333333,
+"lat": 33.5965,
+"jamiat": 26203,
+"shahr": "Carrollton",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -80.84848333333333,
+"lat": 27.957153333333334,
+"jamiat": 20679,
+"shahr": "West Melbourne",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -83.02003666666667,
+"lat": 29.93838,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+}
+]
+}

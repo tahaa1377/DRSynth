@@ -1,0 +1,14 @@
+nemune 48 mojaz 33
+DRSynth ghat 924 az 954 = 96.9 darsad, khata_ghid 0
+OPP ghat 924 az 954 = 96.9 darsad, khata_ghid 0
+LINK ghat 934 az 954 = 97.9 darsad, khata_ghid 0
+PIN ghat 934 az 954 = 97.9 darsad, khata_ghid 0
+GREEDY ghat 927 az 954 = 97.2 darsad, khata_ghid 0
+barresi kamel 0 az 0 hamkhan
+masir_har_jaryan miangin 4.59 kamine 4.05 bishine 5.30
+tul_masir miangin 6.92 kamine 2.87 bishine 13.83
+narasa 15 tarmim_mojaz 15
+OPP khata_ghid asli 0
+LINK khata_ghid asli 0
+PIN khata_ghid asli 0
+GREEDY khata_ghid asli 0

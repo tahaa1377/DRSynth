@@ -1,0 +1,1003 @@
+{
+"topoloji": "Ion",
+"eslah": [
+[
+14,
+"miangin_hamsaye"
+],
+[
+17,
+"miangin_hamsaye"
+],
+[
+91,
+"miangin_hamsaye"
+],
+[
+92,
+"miangin_hamsaye"
+],
+[
+93,
+"miangin_hamsaye"
+],
+[
+94,
+"miangin_hamsaye"
+],
+[
+95,
+"miangin_hamsaye"
+],
+[
+96,
+"miangin_hamsaye"
+],
+[
+97,
+"miangin_hamsaye"
+],
+[
+98,
+"miangin_hamsaye"
+],
+[
+99,
+"miangin_hamsaye"
+],
+[
+100,
+"miangin_hamsaye"
+],
+[
+101,
+"miangin_hamsaye"
+],
+[
+102,
+"miangin_hamsaye"
+],
+[
+103,
+"miangin_hamsaye"
+],
+[
+104,
+"miangin_hamsaye"
+],
+[
+105,
+"miangin_hamsaye"
+],
+[
+106,
+"miangin_hamsaye"
+],
+[
+109,
+"miangin_hamsaye"
+],
+[
+110,
+"miangin_hamsaye"
+],
+[
+111,
+"miangin_hamsaye"
+]
+],
+"gereh": [
+{
+"nam": "Watertown",
+"lon": -75.91076,
+"lat": 43.97478,
+"jamiat": 26780,
+"shahr": "Watertown",
+"keshvar": "US"
+},
+{
+"nam": "Alexandria Bay",
+"lon": -75.91773,
+"lat": 44.33588,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "CA"
+},
+{
+"nam": "Ogdensburg",
+"lon": -75.48634,
+"lat": 44.69423,
+"jamiat": 23886,
+"shahr": "Brockville",
+"keshvar": "CA"
+},
+{
+"nam": "Massena",
+"lon": -74.89186,
+"lat": 44.9281,
+"jamiat": 48821,
+"shahr": "Cornwall",
+"keshvar": "CA"
+},
+{
+"nam": "Potsdam",
+"lon": -74.98131,
+"lat": 44.66978,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "CA"
+},
+{
+"nam": "Canton",
+"lon": -75.16909,
+"lat": 44.59562,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "CA"
+},
+{
+"nam": "Paul Smiths",
+"lon": -74.25266,
+"lat": 44.43867,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Saranac Lake",
+"lon": -74.13127,
+"lat": 44.3295,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Lake Placid",
+"lon": -73.97987,
+"lat": 44.27949,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Malone",
+"lon": -74.2949,
+"lat": 44.84866,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "CA"
+},
+{
+"nam": "Chazy",
+"lon": -73.43597,
+"lat": 44.88976,
+"jamiat": 19806,
+"shahr": "Plattsburgh",
+"keshvar": "US"
+},
+{
+"nam": "Plattsburgh",
+"lon": -73.45291,
+"lat": 44.69949,
+"jamiat": 19806,
+"shahr": "Plattsburgh",
+"keshvar": "US"
+},
+{
+"nam": "Chesterfield",
+"lon": -73.48458,
+"lat": 44.45922,
+"jamiat": 42452,
+"shahr": "Burlington",
+"keshvar": "US"
+},
+{
+"nam": "Westport",
+"lon": -73.43568,
+"lat": 44.18394,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -73.18568,
+"lat": 44.49144,
+"jamiat": 42452,
+"shahr": "Burlington",
+"keshvar": "US"
+},
+{
+"nam": "Winooski",
+"lon": -73.18568,
+"lat": 44.49144,
+"jamiat": 42452,
+"shahr": "Burlington",
+"keshvar": "US"
+},
+{
+"nam": "Burlington",
+"lon": -73.21207,
+"lat": 44.47588,
+"jamiat": 42452,
+"shahr": "Burlington",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -73.198875,
+"lat": 44.48366,
+"jamiat": 42452,
+"shahr": "Burlington",
+"keshvar": "US"
+},
+{
+"nam": "Essex Junction",
+"lon": -73.11096,
+"lat": 44.49061,
+"jamiat": 42452,
+"shahr": "Burlington",
+"keshvar": "US"
+},
+{
+"nam": "Mountpelier",
+"lon": -72.57539,
+"lat": 44.26006,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "White River Junction",
+"lon": -72.31926,
+"lat": 43.64896,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Bristol",
+"lon": -73.07901,
+"lat": 44.13339,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Addison",
+"lon": -73.30262,
+"lat": 44.08867,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Crown Point",
+"lon": -73.43707,
+"lat": 43.95034,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Middlebury",
+"lon": -73.16734,
+"lat": 44.01534,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Rutland",
+"lon": -72.97261,
+"lat": 43.61062,
+"jamiat": 15824,
+"shahr": "Rutland",
+"keshvar": "US"
+},
+{
+"nam": "Whitehall",
+"lon": -73.40372,
+"lat": 43.55562,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Manchester",
+"lon": -73.07233,
+"lat": 43.16369,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Benningtown",
+"lon": -73.19677,
+"lat": 42.87813,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Brattleboro",
+"lon": -72.55787,
+"lat": 42.85092,
+"jamiat": 23265,
+"shahr": "Keene",
+"keshvar": "US"
+},
+{
+"nam": "Bellows Falls",
+"lon": -72.44398,
+"lat": 43.13341,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Saratoga Springs",
+"lon": -73.78457,
+"lat": 43.08313,
+"jamiat": 36705,
+"shahr": "Clifton Park",
+"keshvar": "US"
+},
+{
+"nam": "Queensbury",
+"lon": -73.61317,
+"lat": 43.37729,
+"jamiat": 27703,
+"shahr": "Queensbury",
+"keshvar": "US"
+},
+{
+"nam": "Schroon Lake",
+"lon": -73.76096,
+"lat": 43.83867,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Remsen",
+"lon": -75.18683,
+"lat": 43.32701,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Boonville",
+"lon": -75.33656,
+"lat": 43.48368,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Lowville",
+"lon": -75.49185,
+"lat": 43.78674,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Pulaski",
+"lon": -76.1277,
+"lat": 43.56701,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Syracuse",
+"lon": -76.14742,
+"lat": 43.04812,
+"jamiat": 144142,
+"shahr": "Syracuse",
+"keshvar": "US"
+},
+{
+"nam": "Auburn",
+"lon": -76.56605,
+"lat": 42.93173,
+"jamiat": 26985,
+"shahr": "Auburn",
+"keshvar": "US"
+},
+{
+"nam": "Phelps",
+"lon": -77.05747,
+"lat": 42.95756,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Rochester",
+"lon": -77.61556,
+"lat": 43.15478,
+"jamiat": 209802,
+"shahr": "Rochester",
+"keshvar": "US"
+},
+{
+"nam": "Barre",
+"lon": -78.19419,
+"lat": 43.18617,
+"jamiat": 15010,
+"shahr": "Batavia",
+"keshvar": "US"
+},
+{
+"nam": "Buffalo",
+"lon": -78.87837,
+"lat": 42.88645,
+"jamiat": 258071,
+"shahr": "Buffalo",
+"keshvar": "US"
+},
+{
+"nam": "Fredonia",
+"lon": -79.33171,
+"lat": 42.44006,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Cassadaga",
+"lon": -79.30949,
+"lat": 42.34422,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Salamanca",
+"lon": -78.71503,
+"lat": 42.15784,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Olean",
+"lon": -78.42974,
+"lat": 42.07756,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Wellsville",
+"lon": -77.94806,
+"lat": 42.12201,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Alfred",
+"lon": -77.79055,
+"lat": 42.25424,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Almond",
+"lon": -77.73833,
+"lat": 42.32229,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Ingleside",
+"lon": -77.3936,
+"lat": 42.5609,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Ovid",
+"lon": -76.82301,
+"lat": 42.67646,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Geneva",
+"lon": -76.97774,
+"lat": 42.86896,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Burdett",
+"lon": -76.84885,
+"lat": 42.42007,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Odessa",
+"lon": -76.78857,
+"lat": 42.33674,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Elmira",
+"lon": -76.80773,
+"lat": 42.0898,
+"jamiat": 28213,
+"shahr": "Elmira",
+"keshvar": "US"
+},
+{
+"nam": "Corning",
+"lon": -77.05469,
+"lat": 42.14285,
+"jamiat": 28213,
+"shahr": "Elmira",
+"keshvar": "US"
+},
+{
+"nam": "Addison",
+"lon": -77.23359,
+"lat": 42.10285,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Whitesville",
+"lon": -77.76249,
+"lat": 42.03785,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Dryden",
+"lon": -76.29716,
+"lat": 42.49091,
+"jamiat": 30788,
+"shahr": "Ithaca",
+"keshvar": "US"
+},
+{
+"nam": "Ithaca",
+"lon": -76.49661,
+"lat": 42.44063,
+"jamiat": 30788,
+"shahr": "Ithaca",
+"keshvar": "US"
+},
+{
+"nam": "Cortland",
+"lon": -76.18048,
+"lat": 42.60118,
+"jamiat": 18907,
+"shahr": "Cortland",
+"keshvar": "US"
+},
+{
+"nam": "Morrisville",
+"lon": -75.64018,
+"lat": 42.89868,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Hamilton",
+"lon": -75.54462,
+"lat": 42.82701,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Cooperstown",
+"lon": -74.92432,
+"lat": 42.70063,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Oneonta",
+"lon": -75.06377,
+"lat": 42.45286,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Middleburgh",
+"lon": -74.33292,
+"lat": 42.59869,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Albany",
+"lon": -73.75623,
+"lat": 42.65258,
+"jamiat": 101228,
+"shahr": "Albany",
+"keshvar": "US"
+},
+{
+"nam": "Gloversville",
+"lon": -74.34375,
+"lat": 43.05285,
+"jamiat": 18008,
+"shahr": "Amsterdam",
+"keshvar": "US"
+},
+{
+"nam": "Newport",
+"lon": -75.01432,
+"lat": 43.1859,
+"jamiat": 61100,
+"shahr": "Utica",
+"keshvar": "US"
+},
+{
+"nam": "Herkimmer",
+"lon": -74.98599,
+"lat": 43.02563,
+"jamiat": 61100,
+"shahr": "Utica",
+"keshvar": "US"
+},
+{
+"nam": "Utica",
+"lon": -75.23266,
+"lat": 43.1009,
+"jamiat": 61100,
+"shahr": "Utica",
+"keshvar": "US"
+},
+{
+"nam": "Vernon",
+"lon": -75.53934,
+"lat": 43.07951,
+"jamiat": 32573,
+"shahr": "Rome",
+"keshvar": "US"
+},
+{
+"nam": "Delhi",
+"lon": -74.91599,
+"lat": 42.27814,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Margaretsville",
+"lon": -74.64821,
+"lat": 42.1487,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Deposit",
+"lon": -75.42768,
+"lat": 42.06008,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Binghampton",
+"lon": -75.91797,
+"lat": 42.09869,
+"jamiat": 46032,
+"shahr": "Binghamton",
+"keshvar": "US"
+},
+{
+"nam": "Hancock",
+"lon": -75.28045,
+"lat": 41.95398,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Forest City",
+"lon": -75.46657,
+"lat": 41.65147,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "South Canaan",
+"lon": -75.41213,
+"lat": 41.50536,
+"jamiat": 77118,
+"shahr": "Scranton",
+"keshvar": "US"
+},
+{
+"nam": "Rowland",
+"lon": -75.04211,
+"lat": 41.4712,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Port Jervis",
+"lon": -74.69266,
+"lat": 41.37509,
+"jamiat": 27812,
+"shahr": "Middletown",
+"keshvar": "US"
+},
+{
+"nam": "Monroe",
+"lon": -74.19237,
+"lat": 41.3087,
+"jamiat": 33559,
+"shahr": "New City",
+"keshvar": "US"
+},
+{
+"nam": "Harriman",
+"lon": -74.14459,
+"lat": 41.30843,
+"jamiat": 33559,
+"shahr": "New City",
+"keshvar": "US"
+},
+{
+"nam": "New York City",
+"lon": -74.00597,
+"lat": 40.71427,
+"jamiat": 8804190,
+"shahr": "New York City",
+"keshvar": "US"
+},
+{
+"nam": "Putnam Valley",
+"lon": -73.87403,
+"lat": 41.33593,
+"jamiat": 33559,
+"shahr": "New City",
+"keshvar": "US"
+},
+{
+"nam": "Poughkeepsie",
+"lon": -73.92097,
+"lat": 41.70037,
+"jamiat": 30371,
+"shahr": "Poughkeepsie",
+"keshvar": "US"
+},
+{
+"nam": "Germantown",
+"lon": -73.8918,
+"lat": 42.13453,
+"jamiat": 23436,
+"shahr": "Kingston",
+"keshvar": "US"
+},
+{
+"nam": "Saugerties",
+"lon": -73.95291,
+"lat": 42.07759,
+"jamiat": 23436,
+"shahr": "Kingston",
+"keshvar": "US"
+},
+{
+"nam": "Gouveneur",
+"lon": -75.46299,
+"lat": 44.33673,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "CA"
+},
+{
+"nam": "",
+"lon": -75.10057499999999,
+"lat": 43.256455,
+"jamiat": 61100,
+"shahr": "Utica",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -75.10057499999999,
+"lat": 43.256455,
+"jamiat": 61100,
+"shahr": "Utica",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -75.59577833333333,
+"lat": 43.12802833333333,
+"jamiat": 32573,
+"shahr": "Rome",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -74.86115875,
+"lat": 43.13020875,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -76.59031333333333,
+"lat": 42.97913666666667,
+"jamiat": 26985,
+"shahr": "Auburn",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -76.72282333333334,
+"lat": 42.512386666666664,
+"jamiat": 30788,
+"shahr": "Ithaca",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -76.45327333333334,
+"lat": 42.62109,
+"jamiat": 30788,
+"shahr": "Ithaca",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -76.78857,
+"lat": 42.33674,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -77.02561666666666,
+"lat": 42.19414666666666,
+"jamiat": 28213,
+"shahr": "Elmira",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -79.01226,
+"lat": 42.25103,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -77.904875,
+"lat": 43.170474999999996,
+"jamiat": 209802,
+"shahr": "Rochester",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -74.616985,
+"lat": 44.554225,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "CA"
+},
+{
+"nam": "",
+"lon": -75.31604,
+"lat": 44.466175,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "CA"
+},
+{
+"nam": "",
+"lon": -74.9665125,
+"lat": 44.5102,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "CA"
+},
+{
+"nam": "",
+"lon": -74.59338,
+"lat": 44.88838,
+"jamiat": 48821,
+"shahr": "Cornwall",
+"keshvar": "CA"
+},
+{
+"nam": "",
+"lon": -74.058745,
+"lat": 42.840909999999994,
+"jamiat": 65305,
+"shahr": "Schenectady",
+"keshvar": "US"
+},
+{
+"nam": "Cobleskill",
+"lon": -74.48542,
+"lat": 42.67785,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Cazenovia",
+"lon": -75.85269,
+"lat": 42.93007,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -77.83370000000001,
+"lat": 42.13803333333333,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -77.83370000000001,
+"lat": 42.13803333333333,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -73.906385,
+"lat": 41.91745,
+"jamiat": 30371,
+"shahr": "Poughkeepsie",
+"keshvar": "US"
+},
+{
+"nam": "Champlain",
+"lon": -73.44653,
+"lat": 44.98643,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Coxsackie",
+"lon": -73.8029,
+"lat": 42.35092,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+}
+]
+}

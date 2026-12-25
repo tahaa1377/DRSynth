@@ -1,0 +1,15 @@
+\begin{tabularx}{\linewidth}{@{}P{0.125\linewidth}ZZZ>{\Centering\arraybackslash}p{0.085\linewidth}Z>{\Centering\arraybackslash}p{0.066\linewidth}ZZZZZZZ@{}}
+\toprule
+& \multicolumn{2}{c}{\textbf{Exposed at once}} & & \multicolumn{2}{c}{\textbf{Repair}} & \multicolumn{5}{c}{\textbf{Transition}} & \multicolumn{3}{c}{\textbf{Time, s}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){5-6}\cmidrule(lr){7-11}\cmidrule(l){12-14}
+\textbf{Change} & \textbf{Cases} & \textbf{Flows} & \textbf{Infea\-sible} & \textbf{Relaxed pairs} & \textbf{With\-drawn} & \textbf{Critical new pins} & \textbf{Critical with\-drawn pins} & \textbf{Paths first} & \textbf{With\-draw first} & \textbf{States} & \textbf{Mean} & \textbf{Max.} & \textbf{Max. repair} \\
+\midrule
+More exposed channels & 85 & 322 & 0 & 0 of 0 & 0 & 0 of 408 & 0 of 0 & 10 & 0 & 1,590 & 0.48 & 3.9 & -- \\
+More fragile channels & 63 & 163 & 14 & 122 of 392 & 16 & 46 of 155 & 6 of 11 & 11 & 3 & 864 & 0.43 & 3.8 & 19.9 \\
+Switches without an upgrade & 0 & 0 & 42 & 273 of 1,225 & 0 & 1 of 14 & 0 of 0 & 6 & 0 & 399 & 0.24 & 0.8 & 16.3 \\
+Lost link & 3 & 6 & 45 & 187 of 1,259 & 56 & 0 of 29 & 0 of 0 & 14 & 0 & 447 & 0.36 & 3.6 & 13.3 \\
+Canceled window & 0 & 0 & 104 & 320 of 4,011 & 0 & 1 of 11 & 0 of 0 & 4 & 0 & 399 & 0.12 & 0.6 & 22.0 \\
+\midrule
+All changes & 151 & 491 & 205 & 902 of 6,887 & 72 & 48 of 617 & 6 of 11 & 45 & 3 & 3,699 & 0.33 & 3.9 & 22.0 \\
+\bottomrule
+\end{tabularx}

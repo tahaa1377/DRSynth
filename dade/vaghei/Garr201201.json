@@ -1,0 +1,182 @@
+{
+"topoloji": "Garr201201",
+"eslah": [],
+"gereh": [
+{
+"nam": "RM-2",
+"lon": 12.4839,
+"lat": 41.89474,
+"jamiat": 2318895,
+"shahr": "Rome",
+"keshvar": "IT"
+},
+{
+"nam": "CO",
+"lon": 9.18951,
+"lat": 45.46427,
+"jamiat": 1371498,
+"shahr": "Milan",
+"keshvar": "IT"
+},
+{
+"nam": "PI",
+"lon": 10.39659,
+"lat": 43.71553,
+"jamiat": 157017,
+"shahr": "Livorno",
+"keshvar": "IT"
+},
+{
+"nam": "AQ-1",
+"lon": 13.39954,
+"lat": 42.35055,
+"jamiat": 33691,
+"shahr": "L'Aquila",
+"keshvar": "IT"
+},
+{
+"nam": "CA-1",
+"lon": 9.13462,
+"lat": 39.20738,
+"jamiat": 149257,
+"shahr": "Cagliari",
+"keshvar": "IT"
+},
+{
+"nam": "RM-1",
+"lon": 12.4839,
+"lat": 41.89474,
+"jamiat": 2318895,
+"shahr": "Rome",
+"keshvar": "IT"
+},
+{
+"nam": "AQ",
+"lon": 13.39954,
+"lat": 42.35055,
+"jamiat": 33691,
+"shahr": "L'Aquila",
+"keshvar": "IT"
+},
+{
+"nam": "FRA",
+"lon": 12.66868,
+"lat": 41.81632,
+"jamiat": 2318895,
+"shahr": "Rome",
+"keshvar": "IT"
+},
+{
+"nam": "BA",
+"lon": 16.85118,
+"lat": 41.11773,
+"jamiat": 316491,
+"shahr": "Bari",
+"keshvar": "IT"
+},
+{
+"nam": "NA",
+"lon": 14.25,
+"lat": 40.83333,
+"jamiat": 909048,
+"shahr": "Naples",
+"keshvar": "IT"
+},
+{
+"nam": "CT",
+"lon": 15.08719,
+"lat": 37.50213,
+"jamiat": 311584,
+"shahr": "Catania",
+"keshvar": "IT"
+},
+{
+"nam": "TS-1",
+"lon": 13.78,
+"lat": 45.64861,
+"jamiat": 204338,
+"shahr": "Trieste",
+"keshvar": "IT"
+},
+{
+"nam": "PD",
+"lon": 11.88181,
+"lat": 45.41519,
+"jamiat": 203725,
+"shahr": "Padua",
+"keshvar": "IT"
+},
+{
+"nam": "TN",
+"lon": 11.12108,
+"lat": 46.06787,
+"jamiat": 120709,
+"shahr": "Trento",
+"keshvar": "IT"
+},
+{
+"nam": "MI-1",
+"lon": 9.18951,
+"lat": 45.46427,
+"jamiat": 1371498,
+"shahr": "Milan",
+"keshvar": "IT"
+},
+{
+"nam": "MI-4",
+"lon": 9.18951,
+"lat": 45.46427,
+"jamiat": 1371498,
+"shahr": "Milan",
+"keshvar": "IT"
+},
+{
+"nam": "MI-2",
+"lon": 9.18951,
+"lat": 45.46427,
+"jamiat": 1371498,
+"shahr": "Milan",
+"keshvar": "IT"
+},
+{
+"nam": "TO",
+"lon": 7.68682,
+"lat": 45.07049,
+"jamiat": 847287,
+"shahr": "Turin",
+"keshvar": "IT"
+},
+{
+"nam": "GE",
+"lon": 8.93386,
+"lat": 44.40632,
+"jamiat": 580097,
+"shahr": "Genoa",
+"keshvar": "IT"
+},
+{
+"nam": "FI",
+"lon": 11.25,
+"lat": 43.76667,
+"jamiat": 367150,
+"shahr": "Florence",
+"keshvar": "IT"
+},
+{
+"nam": "BO",
+"lon": 11.33875,
+"lat": 44.49381,
+"jamiat": 394843,
+"shahr": "Bologna",
+"keshvar": "IT"
+},
+{
+"nam": "MI-3",
+"lon": 9.18951,
+"lat": 45.46427,
+"jamiat": 1371498,
+"shahr": "Milan",
+"keshvar": "IT"
+}
+]
+}

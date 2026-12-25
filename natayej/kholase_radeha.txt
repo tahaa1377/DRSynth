@@ -1,0 +1,5 @@
+instances 160, feasible 122, required pairs 4774, kept by DRSynth 4595
+tartib: finite-domain engine {'infeasible': 122}, integer program {'infeasible': 122}, equal 122, best plan {'verified': 160}, kept pairs 324 (6.8 %), consistent 122, all plans pass True, longest 31.7 s
+peyvand: finite-domain engine {'verified': 2, 'infeasible': 120}, integer program {'verified': 2, 'infeasible': 120}, equal 122, best plan {'verified': 160}, kept pairs 1806 (37.8 %), consistent 122, all plans pass True, longest 129.6 s
+hame: finite-domain engine {'verified': 119, 'infeasible': 3}, integer program {'verified': 119, 'infeasible': 3}, equal 122, best plan {'verified': 136, 'infeasible': 24}, kept pairs 4042 (84.7 %), consistent 122, all plans pass True, longest 31.9 s
+darvaze: finite-domain engine {'verified': 122}, integer program {'verified': 122}, equal 122, best plan {'verified': 160}, kept pairs 4592 (96.2 %), consistent 122, all plans pass True, longest 45.7 s

@@ -1,0 +1,21 @@
+\begin{tabularx}{\columnwidth}{@{}P{0.22\columnwidth}ZZZZ@{}}
+\toprule
+& \textbf{Emulator} & \textbf{Open vSwitch} & \textbf{strongSwan} & \textbf{All} \\
+\midrule
+Topologies & 16 & 7 & 7 & 16 \\
+Runs & 4,144 & 1,700 & 1,700 & 7,544 \\
+Flow outcomes & 165,760 & 68,000 & 68,000 & 301,760 \\
+Not as modeled & 0 & 0 & 0 & 0 \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{Attacks that exposed a committed flow}} \\
+OPP & 450 of 450 & 187 of 187 & 187 of 187 & 824 of 824 \\
+DEPEND & 423 of 423 & 171 of 171 & 171 of 171 & 765 of 765 \\
+STATIC & 389 of 389 & 160 of 160 & 160 of 160 & 709 of 709 \\
+LINK & 214 of 214 & 72 of 72 & 72 of 72 & 358 of 358 \\
+\textbf{DRSynth} & \textbf{0 of 1,179} & \textbf{0 of 491} & \textbf{0 of 491} & \textbf{0 of 2,161} \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{Benign faults that disconnected a flow}} \\
+PIN & 257 of 257 & 80 of 80 & 80 of 80 & 417 of 417 \\
+\textbf{DRSynth} & \textbf{0 of 1,120} & \textbf{0 of 490} & \textbf{0 of 490} & \textbf{0 of 2,100} \\
+\bottomrule
+\end{tabularx}

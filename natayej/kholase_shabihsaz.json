@@ -1,0 +1,56 @@
+{
+ "OPP": [
+  450,
+  450
+ ],
+ "STATIC": [
+  389,
+  389
+ ],
+ "DEPEND": [
+  423,
+  423
+ ],
+ "LINK": [
+  214,
+  214
+ ],
+ "PIN": [
+  257,
+  257
+ ],
+ "DRSynth": [
+  0,
+  1179
+ ],
+ "kol": {
+  "ejra": 4144,
+  "natije": 165760,
+  "hamkhan": 165760,
+  "sanjagh_rad": 1350,
+  "sanjagh_kol": 1350,
+  "azad_ghabul": 5290,
+  "azad_kol": 5290,
+  "barpa": 407,
+  "tls_barpa": 53460,
+  "afsha_drsynth": 0,
+  "ghat_drsynth": 0,
+  "barpa_naghes": 0,
+  "bi_aramesh": 0,
+  "tekrar": 297,
+  "tekrar_kavosh": 0,
+  "tekrar_ghavaed": 0,
+  "khata_of": 0,
+  "ghavaed": 0,
+  "shabake": 16
+ },
+ "salam": {
+  "salam_hibrid": [
+   1409,
+   1419
+  ],
+  "salam_klasik": [
+   233
+  ]
+ }
+}

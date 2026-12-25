@@ -1,0 +1,22 @@
+Corollary 1, R1 on installed paths                             28464278  counterexamples 0
+Corollary 1, R2                                                26409386  counterexamples 0
+Corollary 2, earlier phases                                     9642784  counterexamples 0
+Finer order, R2                                                65027032  counterexamples 0
+Lemma 1, violating scenarios                                 1268957782  counterexamples 0
+Lemma 4, R1 after a new pin                                     5459270  counterexamples 0
+Lemma 4, R1 after a rekeying                                    1995565  counterexamples 0
+Lemma 4, R1 during an outage                                    1075229  counterexamples 0
+Lemma 4, R2 after a critical pin of a committed flow             466073  counterexamples 0
+Lemma 4, R2 after a pin that is not critical                   17573602  counterexamples 0
+Proposition 1, size of the kill set                            41410113  counterexamples 0
+Proposition 1, value of h_p                                    28464278  counterexamples 0
+Theorem 4, R1 in window states                                  8297452  counterexamples 0
+Theorem 4, criterion                                           12027877  counterexamples 0
+Theorem 4, flows that can fail                                    10758  counterexamples 0
+Theorem 4, unsafe windows                                         10758  counterexamples 0
+Theorem 4, windows                                             12027877  counterexamples 0
+Theorem 7, R1 in all states                                    38044116  counterexamples 0
+Theorem 7, criterion for R2                                    11492047  counterexamples 0
+Theorem 7, transitions                                         13642738  counterexamples 0
+Theorem 7, unsafe transitions                                     18713  counterexamples 0
+networks 9000000, evaluated states under scenarios 13634383873, counterexamples 0

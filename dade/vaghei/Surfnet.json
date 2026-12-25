@@ -1,0 +1,342 @@
+{
+"topoloji": "Surfnet",
+"eslah": [],
+"gereh": [
+{
+"nam": "Arnhem",
+"lon": 5.91111,
+"lat": 51.98,
+"jamiat": 177359,
+"shahr": "Nijmegen",
+"keshvar": "NL"
+},
+{
+"nam": "Apeldoorn",
+"lon": 5.96944,
+"lat": 52.21,
+"jamiat": 136670,
+"shahr": "Apeldoorn",
+"keshvar": "NL"
+},
+{
+"nam": "Zutphen",
+"lon": 6.20139,
+"lat": 52.13833,
+"jamiat": 136670,
+"shahr": "Apeldoorn",
+"keshvar": "NL"
+},
+{
+"nam": "Enschede",
+"lon": 6.89583,
+"lat": 52.21833,
+"jamiat": 153655,
+"shahr": "Enschede",
+"keshvar": "NL"
+},
+{
+"nam": "Deventer",
+"lon": 6.16389,
+"lat": 52.255,
+"jamiat": 136670,
+"shahr": "Apeldoorn",
+"keshvar": "NL"
+},
+{
+"nam": "Zwolle",
+"lon": 6.09444,
+"lat": 52.5125,
+"jamiat": 129840,
+"shahr": "Zwolle",
+"keshvar": "NL"
+},
+{
+"nam": "Meppel",
+"lon": 6.19444,
+"lat": 52.69583,
+"jamiat": 129840,
+"shahr": "Zwolle",
+"keshvar": "NL"
+},
+{
+"nam": "Hoogeveen",
+"lon": 6.47639,
+"lat": 52.7225,
+"jamiat": 57909,
+"shahr": "Hardenberg",
+"keshvar": "NL"
+},
+{
+"nam": "Emmen",
+"lon": 6.90694,
+"lat": 52.77917,
+"jamiat": 57010,
+"shahr": "Emmen",
+"keshvar": "NL"
+},
+{
+"nam": "Winschoten",
+"lon": 7.03472,
+"lat": 53.14417,
+"jamiat": 28649,
+"shahr": "Delfzijl",
+"keshvar": "NL"
+},
+{
+"nam": "Groningen",
+"lon": 6.56667,
+"lat": 53.21917,
+"jamiat": 244807,
+"shahr": "Groningen",
+"keshvar": "NL"
+},
+{
+"nam": "Assen",
+"lon": 6.5625,
+"lat": 52.99667,
+"jamiat": 244807,
+"shahr": "Groningen",
+"keshvar": "NL"
+},
+{
+"nam": "Dwingeloo",
+"lon": 6.36944,
+"lat": 52.83417,
+"jamiat": 68836,
+"shahr": "Assen",
+"keshvar": "NL"
+},
+{
+"nam": "Leeuwarden",
+"lon": 5.80859,
+"lat": 53.20139,
+"jamiat": 124481,
+"shahr": "Leeuwarden",
+"keshvar": "NL"
+},
+{
+"nam": "Den Helder",
+"lon": 4.75933,
+"lat": 52.95988,
+"jamiat": 59569,
+"shahr": "Den Helder",
+"keshvar": "NL"
+},
+{
+"nam": "Alkmaar",
+"lon": 4.74861,
+"lat": 52.63167,
+"jamiat": 140085,
+"shahr": "Zaanstad",
+"keshvar": "NL"
+},
+{
+"nam": "Lelystad",
+"lon": 5.475,
+"lat": 52.50833,
+"jamiat": 176432,
+"shahr": "Almere Stad",
+"keshvar": "NL"
+},
+{
+"nam": "Amsterdam",
+"lon": 4.88969,
+"lat": 52.37403,
+"jamiat": 741636,
+"shahr": "Amsterdam",
+"keshvar": "NL"
+},
+{
+"nam": "Haarlem",
+"lon": 4.63683,
+"lat": 52.38084,
+"jamiat": 741636,
+"shahr": "Amsterdam",
+"keshvar": "NL"
+},
+{
+"nam": "Schiphol-Rijk",
+"lon": 4.75,
+"lat": 52.3,
+"jamiat": 741636,
+"shahr": "Amsterdam",
+"keshvar": "NL"
+},
+{
+"nam": "Lisse",
+"lon": 4.55694,
+"lat": 52.26,
+"jamiat": 162543,
+"shahr": "Haarlem",
+"keshvar": "NL"
+},
+{
+"nam": "Oegstgeest",
+"lon": 4.46944,
+"lat": 52.18,
+"jamiat": 474292,
+"shahr": "The Hague",
+"keshvar": "NL"
+},
+{
+"nam": "Leiden",
+"lon": 4.49306,
+"lat": 52.15833,
+"jamiat": 474292,
+"shahr": "The Hague",
+"keshvar": "NL"
+},
+{
+"nam": "Den Haag",
+"lon": 4.29861,
+"lat": 52.07667,
+"jamiat": 868135,
+"shahr": "Rotterdam",
+"keshvar": "NL"
+},
+{
+"nam": "Delft",
+"lon": 4.35556,
+"lat": 52.00667,
+"jamiat": 868135,
+"shahr": "Rotterdam",
+"keshvar": "NL"
+},
+{
+"nam": "Rotterdam",
+"lon": 4.47917,
+"lat": 51.9225,
+"jamiat": 868135,
+"shahr": "Rotterdam",
+"keshvar": "NL"
+},
+{
+"nam": "Hilversum",
+"lon": 5.17639,
+"lat": 52.22333,
+"jamiat": 376435,
+"shahr": "Utrecht",
+"keshvar": "NL"
+},
+{
+"nam": "Breukelen",
+"lon": 5.00139,
+"lat": 52.17417,
+"jamiat": 741636,
+"shahr": "Amsterdam",
+"keshvar": "NL"
+},
+{
+"nam": "Utrecht",
+"lon": 5.12222,
+"lat": 52.09083,
+"jamiat": 376435,
+"shahr": "Utrecht",
+"keshvar": "NL"
+},
+{
+"nam": "Wageningen",
+"lon": 5.66667,
+"lat": 51.97,
+"jamiat": 177359,
+"shahr": "Nijmegen",
+"keshvar": "NL"
+},
+{
+"nam": "Nijmegen",
+"lon": 5.85278,
+"lat": 51.8425,
+"jamiat": 177359,
+"shahr": "Nijmegen",
+"keshvar": "NL"
+},
+{
+"nam": "Venlo",
+"lon": 6.16806,
+"lat": 51.37,
+"jamiat": 101988,
+"shahr": "Venlo",
+"keshvar": "NL"
+},
+{
+"nam": "Heerlen",
+"lon": 5.98154,
+"lat": 50.88365,
+"jamiat": 265208,
+"shahr": "Aachen",
+"keshvar": "DE"
+},
+{
+"nam": "Maastricht",
+"lon": 5.68889,
+"lat": 50.84833,
+"jamiat": 122378,
+"shahr": "Maastricht",
+"keshvar": "NL"
+},
+{
+"nam": "Maasbracht",
+"lon": 5.88627,
+"lat": 51.13929,
+"jamiat": 48662,
+"shahr": "Weert",
+"keshvar": "NL"
+},
+{
+"nam": "Eindhoven",
+"lon": 5.47778,
+"lat": 51.44083,
+"jamiat": 235691,
+"shahr": "Eindhoven",
+"keshvar": "NL"
+},
+{
+"nam": "Den Bosch",
+"lon": 5.30417,
+"lat": 51.69917,
+"jamiat": 221947,
+"shahr": "Tilburg",
+"keshvar": "NL"
+},
+{
+"nam": "Nieuwegen",
+"lon": 5.08056,
+"lat": 52.02917,
+"jamiat": 376435,
+"shahr": "Utrecht",
+"keshvar": "NL"
+},
+{
+"nam": "Gouda",
+"lon": 4.70833,
+"lat": 52.01667,
+"jamiat": 868135,
+"shahr": "Rotterdam",
+"keshvar": "NL"
+},
+{
+"nam": "Dordrecht",
+"lon": 4.67361,
+"lat": 51.81,
+"jamiat": 868135,
+"shahr": "Rotterdam",
+"keshvar": "NL"
+},
+{
+"nam": "Tilburg",
+"lon": 5.0913,
+"lat": 51.55551,
+"jamiat": 221947,
+"shahr": "Tilburg",
+"keshvar": "NL"
+},
+{
+"nam": "Breda",
+"lon": 4.77596,
+"lat": 51.58656,
+"jamiat": 221947,
+"shahr": "Tilburg",
+"keshvar": "NL"
+}
+]
+}

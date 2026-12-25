@@ -1,0 +1,1353 @@
+{
+"topoloji": "Cogentco",
+"eslah": [
+[
+150,
+"miangin_hamsaye"
+],
+[
+151,
+"miangin_hamsaye"
+],
+[
+152,
+"miangin_hamsaye"
+],
+[
+153,
+"miangin_hamsaye"
+],
+[
+154,
+"miangin_hamsaye"
+],
+[
+155,
+"miangin_hamsaye"
+],
+[
+156,
+"miangin_hamsaye"
+],
+[
+157,
+"miangin_hamsaye"
+],
+[
+158,
+"miangin_hamsaye"
+],
+[
+159,
+"miangin_hamsaye"
+],
+[
+160,
+"miangin_hamsaye"
+],
+[
+92,
+"nam_mokhalef",
+5260,
+166
+]
+],
+"gereh": [
+{
+"nam": "Kiev",
+"lon": 30.5238,
+"lat": 50.45466,
+"jamiat": 2952301,
+"shahr": "Kyiv",
+"keshvar": "UA"
+},
+{
+"nam": "Brno",
+"lon": 16.60796,
+"lat": 49.19522,
+"jamiat": 379466,
+"shahr": "Brno",
+"keshvar": "CZ"
+},
+{
+"nam": "Prague",
+"lon": 14.42076,
+"lat": 50.08804,
+"jamiat": 1165581,
+"shahr": "Prague",
+"keshvar": "CZ"
+},
+{
+"nam": "Dresden",
+"lon": 13.73832,
+"lat": 51.05089,
+"jamiat": 564904,
+"shahr": "Dresden",
+"keshvar": "DE"
+},
+{
+"nam": "Berlin",
+"lon": 13.41053,
+"lat": 52.52437,
+"jamiat": 3426354,
+"shahr": "Berlin",
+"keshvar": "DE"
+},
+{
+"nam": "Hamburg",
+"lon": 10.0,
+"lat": 53.55,
+"jamiat": 1973896,
+"shahr": "Hamburg",
+"keshvar": "DE"
+},
+{
+"nam": "Glasgow",
+"lon": -4.25763,
+"lat": 55.86515,
+"jamiat": 626410,
+"shahr": "Glasgow",
+"keshvar": "GB"
+},
+{
+"nam": "Edinburgh",
+"lon": -3.2,
+"lat": 55.95,
+"jamiat": 514990,
+"shahr": "Edinburgh",
+"keshvar": "GB"
+},
+{
+"nam": "Newcastle",
+"lon": -1.61396,
+"lat": 54.97328,
+"jamiat": 300125,
+"shahr": "Newcastle upon Tyne",
+"keshvar": "GB"
+},
+{
+"nam": "Leeds",
+"lon": -1.54785,
+"lat": 53.79648,
+"jamiat": 536280,
+"shahr": "Leeds",
+"keshvar": "GB"
+},
+{
+"nam": "Liverpool Southport",
+"lon": -2.97794,
+"lat": 53.41058,
+"jamiat": 496770,
+"shahr": "Liverpool",
+"keshvar": "GB"
+},
+{
+"nam": "Manchester",
+"lon": -2.23743,
+"lat": 53.48095,
+"jamiat": 568996,
+"shahr": "Manchester",
+"keshvar": "GB"
+},
+{
+"nam": "Slough",
+"lon": -0.58333,
+"lat": 51.5,
+"jamiat": 329100,
+"shahr": "Brent",
+"keshvar": "GB"
+},
+{
+"nam": "London",
+"lon": -0.12574,
+"lat": 51.50853,
+"jamiat": 8961989,
+"shahr": "London",
+"keshvar": "GB"
+},
+{
+"nam": "Cambridge",
+"lon": 0.11667,
+"lat": 52.2,
+"jamiat": 145674,
+"shahr": "Cambridge",
+"keshvar": "GB"
+},
+{
+"nam": "Amsterdam",
+"lon": 4.88969,
+"lat": 52.37403,
+"jamiat": 741636,
+"shahr": "Amsterdam",
+"keshvar": "NL"
+},
+{
+"nam": "Munster",
+"lon": 7.62571,
+"lat": 51.96236,
+"jamiat": 308258,
+"shahr": "Münster",
+"keshvar": "DE"
+},
+{
+"nam": "Dortmund",
+"lon": 7.45,
+"lat": 51.51667,
+"jamiat": 588462,
+"shahr": "Dortmund",
+"keshvar": "DE"
+},
+{
+"nam": "Essen",
+"lon": 7.01667,
+"lat": 51.45,
+"jamiat": 593085,
+"shahr": "Essen",
+"keshvar": "DE"
+},
+{
+"nam": "Dusseldorf",
+"lon": 6.77616,
+"lat": 51.22172,
+"jamiat": 618685,
+"shahr": "Düsseldorf",
+"keshvar": "DE"
+},
+{
+"nam": "Mainz-Wiesbaden",
+"lon": 8.27111,
+"lat": 50.0,
+"jamiat": 288850,
+"shahr": "Wiesbaden",
+"keshvar": "DE"
+},
+{
+"nam": "Mannheim",
+"lon": 8.46472,
+"lat": 49.48833,
+"jamiat": 307960,
+"shahr": "Mannheim",
+"keshvar": "DE"
+},
+{
+"nam": "Stuttgart",
+"lon": 9.17702,
+"lat": 48.78232,
+"jamiat": 612663,
+"shahr": "Stuttgart",
+"keshvar": "DE"
+},
+{
+"nam": "Nuremberg",
+"lon": 11.06833,
+"lat": 49.44778,
+"jamiat": 515543,
+"shahr": "Nuremberg",
+"keshvar": "DE"
+},
+{
+"nam": "Munich",
+"lon": 11.57549,
+"lat": 48.13743,
+"jamiat": 1505005,
+"shahr": "Munich",
+"keshvar": "DE"
+},
+{
+"nam": "Vienna",
+"lon": 16.37208,
+"lat": 48.20849,
+"jamiat": 1691468,
+"shahr": "Vienna",
+"keshvar": "AT"
+},
+{
+"nam": "Bratislava",
+"lon": 17.10674,
+"lat": 48.14816,
+"jamiat": 423737,
+"shahr": "Bratislava",
+"keshvar": "SK"
+},
+{
+"nam": "Budapest",
+"lon": 19.03991,
+"lat": 47.49801,
+"jamiat": 1741041,
+"shahr": "Budapest",
+"keshvar": "HU"
+},
+{
+"nam": "Timisoara",
+"lon": 21.22722,
+"lat": 45.74944,
+"jamiat": 250849,
+"shahr": "Timişoara",
+"keshvar": "RO"
+},
+{
+"nam": "Bucharest",
+"lon": 26.10626,
+"lat": 44.43225,
+"jamiat": 1877155,
+"shahr": "Bucharest",
+"keshvar": "RO"
+},
+{
+"nam": "Galati",
+"lon": 28.05,
+"lat": 45.45,
+"jamiat": 217851,
+"shahr": "Galaţi",
+"keshvar": "RO"
+},
+{
+"nam": "Odessa",
+"lon": 30.73262,
+"lat": 46.47747,
+"jamiat": 1010537,
+"shahr": "Odesa",
+"keshvar": "UA"
+},
+{
+"nam": "Constanta",
+"lon": 28.65,
+"lat": 44.18333,
+"jamiat": 317832,
+"shahr": "Constanţa",
+"keshvar": "RO"
+},
+{
+"nam": "Balchik",
+"lon": 28.16667,
+"lat": 43.41667,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "BG"
+},
+{
+"nam": "Varna",
+"lon": 27.91667,
+"lat": 43.21667,
+"jamiat": 318737,
+"shahr": "Varna",
+"keshvar": "BG"
+},
+{
+"nam": "Burgas",
+"lon": 27.46781,
+"lat": 42.50606,
+"jamiat": 210646,
+"shahr": "Burgas",
+"keshvar": "BG"
+},
+{
+"nam": "Kapitan Andreevo",
+"lon": 26.31667,
+"lat": 41.71667,
+"jamiat": 180002,
+"shahr": "Edirne",
+"keshvar": "TR"
+},
+{
+"nam": "Sofia",
+"lon": 23.32415,
+"lat": 42.69751,
+"jamiat": 1152556,
+"shahr": "Sofia",
+"keshvar": "BG"
+},
+{
+"nam": "Rome",
+"lon": 12.4839,
+"lat": 41.89474,
+"jamiat": 2318895,
+"shahr": "Rome",
+"keshvar": "IT"
+},
+{
+"nam": "Arezzo",
+"lon": 11.87691,
+"lat": 43.46139,
+"jamiat": 100734,
+"shahr": "Arezzo",
+"keshvar": "IT"
+},
+{
+"nam": "Florence",
+"lon": 11.25,
+"lat": 43.76667,
+"jamiat": 367150,
+"shahr": "Florence",
+"keshvar": "IT"
+},
+{
+"nam": "Bologna",
+"lon": 11.33875,
+"lat": 44.49381,
+"jamiat": 394843,
+"shahr": "Bologna",
+"keshvar": "IT"
+},
+{
+"nam": "Padua-Venice",
+"lon": 12.32667,
+"lat": 45.43861,
+"jamiat": 147662,
+"shahr": "Mestre",
+"keshvar": "IT"
+},
+{
+"nam": "Genoa",
+"lon": 8.93386,
+"lat": 44.40632,
+"jamiat": 580097,
+"shahr": "Genoa",
+"keshvar": "IT"
+},
+{
+"nam": "Milan",
+"lon": 9.18951,
+"lat": 45.46427,
+"jamiat": 1371498,
+"shahr": "Milan",
+"keshvar": "IT"
+},
+{
+"nam": "Zurich",
+"lon": 8.55,
+"lat": 47.36667,
+"jamiat": 415367,
+"shahr": "Zürich",
+"keshvar": "CH"
+},
+{
+"nam": "Basel",
+"lon": 7.6,
+"lat": 47.56667,
+"jamiat": 177595,
+"shahr": "Basel",
+"keshvar": "CH"
+},
+{
+"nam": "Strasbourg",
+"lon": 7.75,
+"lat": 48.58333,
+"jamiat": 274845,
+"shahr": "Strasbourg",
+"keshvar": "FR"
+},
+{
+"nam": "Frankfurt",
+"lon": 8.68333,
+"lat": 50.11667,
+"jamiat": 650000,
+"shahr": "Frankfurt am Main",
+"keshvar": "DE"
+},
+{
+"nam": "Luxembourg",
+"lon": 6.13,
+"lat": 49.61167,
+"jamiat": 76684,
+"shahr": "Luxembourg",
+"keshvar": "LU"
+},
+{
+"nam": "Reims",
+"lon": 4.03333,
+"lat": 49.25,
+"jamiat": 196565,
+"shahr": "Reims",
+"keshvar": "FR"
+},
+{
+"nam": "Rouen",
+"lon": 1.09932,
+"lat": 49.44313,
+"jamiat": 116331,
+"shahr": "Rouen",
+"keshvar": "FR"
+},
+{
+"nam": "Caen",
+"lon": -0.35912,
+"lat": 49.18585,
+"jamiat": 110624,
+"shahr": "Caen",
+"keshvar": "FR"
+},
+{
+"nam": "Rennes",
+"lon": -1.68333,
+"lat": 48.08333,
+"jamiat": 227830,
+"shahr": "Rennes",
+"keshvar": "FR"
+},
+{
+"nam": "Nantes",
+"lon": -1.55336,
+"lat": 47.21725,
+"jamiat": 325070,
+"shahr": "Nantes",
+"keshvar": "FR"
+},
+{
+"nam": "Tours",
+"lon": 0.68333,
+"lat": 47.38333,
+"jamiat": 141621,
+"shahr": "Tours",
+"keshvar": "FR"
+},
+{
+"nam": "Poiters",
+"lon": 0.33333,
+"lat": 46.58333,
+"jamiat": 85960,
+"shahr": "Poitiers",
+"keshvar": "FR"
+},
+{
+"nam": "Bordeaux",
+"lon": -0.56667,
+"lat": 44.83333,
+"jamiat": 265328,
+"shahr": "Bordeaux",
+"keshvar": "FR"
+},
+{
+"nam": "Toulouse",
+"lon": 1.44367,
+"lat": 43.60426,
+"jamiat": 511684,
+"shahr": "Toulouse",
+"keshvar": "FR"
+},
+{
+"nam": "Montpellier",
+"lon": 3.88333,
+"lat": 43.6,
+"jamiat": 248252,
+"shahr": "Montpellier",
+"keshvar": "FR"
+},
+{
+"nam": "Marseille",
+"lon": 5.4,
+"lat": 43.3,
+"jamiat": 877215,
+"shahr": "Marseille",
+"keshvar": "FR"
+},
+{
+"nam": "Sophia",
+"lon": 23.32415,
+"lat": 42.69751,
+"jamiat": 1152556,
+"shahr": "Sofia",
+"keshvar": "BG"
+},
+{
+"nam": "Grenoble",
+"lon": 5.71667,
+"lat": 45.16667,
+"jamiat": 158552,
+"shahr": "Grenoble",
+"keshvar": "FR"
+},
+{
+"nam": "Lyon",
+"lon": 4.85,
+"lat": 45.75,
+"jamiat": 520774,
+"shahr": "Lyon",
+"keshvar": "FR"
+},
+{
+"nam": "Geneva",
+"lon": 6.14569,
+"lat": 46.20222,
+"jamiat": 201741,
+"shahr": "Geneva",
+"keshvar": "CH"
+},
+{
+"nam": "Bern",
+"lon": 7.44744,
+"lat": 46.94809,
+"jamiat": 121631,
+"shahr": "Bern",
+"keshvar": "CH"
+},
+{
+"nam": "Barcelona",
+"lon": 2.15899,
+"lat": 41.38879,
+"jamiat": 1686208,
+"shahr": "Barcelona",
+"keshvar": "ES"
+},
+{
+"nam": "Bilbao",
+"lon": -2.92528,
+"lat": 43.26271,
+"jamiat": 347342,
+"shahr": "Bilbao",
+"keshvar": "ES"
+},
+{
+"nam": "Santander",
+"lon": -3.80444,
+"lat": 43.46472,
+"jamiat": 173635,
+"shahr": "Santander",
+"keshvar": "ES"
+},
+{
+"nam": "Gijon",
+"lon": -5.66444,
+"lat": 43.54111,
+"jamiat": 271780,
+"shahr": "Gijón",
+"keshvar": "ES"
+},
+{
+"nam": "Leon",
+"lon": -5.56667,
+"lat": 42.6,
+"jamiat": 124772,
+"shahr": "León",
+"keshvar": "ES"
+},
+{
+"nam": "Vigo",
+"lon": -8.71667,
+"lat": 42.23333,
+"jamiat": 293642,
+"shahr": "Vigo",
+"keshvar": "ES"
+},
+{
+"nam": "San Sebastian",
+"lon": -1.97499,
+"lat": 43.31283,
+"jamiat": 185357,
+"shahr": "Donostia / San Sebastián",
+"keshvar": "ES"
+},
+{
+"nam": "Avila",
+"lon": -4.7,
+"lat": 40.65,
+"jamiat": 57657,
+"shahr": "Ávila",
+"keshvar": "ES"
+},
+{
+"nam": "Madrid",
+"lon": -3.70256,
+"lat": 40.4165,
+"jamiat": 3255944,
+"shahr": "Madrid",
+"keshvar": "ES"
+},
+{
+"nam": "Valencia",
+"lon": -0.37739,
+"lat": 39.46975,
+"jamiat": 824340,
+"shahr": "Valencia",
+"keshvar": "ES"
+},
+{
+"nam": "Alicante",
+"lon": -0.48149,
+"lat": 38.34517,
+"jamiat": 348901,
+"shahr": "Alicante",
+"keshvar": "ES"
+},
+{
+"nam": "Murcia",
+"lon": -1.11667,
+"lat": 37.98333,
+"jamiat": 471982,
+"shahr": "Murcia",
+"keshvar": "ES"
+},
+{
+"nam": "Granada",
+"lon": -3.60667,
+"lat": 37.18817,
+"jamiat": 233532,
+"shahr": "Granada",
+"keshvar": "ES"
+},
+{
+"nam": "Malaga",
+"lon": -4.42034,
+"lat": 36.72016,
+"jamiat": 592346,
+"shahr": "Málaga",
+"keshvar": "ES"
+},
+{
+"nam": "Sevilla",
+"lon": -5.98694,
+"lat": 37.37722,
+"jamiat": 686741,
+"shahr": "Sevilla",
+"keshvar": "ES"
+},
+{
+"nam": "Badajoz",
+"lon": -6.96667,
+"lat": 38.88333,
+"jamiat": 150530,
+"shahr": "Badajoz",
+"keshvar": "ES"
+},
+{
+"nam": "Lisbon",
+"lon": -9.13333,
+"lat": 38.71667,
+"jamiat": 517802,
+"shahr": "Lisbon",
+"keshvar": "PT"
+},
+{
+"nam": "Coimbra",
+"lon": -8.41667,
+"lat": 40.2,
+"jamiat": 140796,
+"shahr": "Coimbra",
+"keshvar": "PT"
+},
+{
+"nam": "Porto",
+"lon": -8.61667,
+"lat": 41.15,
+"jamiat": 252687,
+"shahr": "Porto",
+"keshvar": "PT"
+},
+{
+"nam": "Antwerp",
+"lon": 4.41667,
+"lat": 51.21667,
+"jamiat": 529247,
+"shahr": "Antwerp",
+"keshvar": "BE"
+},
+{
+"nam": "Brussels",
+"lon": 4.34878,
+"lat": 50.85045,
+"jamiat": 1019022,
+"shahr": "Brussels",
+"keshvar": "BE"
+},
+{
+"nam": "Bremen",
+"lon": 8.80777,
+"lat": 53.07516,
+"jamiat": 546501,
+"shahr": "Bremen",
+"keshvar": "DE"
+},
+{
+"nam": "Lille",
+"lon": 3.06667,
+"lat": 50.63333,
+"jamiat": 238695,
+"shahr": "Lille",
+"keshvar": "FR"
+},
+{
+"nam": "Paris",
+"lon": 2.3488,
+"lat": 48.85341,
+"jamiat": 2138551,
+"shahr": "Paris",
+"keshvar": "FR"
+},
+{
+"nam": "Montreal",
+"lon": -73.58781,
+"lat": 45.50884,
+"jamiat": 1762949,
+"shahr": "Montréal",
+"keshvar": "CA"
+},
+{
+"nam": "Albany",
+"lon": -73.75623,
+"lat": 42.65258,
+"jamiat": 101228,
+"shahr": "Albany",
+"keshvar": "US"
+},
+{
+"nam": "Worcester",
+"lon": -71.80229,
+"lat": 42.26259,
+"jamiat": 206518,
+"shahr": "Worcester",
+"keshvar": "US"
+},
+{
+"nam": "Boston",
+"lon": -71.05977,
+"lat": 42.35843,
+"jamiat": 653833,
+"shahr": "Boston",
+"keshvar": "US"
+},
+{
+"nam": "Providence",
+"lon": -71.41283,
+"lat": 41.82399,
+"jamiat": 190934,
+"shahr": "Providence",
+"keshvar": "US"
+},
+{
+"nam": "Stamford",
+"lon": -73.53873,
+"lat": 41.05343,
+"jamiat": 128874,
+"shahr": "Stamford",
+"keshvar": "US"
+},
+{
+"nam": "New York",
+"lon": -74.00597,
+"lat": 40.71427,
+"jamiat": 8804190,
+"shahr": "New York City",
+"keshvar": "US"
+},
+{
+"nam": "Philadelphia",
+"lon": -75.16379,
+"lat": 39.95234,
+"jamiat": 1573916,
+"shahr": "Philadelphia",
+"keshvar": "US"
+},
+{
+"nam": "Harrisburg",
+"lon": -76.88442,
+"lat": 40.2737,
+"jamiat": 50183,
+"shahr": "Harrisburg",
+"keshvar": "US"
+},
+{
+"nam": "Washington",
+"lon": -77.03637,
+"lat": 38.89511,
+"jamiat": 689545,
+"shahr": "Washington",
+"keshvar": "US"
+},
+{
+"nam": "Pittsburgh",
+"lon": -79.99589,
+"lat": 40.44062,
+"jamiat": 304391,
+"shahr": "Pittsburgh",
+"keshvar": "US"
+},
+{
+"nam": "Cleveland",
+"lon": -81.69541,
+"lat": 41.4995,
+"jamiat": 365379,
+"shahr": "Cleveland",
+"keshvar": "US"
+},
+{
+"nam": "Hamilton",
+"lon": -84.56134,
+"lat": 39.3995,
+"jamiat": 62407,
+"shahr": "Hamilton",
+"keshvar": "US"
+},
+{
+"nam": "Toronto",
+"lon": -80.60091,
+"lat": 40.46423,
+"jamiat": 19450,
+"shahr": "Weirton Heights",
+"keshvar": "US"
+},
+{
+"nam": "Buffalo",
+"lon": -78.87837,
+"lat": 42.88645,
+"jamiat": 258071,
+"shahr": "Buffalo",
+"keshvar": "US"
+},
+{
+"nam": "Toledo",
+"lon": -83.55521,
+"lat": 41.66394,
+"jamiat": 265638,
+"shahr": "Toledo",
+"keshvar": "US"
+},
+{
+"nam": "Columbus",
+"lon": -82.99879,
+"lat": 39.96118,
+"jamiat": 913175,
+"shahr": "Columbus",
+"keshvar": "US"
+},
+{
+"nam": "Indianapolis",
+"lon": -86.15804,
+"lat": 39.76838,
+"jamiat": 887642,
+"shahr": "Indianapolis",
+"keshvar": "US"
+},
+{
+"nam": "South Bend",
+"lon": -86.25001,
+"lat": 41.68338,
+"jamiat": 101516,
+"shahr": "South Bend",
+"keshvar": "US"
+},
+{
+"nam": "Chicago",
+"lon": -87.65005,
+"lat": 41.85003,
+"jamiat": 2664452,
+"shahr": "Chicago",
+"keshvar": "US"
+},
+{
+"nam": "Milwaukee",
+"lon": -87.90647,
+"lat": 43.0389,
+"jamiat": 563531,
+"shahr": "Milwaukee",
+"keshvar": "US"
+},
+{
+"nam": "Minneapolis",
+"lon": -93.26384,
+"lat": 44.97997,
+"jamiat": 410939,
+"shahr": "Minneapolis",
+"keshvar": "US"
+},
+{
+"nam": "Des Moines",
+"lon": -93.60911,
+"lat": 41.60054,
+"jamiat": 214133,
+"shahr": "Des Moines",
+"keshvar": "US"
+},
+{
+"nam": "Kansas City",
+"lon": -94.62746,
+"lat": 39.11417,
+"jamiat": 475378,
+"shahr": "Kansas City",
+"keshvar": "US"
+},
+{
+"nam": "St Louis",
+"lon": -90.19789,
+"lat": 38.62727,
+"jamiat": 279695,
+"shahr": "St. Louis",
+"keshvar": "US"
+},
+{
+"nam": "Louisville",
+"lon": -85.75941,
+"lat": 38.25424,
+"jamiat": 624444,
+"shahr": "Louisville",
+"keshvar": "US"
+},
+{
+"nam": "Nashville",
+"lon": -86.78444,
+"lat": 36.16589,
+"jamiat": 689447,
+"shahr": "Nashville",
+"keshvar": "US"
+},
+{
+"nam": "Charlotte",
+"lon": -80.84313,
+"lat": 35.22709,
+"jamiat": 911311,
+"shahr": "Charlotte",
+"keshvar": "US"
+},
+{
+"nam": "Atlanta",
+"lon": -84.38798,
+"lat": 33.749,
+"jamiat": 510823,
+"shahr": "Atlanta",
+"keshvar": "US"
+},
+{
+"nam": "Birmingham",
+"lon": -86.80249,
+"lat": 33.52066,
+"jamiat": 196357,
+"shahr": "Birmingham",
+"keshvar": "US"
+},
+{
+"nam": "Jacksonville",
+"lon": -81.65565,
+"lat": 30.33218,
+"jamiat": 1009833,
+"shahr": "Jacksonville",
+"keshvar": "US"
+},
+{
+"nam": "Orlando",
+"lon": -81.37924,
+"lat": 28.53834,
+"jamiat": 334854,
+"shahr": "Orlando",
+"keshvar": "US"
+},
+{
+"nam": "Tampa",
+"lon": -82.45843,
+"lat": 27.94752,
+"jamiat": 414547,
+"shahr": "Tampa",
+"keshvar": "US"
+},
+{
+"nam": "Miami",
+"lon": -80.19366,
+"lat": 25.77427,
+"jamiat": 487014,
+"shahr": "Miami",
+"keshvar": "US"
+},
+{
+"nam": "New Orleans",
+"lon": -90.07507,
+"lat": 29.95465,
+"jamiat": 362701,
+"shahr": "New Orleans",
+"keshvar": "US"
+},
+{
+"nam": "Jackson",
+"lon": -90.18481,
+"lat": 32.29876,
+"jamiat": 153701,
+"shahr": "Jackson",
+"keshvar": "US"
+},
+{
+"nam": "Tulsa",
+"lon": -95.99278,
+"lat": 36.15398,
+"jamiat": 413066,
+"shahr": "Tulsa",
+"keshvar": "US"
+},
+{
+"nam": "Oklahoma City",
+"lon": -97.51643,
+"lat": 35.46756,
+"jamiat": 681054,
+"shahr": "Oklahoma City",
+"keshvar": "US"
+},
+{
+"nam": "Fort Worth",
+"lon": -97.32085,
+"lat": 32.72541,
+"jamiat": 1008106,
+"shahr": "Fort Worth",
+"keshvar": "US"
+},
+{
+"nam": "Dallas",
+"lon": -96.80667,
+"lat": 32.78306,
+"jamiat": 1326087,
+"shahr": "Dallas",
+"keshvar": "US"
+},
+{
+"nam": "Memphis",
+"lon": -90.04898,
+"lat": 35.14953,
+"jamiat": 641608,
+"shahr": "New South Memphis",
+"keshvar": "US"
+},
+{
+"nam": "Houston",
+"lon": -95.36327,
+"lat": 29.76328,
+"jamiat": 2314157,
+"shahr": "Houston",
+"keshvar": "US"
+},
+{
+"nam": "Austin",
+"lon": -97.74306,
+"lat": 30.26715,
+"jamiat": 974447,
+"shahr": "Austin",
+"keshvar": "US"
+},
+{
+"nam": "San Antonio",
+"lon": -98.49363,
+"lat": 29.42412,
+"jamiat": 1526656,
+"shahr": "San Antonio",
+"keshvar": "US"
+},
+{
+"nam": "El Paso",
+"lon": -106.48693,
+"lat": 31.75872,
+"jamiat": 1512450,
+"shahr": "Ciudad Juárez",
+"keshvar": "MX"
+},
+{
+"nam": "Albuquerque",
+"lon": -106.65114,
+"lat": 35.08449,
+"jamiat": 564559,
+"shahr": "Albuquerque",
+"keshvar": "US"
+},
+{
+"nam": "Colorado Springs",
+"lon": -104.82136,
+"lat": 38.83388,
+"jamiat": 456568,
+"shahr": "Colorado Springs",
+"keshvar": "US"
+},
+{
+"nam": "Denver",
+"lon": -104.9847,
+"lat": 39.73915,
+"jamiat": 729019,
+"shahr": "Denver",
+"keshvar": "US"
+},
+{
+"nam": "Salt Lake City",
+"lon": -111.89105,
+"lat": 40.76078,
+"jamiat": 215548,
+"shahr": "Salt Lake City",
+"keshvar": "US"
+},
+{
+"nam": "Boise",
+"lon": -116.20345,
+"lat": 43.6135,
+"jamiat": 235684,
+"shahr": "Boise",
+"keshvar": "US"
+},
+{
+"nam": "Sacramento",
+"lon": -121.4944,
+"lat": 38.58157,
+"jamiat": 524943,
+"shahr": "Sacramento",
+"keshvar": "US"
+},
+{
+"nam": "Oakland",
+"lon": -122.2708,
+"lat": 37.80437,
+"jamiat": 827526,
+"shahr": "San Francisco",
+"keshvar": "US"
+},
+{
+"nam": "San Francisco",
+"lon": -122.41942,
+"lat": 37.77493,
+"jamiat": 827526,
+"shahr": "San Francisco",
+"keshvar": "US"
+},
+{
+"nam": "Santa Clara",
+"lon": -121.95524,
+"lat": 37.35411,
+"jamiat": 997368,
+"shahr": "San Jose",
+"keshvar": "US"
+},
+{
+"nam": "Los Angeles",
+"lon": -118.24368,
+"lat": 34.05223,
+"jamiat": 3820914,
+"shahr": "Los Angeles",
+"keshvar": "US"
+},
+{
+"nam": "Orange County",
+"lon": -117.85311,
+"lat": 33.78779,
+"jamiat": 350742,
+"shahr": "Anaheim",
+"keshvar": "US"
+},
+{
+"nam": "San Diego",
+"lon": -117.15726,
+"lat": 32.71533,
+"jamiat": 1404452,
+"shahr": "San Diego",
+"keshvar": "US"
+},
+{
+"nam": "Phoenix",
+"lon": -112.07404,
+"lat": 33.44838,
+"jamiat": 1650070,
+"shahr": "Phoenix",
+"keshvar": "US"
+},
+{
+"nam": "Portland",
+"lon": -122.67621,
+"lat": 45.52345,
+"jamiat": 652503,
+"shahr": "Portland",
+"keshvar": "US"
+},
+{
+"nam": "Dublin",
+"lon": -6.26719,
+"lat": 53.34399,
+"jamiat": 1024027,
+"shahr": "Dublin",
+"keshvar": "IE"
+},
+{
+"nam": "",
+"lon": 23.552543333333332,
+"lat": 44.29306666666667,
+"jamiat": 234140,
+"shahr": "Craiova",
+"keshvar": "RO"
+},
+{
+"nam": "",
+"lon": 25.249026666666666,
+"lat": 42.94881,
+"jamiat": 48133,
+"shahr": "Gabrovo",
+"keshvar": "BG"
+},
+{
+"nam": "",
+"lon": 14.349375,
+"lat": 46.82355,
+"jamiat": 100316,
+"shahr": "Klagenfurt am Wörthersee",
+"keshvar": "AT"
+},
+{
+"nam": "",
+"lon": 5.97111,
+"lat": 49.14833333333333,
+"jamiat": 123914,
+"shahr": "Metz",
+"keshvar": "FR"
+},
+{
+"nam": "",
+"lon": 16.129005,
+"lat": 43.551915,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "HR"
+},
+{
+"nam": "",
+"lon": 2.49533,
+"lat": 42.86435,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "FR"
+},
+{
+"nam": "",
+"lon": -3.0293166666666664,
+"lat": 52.77498,
+"jamiat": 76782,
+"shahr": "Shrewsbury",
+"keshvar": "GB"
+},
+{
+"nam": "",
+"lon": -78.93975,
+"lat": 37.061099999999996,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -90.18481,
+"lat": 32.29876,
+"jamiat": 153701,
+"shahr": "Jackson",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -87.12509333333333,
+"lat": 33.18947333333333,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "",
+"lon": -91.87438333333334,
+"lat": 30.672230000000003,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "US"
+},
+{
+"nam": "Baltimore",
+"lon": -76.61219,
+"lat": 39.29038,
+"jamiat": 585708,
+"shahr": "Baltimore",
+"keshvar": "US"
+}
+]
+}

@@ -1,0 +1,206 @@
+{
+"topoloji": "AttMpls",
+"eslah": [],
+"gereh": [
+{
+"nam": "SNFN",
+"lon": -122.41942,
+"lat": 37.77493,
+"jamiat": 827526,
+"shahr": "San Francisco",
+"keshvar": "US"
+},
+{
+"nam": "SCRM",
+"lon": -121.4944,
+"lat": 38.58157,
+"jamiat": 524943,
+"shahr": "Sacramento",
+"keshvar": "US"
+},
+{
+"nam": "PTLD",
+"lon": -122.67621,
+"lat": 45.52345,
+"jamiat": 652503,
+"shahr": "Portland",
+"keshvar": "US"
+},
+{
+"nam": "STTL",
+"lon": -122.33207,
+"lat": 47.60621,
+"jamiat": 780995,
+"shahr": "Seattle",
+"keshvar": "US"
+},
+{
+"nam": "SLKC",
+"lon": -111.89105,
+"lat": 40.76078,
+"jamiat": 215548,
+"shahr": "Salt Lake City",
+"keshvar": "US"
+},
+{
+"nam": "LA03",
+"lon": -118.24368,
+"lat": 34.05223,
+"jamiat": 3820914,
+"shahr": "Los Angeles",
+"keshvar": "US"
+},
+{
+"nam": "SNDG",
+"lon": -117.15726,
+"lat": 32.71533,
+"jamiat": 1404452,
+"shahr": "San Diego",
+"keshvar": "US"
+},
+{
+"nam": "PHNX",
+"lon": -112.07404,
+"lat": 33.44838,
+"jamiat": 1650070,
+"shahr": "Phoenix",
+"keshvar": "US"
+},
+{
+"nam": "DNVR",
+"lon": -104.9847,
+"lat": 39.73915,
+"jamiat": 729019,
+"shahr": "Denver",
+"keshvar": "US"
+},
+{
+"nam": "KSCY",
+"lon": -94.62746,
+"lat": 39.11417,
+"jamiat": 475378,
+"shahr": "Kansas City",
+"keshvar": "US"
+},
+{
+"nam": "CHCG",
+"lon": -87.65005,
+"lat": 41.85003,
+"jamiat": 2664452,
+"shahr": "Chicago",
+"keshvar": "US"
+},
+{
+"nam": "CLEV",
+"lon": -81.69541,
+"lat": 41.4995,
+"jamiat": 365379,
+"shahr": "Cleveland",
+"keshvar": "US"
+},
+{
+"nam": "NY54",
+"lon": -74.00597,
+"lat": 40.71427,
+"jamiat": 8804190,
+"shahr": "New York City",
+"keshvar": "US"
+},
+{
+"nam": "CMBR",
+"lon": -71.10561,
+"lat": 42.3751,
+"jamiat": 653833,
+"shahr": "Boston",
+"keshvar": "US"
+},
+{
+"nam": "PHLA",
+"lon": -75.16379,
+"lat": 39.95234,
+"jamiat": 1573916,
+"shahr": "Philadelphia",
+"keshvar": "US"
+},
+{
+"nam": "WASH",
+"lon": -77.03637,
+"lat": 38.89511,
+"jamiat": 689545,
+"shahr": "Washington",
+"keshvar": "US"
+},
+{
+"nam": "RLGH",
+"lon": -78.63861,
+"lat": 35.7721,
+"jamiat": 482295,
+"shahr": "Raleigh",
+"keshvar": "US"
+},
+{
+"nam": "ATLN",
+"lon": -84.38798,
+"lat": 33.749,
+"jamiat": 510823,
+"shahr": "Atlanta",
+"keshvar": "US"
+},
+{
+"nam": "NSVL",
+"lon": -86.78444,
+"lat": 36.16589,
+"jamiat": 689447,
+"shahr": "Nashville",
+"keshvar": "US"
+},
+{
+"nam": "STLS",
+"lon": -90.19789,
+"lat": 38.62727,
+"jamiat": 279695,
+"shahr": "St. Louis",
+"keshvar": "US"
+},
+{
+"nam": "DLLS",
+"lon": -96.80667,
+"lat": 32.78306,
+"jamiat": 1326087,
+"shahr": "Dallas",
+"keshvar": "US"
+},
+{
+"nam": "SNAN",
+"lon": -98.49363,
+"lat": 29.42412,
+"jamiat": 1526656,
+"shahr": "San Antonio",
+"keshvar": "US"
+},
+{
+"nam": "HSTN",
+"lon": -95.36327,
+"lat": 29.76328,
+"jamiat": 2314157,
+"shahr": "Houston",
+"keshvar": "US"
+},
+{
+"nam": "NWOR",
+"lon": -90.07507,
+"lat": 29.95465,
+"jamiat": 362701,
+"shahr": "New Orleans",
+"keshvar": "US"
+},
+{
+"nam": "ORLD",
+"lon": -81.37924,
+"lat": 28.53834,
+"jamiat": 334854,
+"shahr": "Orlando",
+"keshvar": "US"
+}
+]
+}

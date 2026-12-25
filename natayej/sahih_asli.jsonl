@@ -1,0 +1,48 @@
+{"topoloji": "Abilene", "bazr": 1, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 5, "senario": 14, "zaman": 0.162, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Garr201201", "bazr": 1, "vaziat": "infeasible", "vaziat_z3": "infeasible", "tekrar": 9, "senario": 33, "zaman": 0.233}
+{"topoloji": "AttMpls", "bazr": 1, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 14, "senario": 53, "zaman": 0.539, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Bics", "bazr": 1, "vaziat": "infeasible", "vaziat_z3": "infeasible", "tekrar": 3, "senario": 7, "zaman": 0.074}
+{"topoloji": "Janetbackbone", "bazr": 1, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 12, "senario": 41, "zaman": 0.4, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Geant2012", "bazr": 1, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 14, "senario": 49, "zaman": 0.496, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Bellcanada", "bazr": 1, "vaziat": "infeasible", "vaziat_z3": "infeasible", "tekrar": 4, "senario": 16, "zaman": 0.197}
+{"topoloji": "Surfnet", "bazr": 1, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 19, "senario": 58, "zaman": 0.778, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Dfn", "bazr": 1, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 12, "senario": 50, "zaman": 0.57, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Uninett2011", "bazr": 1, "vaziat": "infeasible", "vaziat_z3": "infeasible", "tekrar": 16, "senario": 67, "zaman": 0.762}
+{"topoloji": "Colt", "bazr": 1, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 21, "senario": 74, "zaman": 1.802, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Interoute", "bazr": 1, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 21, "senario": 71, "zaman": 1.971, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Deltacom", "bazr": 1, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 24, "senario": 81, "zaman": 1.7, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Ion", "bazr": 1, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 19, "senario": 57, "zaman": 1.902, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "GtsCe", "bazr": 1, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 28, "senario": 73, "zaman": 3.217, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Cogentco", "bazr": 1, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 34, "senario": 69, "zaman": 4.06, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Abilene", "bazr": 2, "vaziat": "infeasible", "vaziat_z3": "infeasible", "tekrar": 3, "senario": 9, "zaman": 0.074}
+{"topoloji": "Garr201201", "bazr": 2, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 11, "senario": 39, "zaman": 0.374, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "AttMpls", "bazr": 2, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 12, "senario": 51, "zaman": 0.476, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Bics", "bazr": 2, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 12, "senario": 53, "zaman": 0.45, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Janetbackbone", "bazr": 2, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 14, "senario": 49, "zaman": 0.46, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Geant2012", "bazr": 2, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 8, "senario": 35, "zaman": 0.28, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Bellcanada", "bazr": 2, "vaziat": "infeasible", "vaziat_z3": "infeasible", "tekrar": 7, "senario": 28, "zaman": 0.391}
+{"topoloji": "Surfnet", "bazr": 2, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 12, "senario": 48, "zaman": 0.595, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Dfn", "bazr": 2, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 16, "senario": 52, "zaman": 0.881, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Uninett2011", "bazr": 2, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 18, "senario": 65, "zaman": 1.102, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Colt", "bazr": 2, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 16, "senario": 61, "zaman": 1.726, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Interoute", "bazr": 2, "vaziat": "infeasible", "vaziat_z3": "infeasible", "tekrar": 10, "senario": 45, "zaman": 1.054}
+{"topoloji": "Deltacom", "bazr": 2, "vaziat": "infeasible", "vaziat_z3": "infeasible", "tekrar": 9, "senario": 35, "zaman": 0.712}
+{"topoloji": "Ion", "bazr": 2, "vaziat": "infeasible", "vaziat_z3": "infeasible", "tekrar": 10, "senario": 41, "zaman": 0.906}
+{"topoloji": "GtsCe", "bazr": 2, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 22, "senario": 71, "zaman": 2.385, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Cogentco", "bazr": 2, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 42, "senario": 106, "zaman": 5.05, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Abilene", "bazr": 3, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 5, "senario": 16, "zaman": 0.13, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Garr201201", "bazr": 3, "vaziat": "infeasible", "vaziat_z3": "infeasible", "tekrar": 3, "senario": 8, "zaman": 0.089}
+{"topoloji": "AttMpls", "bazr": 3, "vaziat": "infeasible", "vaziat_z3": "infeasible", "tekrar": 2, "senario": 6, "zaman": 0.061}
+{"topoloji": "Bics", "bazr": 3, "vaziat": "infeasible", "vaziat_z3": "infeasible", "tekrar": 8, "senario": 33, "zaman": 0.197}
+{"topoloji": "Janetbackbone", "bazr": 3, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 14, "senario": 54, "zaman": 0.571, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Geant2012", "bazr": 3, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 11, "senario": 47, "zaman": 0.375, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Bellcanada", "bazr": 3, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 10, "senario": 39, "zaman": 0.462, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Surfnet", "bazr": 3, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 12, "senario": 43, "zaman": 0.563, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Dfn", "bazr": 3, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 14, "senario": 53, "zaman": 0.699, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Uninett2011", "bazr": 3, "vaziat": "infeasible", "vaziat_z3": "infeasible", "tekrar": 15, "senario": 57, "zaman": 0.93}
+{"topoloji": "Colt", "bazr": 3, "vaziat": "infeasible", "vaziat_z3": "infeasible", "tekrar": 9, "senario": 46, "zaman": 0.857}
+{"topoloji": "Interoute", "bazr": 3, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 15, "senario": 57, "zaman": 1.498, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Deltacom", "bazr": 3, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 21, "senario": 69, "zaman": 1.94, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Ion", "bazr": 3, "vaziat": "infeasible", "vaziat_z3": "infeasible", "tekrar": 14, "senario": 49, "zaman": 1.126}
+{"topoloji": "GtsCe", "bazr": 3, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 46, "senario": 93, "zaman": 6.372, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}
+{"topoloji": "Cogentco", "bazr": 3, "vaziat": "verified", "vaziat_z3": "verified", "tekrar": 33, "senario": 90, "zaman": 4.509, "momayez_r1": 0, "momayez_r2": 0, "khata_ghid": 0}

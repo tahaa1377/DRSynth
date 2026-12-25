@@ -1,0 +1,5 @@
+fault 1, Lemma 1 without the exclusion of pinned channels: COUNTEREXAMPLE Lemma 1, violation through the same path
+fault 2, Lemma 1 with blackholes on the channels of the target path: COUNTEREXAMPLE Lemma 1, violation through the same path
+fault 3, Algorithm 2 without the cost of the unprotection: COUNTEREXAMPLE Algorithm 2 and Corollary 1, R1
+fault 4, Theorem 3 with a synthesis step that ignores the scenarios collected for R2: COUNTEREXAMPLE Theorem 3, old scenario
+fault 5, Theorem 4 with a check before the last critical pin: COUNTEREXAMPLE Theorem 4, equivalence

@@ -1,0 +1,25 @@
+\begin{tabularx}{\linewidth}{@{}llZZZZZZZZZ@{}}
+\toprule
+\textbf{Network} & \textbf{Setting} & \textbf{Verified} & \textbf{Infeasible} & \textbf{DRSynth, s} & \textbf{QSMT, s} & \textbf{Speedup} & \textbf{Iterations} & \textbf{Scenarios in $\Sigma'$} & \textbf{Scenarios, $\log_{10}$} & \textbf{$|D^{*}|$} \\
+\midrule
+BA-25 & defaults & 3 & 0 & 0.29 & 0.96 & 3.3 & 10.0 & 37 & 11 & 21 \\
+BA-50 & defaults & 3 & 0 & 0.34 & 1.85 & 5.4 & 11.7 & 46 & 21 & 34 \\
+BA-100 & defaults & 2 & 1 & 0.52 & 4.65 & 9.0 & 12.3 & 46 & 41 & 47 \\
+BA-200 & defaults & 2 & 1 & 0.89 & 7.33 & 8.2 & 9.3 & 38 & 82 & 69 \\
+BA-400 & defaults & 3 & 0 & 3.65 & 31.67 & 8.7 & 18.3 & 75 & 162 & 86 \\
+BA-800 & defaults & 3 & 0 & 14.37 & 67.99 & 4.7 & 21.0 & 73 & 321 & 100 \\
+BA-1600 & defaults & 3 & 0 & 67.95 & 334.29 & 4.9 & 24.0 & 87 & 641 & 118 \\
+\midrule
+BA-100 & 20 flows & 3 & 0 & 0.40 & 1.89 & 4.8 & 10.0 & 35 & 41 & 30 \\
+BA-100 & 80 flows & 2 & 1 & 1.56 & 9.76 & 6.3 & 16.3 & 76 & 41 & 69 \\
+BA-100 & 160 flows & 1 & 2 & 1.83 & 12.50 & 6.8 & 20.0 & 100 & 41 & 83 \\
+\midrule
+BA-100 & 4 phases & 1 & 2 & 0.23 & 1.58 & 6.8 & 5.0 & 18 & 41 & 47 \\
+BA-100 & 8 phases & 2 & 1 & 0.76 & 4.70 & 6.2 & 13.7 & 47 & 41 & 47 \\
+BA-100 & 10 phases & 2 & 1 & 0.97 & 4.68 & 4.8 & 12.7 & 42 & 41 & 47 \\
+\midrule
+BA-100 & 2 shortest paths & 2 & 1 & 0.66 & 1.81 & 2.7 & 11.7 & 36 & 41 & 42 \\
+BA-100 & 6 shortest paths & 2 & 1 & 0.65 & 5.48 & 8.5 & 10.3 & 46 & 41 & 54 \\
+BA-100 & 8 shortest paths & 2 & 1 & 1.22 & 5.31 & 4.4 & 14.0 & 57 & 41 & 57 \\
+\bottomrule
+\end{tabularx}

@@ -1,0 +1,5 @@
+runs 12, failed runs 0
+BA-200, 80 flows: verdicts {'verified': 2, 'infeasible': 1}, time mean 3.66 min 1.82 max 7.05 s, iterations [24, 3, 23], scenarios [116, 10, 113], audits of verified plans (SMT r1, r2, combinatorial r1, r2, constraint violations) [(0, 0, 0, 0, 0), (0, 0, 0, 0, 0)]
+BA-400, 160 flows: verdicts {'verified': 2, 'infeasible': 1}, time mean 8.64 min 6.91 max 10.57 s, iterations [40, 52, 33], scenarios [212, 222, 174], audits of verified plans (SMT r1, r2, combinatorial r1, r2, constraint violations) [(0, 0, 0, 0, 0), (0, 0, 0, 0, 0)]
+BA-800, 320 flows: verdicts {'verified': 3}, time mean 61.45 min 55.17 max 68.60 s, iterations [112, 99, 89], scenarios [418, 435, 421], audits of verified plans (SMT r1, r2, combinatorial r1, r2, constraint violations) [(0, 0, 0, 0, 0), (0, 0, 0, 0, 0), (0, 0, 0, 0, 0)]
+BA-1600, 640 flows: verdicts {'infeasible': 3}, time mean 170.12 min 86.58 max 215.70 s, iterations [30, 89, 78], scenarios [161, 475, 422], audits of verified plans (SMT r1, r2, combinatorial r1, r2, constraint violations) []

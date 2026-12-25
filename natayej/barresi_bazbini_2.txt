@@ -1,0 +1,3 @@
+Lemma 1 and Corollary 1: 1000000 networks, 1425806 flows, 213864549 violating scenarios, no counterexample
+Theorem 3: 20000 instances, 3937 feasible, 16063 infeasible, 1.4 iterations on average, at most 5, verdicts equal to exhaustive search
+Theorem 4: 1000000 windows, 6925441 states, 551893 critical pins, 36 unsafe windows, equivalence and exceptions as stated

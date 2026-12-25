@@ -1,0 +1,6 @@
+instances 160, verdicts {'verified': 122, 'infeasible': 38}, equal to the second engine 160
+returned plans without any violation 122
+infeasible with a core 38, with a verified repair 38, repairs without any violation 38
+cores with phase budgets 18, cores without 20
+relaxed pairs 179 of 1165, postponed flows 23, waived flows 52
+mean time 1.30 s, longest 10.79 s

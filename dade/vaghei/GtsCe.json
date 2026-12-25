@@ -1,0 +1,1115 @@
+{
+"topoloji": "GtsCe",
+"eslah": [
+[
+120,
+"miangin_hamsaye"
+],
+[
+121,
+"miangin_hamsaye"
+],
+[
+122,
+"miangin_hamsaye"
+],
+[
+123,
+"miangin_hamsaye"
+],
+[
+124,
+"miangin_hamsaye"
+]
+],
+"gereh": [
+{
+"nam": "Sarajevo",
+"lon": 18.35644,
+"lat": 43.84864,
+"jamiat": 696731,
+"shahr": "Sarajevo",
+"keshvar": "BA"
+},
+{
+"nam": "Bucuresti",
+"lon": 26.10626,
+"lat": 44.43225,
+"jamiat": 1877155,
+"shahr": "Bucharest",
+"keshvar": "RO"
+},
+{
+"nam": "Sofia",
+"lon": 23.32415,
+"lat": 42.69751,
+"jamiat": 1152556,
+"shahr": "Sofia",
+"keshvar": "BG"
+},
+{
+"nam": "Istanbul",
+"lon": 28.94966,
+"lat": 41.01384,
+"jamiat": 15701602,
+"shahr": "Istanbul",
+"keshvar": "TR"
+},
+{
+"nam": "Istanbul",
+"lon": 28.94966,
+"lat": 41.01384,
+"jamiat": 15701602,
+"shahr": "Istanbul",
+"keshvar": "TR"
+},
+{
+"nam": "Ankara",
+"lon": 32.85427,
+"lat": 39.91987,
+"jamiat": 3517182,
+"shahr": "Ankara",
+"keshvar": "TR"
+},
+{
+"nam": "Skopje",
+"lon": 21.43333,
+"lat": 42.0,
+"jamiat": 474889,
+"shahr": "Skopje",
+"keshvar": "MK"
+},
+{
+"nam": "Pristina",
+"lon": 21.16688,
+"lat": 42.67272,
+"jamiat": 550000,
+"shahr": "Pristina",
+"keshvar": "XK"
+},
+{
+"nam": "Podgorica",
+"lon": 19.26361,
+"lat": 42.44111,
+"jamiat": 236852,
+"shahr": "Podgorica",
+"keshvar": "ME"
+},
+{
+"nam": "Tirane",
+"lon": 19.81889,
+"lat": 41.3275,
+"jamiat": 418495,
+"shahr": "Tirana",
+"keshvar": "AL"
+},
+{
+"nam": "Athina",
+"lon": 23.71622,
+"lat": 37.97945,
+"jamiat": 664046,
+"shahr": "Athens",
+"keshvar": "GR"
+},
+{
+"nam": "Kyiv",
+"lon": 30.4497,
+"lat": 50.40169,
+"jamiat": 2952301,
+"shahr": "Kyiv",
+"keshvar": "UA"
+},
+{
+"nam": "Warszawa",
+"lon": 21.01178,
+"lat": 52.22977,
+"jamiat": 1702139,
+"shahr": "Warsaw",
+"keshvar": "PL"
+},
+{
+"nam": "Vilnius",
+"lon": 25.2798,
+"lat": 54.68916,
+"jamiat": 542366,
+"shahr": "Vilnius",
+"keshvar": "LT"
+},
+{
+"nam": "Tallinn",
+"lon": 24.75353,
+"lat": 59.43696,
+"jamiat": 394024,
+"shahr": "Tallinn",
+"keshvar": "EE"
+},
+{
+"nam": "Riga",
+"lon": 24.10589,
+"lat": 56.946,
+"jamiat": 742572,
+"shahr": "Riga",
+"keshvar": "LV"
+},
+{
+"nam": "Helsinki",
+"lon": 24.93545,
+"lat": 60.16952,
+"jamiat": 658864,
+"shahr": "Helsinki",
+"keshvar": "FI"
+},
+{
+"nam": "Stockholm",
+"lon": 18.0649,
+"lat": 59.33258,
+"jamiat": 1515017,
+"shahr": "Stockholm",
+"keshvar": "SE"
+},
+{
+"nam": "Sankt Peterburg",
+"lon": 30.26417,
+"lat": 59.89444,
+"jamiat": 5351935,
+"shahr": "Saint Petersburg",
+"keshvar": "RU"
+},
+{
+"nam": "Moskva",
+"lon": 37.61556,
+"lat": 55.75222,
+"jamiat": 10381222,
+"shahr": "Moscow",
+"keshvar": "RU"
+},
+{
+"nam": "Frankfurt am Main",
+"lon": 8.68333,
+"lat": 50.11667,
+"jamiat": 650000,
+"shahr": "Frankfurt am Main",
+"keshvar": "DE"
+},
+{
+"nam": "Berlin",
+"lon": 13.41053,
+"lat": 52.52437,
+"jamiat": 3426354,
+"shahr": "Berlin",
+"keshvar": "DE"
+},
+{
+"nam": "Wien",
+"lon": 16.37208,
+"lat": 48.20849,
+"jamiat": 1691468,
+"shahr": "Vienna",
+"keshvar": "AT"
+},
+{
+"nam": "Bratislava",
+"lon": 17.10674,
+"lat": 48.14816,
+"jamiat": 423737,
+"shahr": "Bratislava",
+"keshvar": "SK"
+},
+{
+"nam": "Budapest",
+"lon": 19.03991,
+"lat": 47.49801,
+"jamiat": 1741041,
+"shahr": "Budapest",
+"keshvar": "HU"
+},
+{
+"nam": "Zagreb",
+"lon": 15.97798,
+"lat": 45.81444,
+"jamiat": 663592,
+"shahr": "Zagreb",
+"keshvar": "HR"
+},
+{
+"nam": "Ljubljana",
+"lon": 14.50513,
+"lat": 46.05108,
+"jamiat": 272220,
+"shahr": "Ljubljana",
+"keshvar": "SI"
+},
+{
+"nam": "Kobenhavn",
+"lon": 12.56553,
+"lat": 55.67594,
+"jamiat": 1153615,
+"shahr": "Copenhagen",
+"keshvar": "DK"
+},
+{
+"nam": "Hamburg",
+"lon": 10.0,
+"lat": 53.55,
+"jamiat": 1973896,
+"shahr": "Hamburg",
+"keshvar": "DE"
+},
+{
+"nam": "Gdansk",
+"lon": 18.64637,
+"lat": 54.35205,
+"jamiat": 487371,
+"shahr": "Gdańsk",
+"keshvar": "PL"
+},
+{
+"nam": "Gdynia",
+"lon": 18.53188,
+"lat": 54.51889,
+"jamiat": 487371,
+"shahr": "Gdańsk",
+"keshvar": "PL"
+},
+{
+"nam": "Slupsk",
+"lon": 17.02872,
+"lat": 54.46405,
+"jamiat": 98608,
+"shahr": "Słupsk",
+"keshvar": "PL"
+},
+{
+"nam": "Koszalin",
+"lon": 16.17222,
+"lat": 54.19438,
+"jamiat": 107450,
+"shahr": "Koszalin",
+"keshvar": "PL"
+},
+{
+"nam": "Kolobrzeg",
+"lon": 15.58342,
+"lat": 54.17565,
+"jamiat": 44377,
+"shahr": "Kołobrzeg",
+"keshvar": "PL"
+},
+{
+"nam": "Szczecin",
+"lon": 14.55302,
+"lat": 53.42894,
+"jamiat": 395513,
+"shahr": "Szczecin",
+"keshvar": "PL"
+},
+{
+"nam": "Poznan",
+"lon": 16.96667,
+"lat": 52.41667,
+"jamiat": 536151,
+"shahr": "Poznań",
+"keshvar": "PL"
+},
+{
+"nam": "Inowroclaw",
+"lon": 18.26388,
+"lat": 52.79886,
+"jamiat": 77597,
+"shahr": "Inowrocław",
+"keshvar": "PL"
+},
+{
+"nam": "Bydgoszcz",
+"lon": 18.00762,
+"lat": 53.1235,
+"jamiat": 330038,
+"shahr": "Bydgoszcz",
+"keshvar": "PL"
+},
+{
+"nam": "Tczew",
+"lon": 18.77787,
+"lat": 54.09242,
+"jamiat": 60133,
+"shahr": "Tczew",
+"keshvar": "PL"
+},
+{
+"nam": "Olsztyn",
+"lon": 20.48333,
+"lat": 53.78333,
+"jamiat": 169793,
+"shahr": "Olsztyn",
+"keshvar": "PL"
+},
+{
+"nam": "Wloclawek",
+"lon": 19.0678,
+"lat": 52.64817,
+"jamiat": 120339,
+"shahr": "Włocławek",
+"keshvar": "PL"
+},
+{
+"nam": "Torun",
+"lon": 18.59814,
+"lat": 53.01375,
+"jamiat": 196935,
+"shahr": "Toruń",
+"keshvar": "PL"
+},
+{
+"nam": "Konin",
+"lon": 18.25121,
+"lat": 52.22338,
+"jamiat": 81258,
+"shahr": "Konin",
+"keshvar": "PL"
+},
+{
+"nam": "Leszno",
+"lon": 16.57494,
+"lat": 51.84034,
+"jamiat": 63565,
+"shahr": "Leszno",
+"keshvar": "PL"
+},
+{
+"nam": "Wroclaw",
+"lon": 17.03333,
+"lat": 51.1,
+"jamiat": 672545,
+"shahr": "Wrocław",
+"keshvar": "PL"
+},
+{
+"nam": "Opole",
+"lon": 17.95,
+"lat": 50.66667,
+"jamiat": 127676,
+"shahr": "Opole",
+"keshvar": "PL"
+},
+{
+"nam": "Katowice",
+"lon": 19.01667,
+"lat": 50.26667,
+"jamiat": 286960,
+"shahr": "Katowice",
+"keshvar": "PL"
+},
+{
+"nam": "Krakow",
+"lon": 19.91667,
+"lat": 50.08333,
+"jamiat": 816614,
+"shahr": "Kraków",
+"keshvar": "PL"
+},
+{
+"nam": "Kielce",
+"lon": 20.62752,
+"lat": 50.87033,
+"jamiat": 192468,
+"shahr": "Kielce",
+"keshvar": "PL"
+},
+{
+"nam": "Radom",
+"lon": 21.14714,
+"lat": 51.40253,
+"jamiat": 226794,
+"shahr": "Radom",
+"keshvar": "PL"
+},
+{
+"nam": "Lodz",
+"lon": 19.46667,
+"lat": 51.75,
+"jamiat": 639890,
+"shahr": "Łódź",
+"keshvar": "PL"
+},
+{
+"nam": "Kutno",
+"lon": 19.36409,
+"lat": 52.23064,
+"jamiat": 48323,
+"shahr": "Kutno",
+"keshvar": "PL"
+},
+{
+"nam": "Lublin",
+"lon": 22.56667,
+"lat": 51.25,
+"jamiat": 336339,
+"shahr": "Lublin",
+"keshvar": "PL"
+},
+{
+"nam": "Rzeszow",
+"lon": 21.99901,
+"lat": 50.04132,
+"jamiat": 198317,
+"shahr": "Rzeszów",
+"keshvar": "PL"
+},
+{
+"nam": "Tarnow",
+"lon": 20.98698,
+"lat": 50.01381,
+"jamiat": 117799,
+"shahr": "Tarnów",
+"keshvar": "PL"
+},
+{
+"nam": "Lviv",
+"lon": 24.02324,
+"lat": 49.83826,
+"jamiat": 717273,
+"shahr": "Lviv",
+"keshvar": "UA"
+},
+{
+"nam": "Dnipropetrovsk",
+"lon": 34.98333,
+"lat": 48.45,
+"jamiat": 968502,
+"shahr": "Dnipro",
+"keshvar": "UA"
+},
+{
+"nam": "Kharkiv",
+"lon": 36.25,
+"lat": 50.0,
+"jamiat": 1421125,
+"shahr": "Kharkiv",
+"keshvar": "UA"
+},
+{
+"nam": "Sopron",
+"lon": 16.6,
+"lat": 47.68333,
+"jamiat": 62246,
+"shahr": "Sopron",
+"keshvar": "HU"
+},
+{
+"nam": "Gyor",
+"lon": 17.63512,
+"lat": 47.68333,
+"jamiat": 129301,
+"shahr": "Győr",
+"keshvar": "HU"
+},
+{
+"nam": "Banska Bystrica",
+"lon": 19.15,
+"lat": 48.73333,
+"jamiat": 74590,
+"shahr": "Banská Bystrica",
+"keshvar": "SK"
+},
+{
+"nam": "Zilina",
+"lon": 18.73941,
+"lat": 49.22315,
+"jamiat": 81219,
+"shahr": "Žilina",
+"keshvar": "SK"
+},
+{
+"nam": "Kosice",
+"lon": 21.25,
+"lat": 48.71667,
+"jamiat": 225044,
+"shahr": "Košice",
+"keshvar": "SK"
+},
+{
+"nam": "Kecskemet",
+"lon": 19.69128,
+"lat": 46.90618,
+"jamiat": 109847,
+"shahr": "Kecskemét",
+"keshvar": "HU"
+},
+{
+"nam": "Paks",
+"lon": 18.86667,
+"lat": 46.63333,
+"jamiat": 20638,
+"shahr": "Paks",
+"keshvar": "HU"
+},
+{
+"nam": "Kiskunhalas",
+"lon": 19.4875,
+"lat": 46.43139,
+"jamiat": 29354,
+"shahr": "Kiskunhalas",
+"keshvar": "HU"
+},
+{
+"nam": "Tompa",
+"lon": 19.54222,
+"lat": 46.21778,
+"jamiat": 100000,
+"shahr": "Subotica",
+"keshvar": "RS"
+},
+{
+"nam": "Szeged",
+"lon": 20.14824,
+"lat": 46.253,
+"jamiat": 160766,
+"shahr": "Szeged",
+"keshvar": "HU"
+},
+{
+"nam": "Szentes",
+"lon": 20.26667,
+"lat": 46.65,
+"jamiat": 27898,
+"shahr": "Szentes",
+"keshvar": "HU"
+},
+{
+"nam": "Debrecen",
+"lon": 21.63333,
+"lat": 47.53333,
+"jamiat": 202402,
+"shahr": "Debrecen",
+"keshvar": "HU"
+},
+{
+"nam": "Bors",
+"lon": 21.81667,
+"lat": 47.11667,
+"jamiat": 183105,
+"shahr": "Oradea",
+"keshvar": "RO"
+},
+{
+"nam": "Oradea",
+"lon": 21.93333,
+"lat": 47.06667,
+"jamiat": 183105,
+"shahr": "Oradea",
+"keshvar": "RO"
+},
+{
+"nam": "Arad",
+"lon": 21.31667,
+"lat": 46.18333,
+"jamiat": 169065,
+"shahr": "Arad",
+"keshvar": "RO"
+},
+{
+"nam": "Timisoara",
+"lon": 21.22722,
+"lat": 45.74944,
+"jamiat": 250849,
+"shahr": "Timişoara",
+"keshvar": "RO"
+},
+{
+"nam": "Caransebes",
+"lon": 22.21667,
+"lat": 45.41667,
+"jamiat": 27521,
+"shahr": "Caransebeş",
+"keshvar": "RO"
+},
+{
+"nam": "Balvanesti",
+"lon": 22.68028,
+"lat": 44.7975,
+"jamiat": 79865,
+"shahr": "Drobeta-Turnu Severin",
+"keshvar": "RO"
+},
+{
+"nam": "Beograd",
+"lon": 20.46513,
+"lat": 44.80401,
+"jamiat": 1273651,
+"shahr": "Belgrade",
+"keshvar": "RS"
+},
+{
+"nam": "Craiova",
+"lon": 23.8,
+"lat": 44.31667,
+"jamiat": 234140,
+"shahr": "Craiova",
+"keshvar": "RO"
+},
+{
+"nam": "Alexandria",
+"lon": 25.33333,
+"lat": 43.98333,
+"jamiat": 40390,
+"shahr": "Alexandria",
+"keshvar": "RO"
+},
+{
+"nam": "Giurgiu",
+"lon": 25.96667,
+"lat": 43.88333,
+"jamiat": 121168,
+"shahr": "Ruse",
+"keshvar": "BG"
+},
+{
+"nam": "Ploiesti",
+"lon": 26.01667,
+"lat": 44.95,
+"jamiat": 180540,
+"shahr": "Ploieşti",
+"keshvar": "RO"
+},
+{
+"nam": "Brasov",
+"lon": 25.60613,
+"lat": 45.64861,
+"jamiat": 253200,
+"shahr": "Braşov",
+"keshvar": "RO"
+},
+{
+"nam": "Bacau",
+"lon": 26.9,
+"lat": 46.56667,
+"jamiat": 136087,
+"shahr": "Bacău",
+"keshvar": "RO"
+},
+{
+"nam": "Iasi",
+"lon": 27.6,
+"lat": 47.16667,
+"jamiat": 378954,
+"shahr": "Iaşi",
+"keshvar": "RO"
+},
+{
+"nam": "Galati",
+"lon": 28.05,
+"lat": 45.45,
+"jamiat": 217851,
+"shahr": "Galaţi",
+"keshvar": "RO"
+},
+{
+"nam": "Constanta",
+"lon": 28.65,
+"lat": 44.18333,
+"jamiat": 317832,
+"shahr": "Constanţa",
+"keshvar": "RO"
+},
+{
+"nam": "Dumbravita",
+"lon": 25.43333,
+"lat": 45.76667,
+"jamiat": 253200,
+"shahr": "Braşov",
+"keshvar": "RO"
+},
+{
+"nam": "Medias",
+"lon": 24.35,
+"lat": 46.16667,
+"jamiat": 53040,
+"shahr": "Mediaş",
+"keshvar": "RO"
+},
+{
+"nam": "Cluj",
+"lon": 23.6,
+"lat": 46.76667,
+"jamiat": 286598,
+"shahr": "Cluj-Napoca",
+"keshvar": "RO"
+},
+{
+"nam": "Poieni",
+"lon": 22.9,
+"lat": 46.91667,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "RO"
+},
+{
+"nam": "Sliven",
+"lon": 26.32917,
+"lat": 42.68583,
+"jamiat": 83740,
+"shahr": "Sliven",
+"keshvar": "BG"
+},
+{
+"nam": "Plovdiv",
+"lon": 24.75,
+"lat": 42.15,
+"jamiat": 329489,
+"shahr": "Plovdiv",
+"keshvar": "BG"
+},
+{
+"nam": "Pleven",
+"lon": 24.61667,
+"lat": 43.41667,
+"jamiat": 90209,
+"shahr": "Pleven",
+"keshvar": "BG"
+},
+{
+"nam": "Petrich",
+"lon": 23.21667,
+"lat": 41.4,
+"jamiat": 30722,
+"shahr": "Petrich",
+"keshvar": "BG"
+},
+{
+"nam": "Thessaloniki",
+"lon": 22.94389,
+"lat": 40.64028,
+"jamiat": 317778,
+"shahr": "Thessaloníki",
+"keshvar": "GR"
+},
+{
+"nam": "Izmir",
+"lon": 27.13838,
+"lat": 38.41273,
+"jamiat": 2938292,
+"shahr": "İzmir",
+"keshvar": "TR"
+},
+{
+"nam": "Balikesir",
+"lon": 27.88611,
+"lat": 39.64917,
+"jamiat": 238151,
+"shahr": "Balıkesir",
+"keshvar": "TR"
+},
+{
+"nam": "Edirne",
+"lon": 26.55597,
+"lat": 41.67719,
+"jamiat": 180002,
+"shahr": "Edirne",
+"keshvar": "TR"
+},
+{
+"nam": "Svilengrad",
+"lon": 26.2,
+"lat": 41.76667,
+"jamiat": 16959,
+"shahr": "Svilengrad",
+"keshvar": "BG"
+},
+{
+"nam": "Haskovo",
+"lon": 25.56944,
+"lat": 41.94028,
+"jamiat": 64564,
+"shahr": "Haskovo",
+"keshvar": "BG"
+},
+{
+"nam": "Burgas",
+"lon": 27.46781,
+"lat": 42.50606,
+"jamiat": 210646,
+"shahr": "Burgas",
+"keshvar": "BG"
+},
+{
+"nam": "Varna",
+"lon": 27.91667,
+"lat": 43.21667,
+"jamiat": 318737,
+"shahr": "Varna",
+"keshvar": "BG"
+},
+{
+"nam": "Ceske Budejovice",
+"lon": 14.47434,
+"lat": 48.97447,
+"jamiat": 93426,
+"shahr": "České Budějovice",
+"keshvar": "CZ"
+},
+{
+"nam": "Jihlava",
+"lon": 15.59124,
+"lat": 49.3961,
+"jamiat": 50108,
+"shahr": "Jihlava",
+"keshvar": "CZ"
+},
+{
+"nam": "Brno",
+"lon": 16.60796,
+"lat": 49.19522,
+"jamiat": 379466,
+"shahr": "Brno",
+"keshvar": "CZ"
+},
+{
+"nam": "Olomouc",
+"lon": 17.25175,
+"lat": 49.59552,
+"jamiat": 99496,
+"shahr": "Olomouc",
+"keshvar": "CZ"
+},
+{
+"nam": "Hodonin",
+"lon": 17.13244,
+"lat": 48.84893,
+"jamiat": 25789,
+"shahr": "Břeclav",
+"keshvar": "CZ"
+},
+{
+"nam": "Zlin",
+"lon": 17.66667,
+"lat": 49.21667,
+"jamiat": 72973,
+"shahr": "Zlín",
+"keshvar": "CZ"
+},
+{
+"nam": "Ostrava",
+"lon": 18.28204,
+"lat": 49.83465,
+"jamiat": 279791,
+"shahr": "Ostrava",
+"keshvar": "CZ"
+},
+{
+"nam": "Bielsko",
+"lon": 19.03333,
+"lat": 49.81667,
+"jamiat": 176515,
+"shahr": "Bielsko-Biala",
+"keshvar": "PL"
+},
+{
+"nam": "Most",
+"lon": 13.63617,
+"lat": 50.50301,
+"jamiat": 63474,
+"shahr": "Most",
+"keshvar": "CZ"
+},
+{
+"nam": "Karlovy Vary",
+"lon": 12.87117,
+"lat": 50.23271,
+"jamiat": 45500,
+"shahr": "Karlovy Vary",
+"keshvar": "CZ"
+},
+{
+"nam": "Rozvadov",
+"lon": 12.55188,
+"lat": 49.66817,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "DE"
+},
+{
+"nam": "Plzen",
+"lon": 13.37759,
+"lat": 49.74747,
+"jamiat": 168733,
+"shahr": "Pilsen",
+"keshvar": "CZ"
+},
+{
+"nam": "Liberec",
+"lon": 15.05619,
+"lat": 50.76711,
+"jamiat": 102951,
+"shahr": "Liberec",
+"keshvar": "CZ"
+},
+{
+"nam": "Tatabanya",
+"lon": 18.41667,
+"lat": 47.56667,
+"jamiat": 65849,
+"shahr": "Tatabánya",
+"keshvar": "HU"
+},
+{
+"nam": "Szekesfehervar",
+"lon": 18.41034,
+"lat": 47.18995,
+"jamiat": 101600,
+"shahr": "Székesfehérvár",
+"keshvar": "HU"
+},
+{
+"nam": "Veszprem",
+"lon": 17.91149,
+"lat": 47.09327,
+"jamiat": 56927,
+"shahr": "Veszprém",
+"keshvar": "HU"
+},
+{
+"nam": "Keszthely",
+"lon": 17.25,
+"lat": 46.76667,
+"jamiat": 19652,
+"shahr": "Keszthely",
+"keshvar": "HU"
+},
+{
+"nam": "Szombathely",
+"lon": 16.62155,
+"lat": 47.23088,
+"jamiat": 78025,
+"shahr": "Szombathely",
+"keshvar": "HU"
+},
+{
+"nam": "",
+"lon": 19.286446666666667,
+"lat": 53.62983333333333,
+"jamiat": 32557,
+"shahr": "Iława",
+"keshvar": "PL"
+},
+{
+"nam": "",
+"lon": 18.71212,
+"lat": 54.222235,
+"jamiat": 487371,
+"shahr": "Gdańsk",
+"keshvar": "PL"
+},
+{
+"nam": "",
+"lon": 15.188600000000001,
+"lat": 52.47052,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "PL"
+},
+{
+"nam": "",
+"lon": 15.759845,
+"lat": 52.922805,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "PL"
+},
+{
+"nam": "Amsterdam, London",
+"lon": 12.527705000000001,
+"lat": 49.16258,
+"jamiat": 17314,
+"shahr": "Cham",
+"keshvar": "DE"
+},
+{
+"nam": "Lowicz",
+"lon": 19.94525,
+"lat": 52.10714,
+"jamiat": 49042,
+"shahr": "Skierniewice",
+"keshvar": "PL"
+},
+{
+"nam": "Ulmi",
+"lon": 25.78028,
+"lat": 44.48667,
+"jamiat": 367760,
+"shahr": "Sector 6",
+"keshvar": "RO"
+},
+{
+"nam": "Tekirdag",
+"lon": 27.50852,
+"lat": 40.97801,
+"jamiat": 122287,
+"shahr": "Tekirdağ",
+"keshvar": "TR"
+},
+{
+"nam": "Tapolca",
+"lon": 17.43333,
+"lat": 46.88333,
+"jamiat": 19652,
+"shahr": "Keszthely",
+"keshvar": "HU"
+},
+{
+"nam": "Zalaegerszeg",
+"lon": 16.84389,
+"lat": 46.84,
+"jamiat": 61898,
+"shahr": "Zalaegerszeg",
+"keshvar": "HU"
+},
+{
+"nam": "Szolnok",
+"lon": 20.2,
+"lat": 47.18333,
+"jamiat": 71285,
+"shahr": "Szolnok",
+"keshvar": "HU"
+},
+{
+"nam": "Dunaujvaros",
+"lon": 18.93333,
+"lat": 46.98333,
+"jamiat": 50084,
+"shahr": "Dunaújváros",
+"keshvar": "HU"
+},
+{
+"nam": "Hradec Kralove",
+"lon": 15.83277,
+"lat": 50.20923,
+"jamiat": 90596,
+"shahr": "Hradec Králové",
+"keshvar": "CZ"
+},
+{
+"nam": "Usti nad Labem",
+"lon": 14.03227,
+"lat": 50.6607,
+"jamiat": 90378,
+"shahr": "Ústí nad Labem",
+"keshvar": "CZ"
+},
+{
+"nam": "Cheb",
+"lon": 12.37392,
+"lat": 50.07963,
+"jamiat": 32808,
+"shahr": "Cheb",
+"keshvar": "CZ"
+},
+{
+"nam": "Praha",
+"lon": 14.42076,
+"lat": 50.08804,
+"jamiat": 1165581,
+"shahr": "Prague",
+"keshvar": "CZ"
+}
+]
+}

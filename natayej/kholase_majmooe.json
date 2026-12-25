@@ -1,0 +1,157 @@
+{
+ "nemune": 160,
+ "landa": 39,
+ "n": 8,
+ "OPP": {
+  "barname": 160,
+  "yeksan": 160,
+  "R1": {
+   "tedad": 3363,
+   "miangin": 2.12,
+   "bozorg": 14,
+   "kham": 14,
+   "nesbat": 0.4828
+  },
+  "R2": {
+   "tedad": 186599,
+   "miangin": 7.06,
+   "bozorg": 39,
+   "kham": 39,
+   "nesbat": 0.4937
+  }
+ },
+ "DEPEND": {
+  "barname": 160,
+  "yeksan": 160,
+  "R1": {
+   "tedad": 4395,
+   "miangin": 1.8,
+   "bozorg": 14,
+   "kham": 14,
+   "nesbat": 0.4828
+  },
+  "R2": {
+   "tedad": 185829,
+   "miangin": 7.02,
+   "bozorg": 39,
+   "kham": 39,
+   "nesbat": 0.4937
+  }
+ },
+ "STATIC": {
+  "barname": 160,
+  "yeksan": 160,
+  "R1": {
+   "tedad": 3860,
+   "miangin": 1.79,
+   "bozorg": 14,
+   "kham": 14,
+   "nesbat": 0.4828
+  },
+  "R2": {
+   "tedad": 184393,
+   "miangin": 7.03,
+   "bozorg": 39,
+   "kham": 39,
+   "nesbat": 0.4937
+  }
+ },
+ "LINK": {
+  "barname": 160,
+  "yeksan": 160,
+  "R1": {
+   "tedad": 3860,
+   "miangin": 1.79,
+   "bozorg": 14,
+   "kham": 15,
+   "nesbat": 0.4828
+  },
+  "R2": {
+   "tedad": 184393,
+   "miangin": 7.03,
+   "bozorg": 39,
+   "kham": 47,
+   "nesbat": 0.4937
+  }
+ },
+ "PIN": {
+  "barname": 160,
+  "yeksan": 160,
+  "R1": {
+   "tedad": 3860,
+   "miangin": 1.81,
+   "bozorg": 14,
+   "kham": 15,
+   "nesbat": 0.6667
+  },
+  "R2": {
+   "tedad": 184393,
+   "miangin": 7.1,
+   "bozorg": 39,
+   "kham": 47,
+   "nesbat": 0.6667
+  }
+ },
+ "GATE": {
+  "barname": 160,
+  "yeksan": 160,
+  "R1": {
+   "tedad": 3625,
+   "miangin": 2.17,
+   "bozorg": 14,
+   "kham": 15,
+   "nesbat": 0.6667
+  },
+  "R2": {
+   "tedad": 185612,
+   "miangin": 7.13,
+   "bozorg": 39,
+   "kham": 43,
+   "nesbat": 0.6667
+  }
+ },
+ "GREEDY": {
+  "barname": 160,
+  "yeksan": 160,
+  "R1": {
+   "tedad": 3288,
+   "miangin": 2.15,
+   "bozorg": 14,
+   "kham": 15,
+   "nesbat": 0.6667
+  },
+  "R2": {
+   "tedad": 186278,
+   "miangin": 7.13,
+   "bozorg": 39,
+   "kham": 43,
+   "nesbat": 0.6667
+  }
+ },
+ "DRSynth": {
+  "barname": 122,
+  "yeksan": 122,
+  "R1": {
+   "tedad": 1904,
+   "miangin": 2.31,
+   "bozorg": 14,
+   "kham": 15,
+   "nesbat": 0.6667
+  },
+  "R2": {
+   "tedad": 138431,
+   "miangin": 7.14,
+   "bozorg": 39,
+   "kham": 42,
+   "nesbat": 0.6667
+  }
+ },
+ "yeksan": true,
+ "kol": {
+  "barname": 1242,
+  "majmooe": 1464083,
+  "bozorg": 39,
+  "bozorg_kham": 47,
+  "nesbat": 0.6667
+ }
+}

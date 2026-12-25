@@ -1,0 +1,28 @@
+Abilene seed 1: networks 20, runs 221, flow outcomes 8840, equal to the model 8840, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 0
+Garr201201 seed 2: networks 27, runs 260, flow outcomes 10400, equal to the model 10400, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 0
+AttMpls seed 1: networks 26, runs 248, flow outcomes 9920, equal to the model 9920, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 0
+Bics seed 2: networks 25, runs 234, flow outcomes 9360, equal to the model 9360, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 0
+Janetbackbone seed 1: networks 25, runs 235, flow outcomes 9400, equal to the model 9400, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 0
+Geant2012 seed 1: networks 26, runs 263, flow outcomes 10520, equal to the model 10520, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 24
+Bellcanada seed 3: networks 24, runs 258, flow outcomes 10320, equal to the model 10320, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 0
+Surfnet seed 1: networks 25, runs 239, flow outcomes 9560, equal to the model 9560, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 20
+Dfn seed 1: networks 26, runs 261, flow outcomes 10440, equal to the model 10440, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 0
+Uninett2011 seed 2: networks 26, runs 296, flow outcomes 11840, equal to the model 11840, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 24
+Colt seed 1: networks 27, runs 267, flow outcomes 10680, equal to the model 10680, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 24
+Interoute seed 1: networks 25, runs 257, flow outcomes 10280, equal to the model 10280, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 0
+Deltacom seed 1: networks 26, runs 266, flow outcomes 10640, equal to the model 10640, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 0
+Ion seed 1: networks 25, runs 288, flow outcomes 11520, equal to the model 11520, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 72
+GtsCe seed 1: networks 27, runs 280, flow outcomes 11200, equal to the model 11200, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 61
+Cogentco seed 2: networks 27, runs 271, flow outcomes 10840, equal to the model 10840, incomplete set-ups 0, waits that hit the time limit 0, repeated session set-ups 72
+all: networks 407, runs 4144, flow outcomes 165760, equal to the model 165760, differing 0
+TLS sessions of the set-ups 53460, disrupted hybrid handshakes 1451
+DEPEND: attack runs 423, target exposed 423 of 423 | benign runs 0, target disconnected 0 of 0 | nominal runs 0
+DRSynth: attack runs 1179, target exposed 0 of 1179 | benign runs 1120, target disconnected 0 of 0 | nominal runs 112
+OPP: attack runs 450, target exposed 450 of 450 | benign runs 0, target disconnected 0 of 0 | nominal runs 0
+PIN: attack runs 0, target exposed 0 of 0 | benign runs 257, target disconnected 257 of 257 | nominal runs 0
+STATIC: attack runs 389, target exposed 389 of 389 | benign runs 0, target disconnected 0 of 0 | nominal runs 0
+LINK: attack runs 214, target exposed 214 of 214 | benign runs 0, target disconnected 0 of 0 | nominal runs 0
+DRSynth: committed flows exposed in any run 0, flows disconnected in nominal or benign runs 0
+negative test: pinned channels that refuse a classical offer 1350 of 1350, unpinned capable channels that accept it 5290 of 5290
+ClientHello bytes: hybrid [1409, 1419], classical [233]
+versions: [('OpenSSL 3.5.7 9 Jun 2026', '3.15.0b4')]

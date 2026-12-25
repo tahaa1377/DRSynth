@@ -1,0 +1,325 @@
+{
+"topoloji": "Bellcanada",
+"eslah": [
+[
+15,
+"nam_mokhalef",
+3696,
+86
+]
+],
+"gereh": [
+{
+"nam": "Washington",
+"lon": -77.03637,
+"lat": 38.89511,
+"jamiat": 689545,
+"shahr": "Washington",
+"keshvar": "US"
+},
+{
+"nam": "Atlanta",
+"lon": -84.38798,
+"lat": 33.749,
+"jamiat": 510823,
+"shahr": "Atlanta",
+"keshvar": "US"
+},
+{
+"nam": "Dallas",
+"lon": -96.80667,
+"lat": 32.78306,
+"jamiat": 1326087,
+"shahr": "Dallas",
+"keshvar": "US"
+},
+{
+"nam": "Sudbury",
+"lon": -80.99001,
+"lat": 46.49,
+"jamiat": 166004,
+"shahr": "Greater Sudbury",
+"keshvar": "CA"
+},
+{
+"nam": "Thunder Bay",
+"lon": -89.31683,
+"lat": 48.4001,
+"jamiat": 108843,
+"shahr": "Thunder Bay",
+"keshvar": "CA"
+},
+{
+"nam": "Winnipeg",
+"lon": -97.14704,
+"lat": 49.8844,
+"jamiat": 749607,
+"shahr": "Winnipeg",
+"keshvar": "CA"
+},
+{
+"nam": "Saskatoon",
+"lon": -106.63452,
+"lat": 52.11679,
+"jamiat": 266141,
+"shahr": "Saskatoon",
+"keshvar": "CA"
+},
+{
+"nam": "Regina",
+"lon": -104.6178,
+"lat": 50.45008,
+"jamiat": 226404,
+"shahr": "Regina",
+"keshvar": "CA"
+},
+{
+"nam": "Medicine Hat",
+"lon": -110.66834,
+"lat": 50.05006,
+"jamiat": 63138,
+"shahr": "Medicine Hat",
+"keshvar": "CA"
+},
+{
+"nam": "Red Deer",
+"lon": -113.802,
+"lat": 52.26682,
+"jamiat": 100844,
+"shahr": "Red Deer",
+"keshvar": "CA"
+},
+{
+"nam": "Edmonton",
+"lon": -113.46871,
+"lat": 53.55014,
+"jamiat": 1010899,
+"shahr": "Edmonton",
+"keshvar": "CA"
+},
+{
+"nam": "Grande Prairie",
+"lon": -118.80271,
+"lat": 55.16667,
+"jamiat": 70385,
+"shahr": "Grande Prairie",
+"keshvar": "CA"
+},
+{
+"nam": "Dawson Creek",
+"lon": -120.23616,
+"lat": 55.7666,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "CA"
+},
+{
+"nam": "Prince George",
+"lon": -122.75301,
+"lat": 53.9166,
+"jamiat": 78943,
+"shahr": "Prince George",
+"keshvar": "CA"
+},
+{
+"nam": "Kamloops",
+"lon": -120.3192,
+"lat": 50.66648,
+"jamiat": 104460,
+"shahr": "Kamloops",
+"keshvar": "CA"
+},
+{
+"nam": "Vernon",
+"lon": -119.27337,
+"lat": 50.26729,
+"jamiat": 40116,
+"shahr": "Vernon",
+"keshvar": "CA"
+},
+{
+"nam": "Kelowna",
+"lon": -119.48568,
+"lat": 49.88307,
+"jamiat": 144576,
+"shahr": "Kelowna",
+"keshvar": "CA"
+},
+{
+"nam": "Vancouver",
+"lon": -123.11934,
+"lat": 49.24966,
+"jamiat": 662248,
+"shahr": "Vancouver",
+"keshvar": "CA"
+},
+{
+"nam": "Seattle",
+"lon": -122.33207,
+"lat": 47.60621,
+"jamiat": 780995,
+"shahr": "Seattle",
+"keshvar": "US"
+},
+{
+"nam": "Victoria",
+"lon": -123.3693,
+"lat": 48.43294,
+"jamiat": 289625,
+"shahr": "Victoria",
+"keshvar": "CA"
+},
+{
+"nam": "San Francisco",
+"lon": -122.41942,
+"lat": 37.77493,
+"jamiat": 827526,
+"shahr": "San Francisco",
+"keshvar": "US"
+},
+{
+"nam": "Palo Alto",
+"lon": -122.14302,
+"lat": 37.44188,
+"jamiat": 997368,
+"shahr": "San Jose",
+"keshvar": "US"
+},
+{
+"nam": "Los Angeles",
+"lon": -118.24368,
+"lat": 34.05223,
+"jamiat": 3820914,
+"shahr": "Los Angeles",
+"keshvar": "US"
+},
+{
+"nam": "Chicago",
+"lon": -87.65005,
+"lat": 41.85003,
+"jamiat": 2664452,
+"shahr": "Chicago",
+"keshvar": "US"
+},
+{
+"nam": "Toronto",
+"lon": -79.4163,
+"lat": 43.70011,
+"jamiat": 2794356,
+"shahr": "Toronto",
+"keshvar": "CA"
+},
+{
+"nam": "Buffalo",
+"lon": -78.87837,
+"lat": 42.88645,
+"jamiat": 258071,
+"shahr": "Buffalo",
+"keshvar": "US"
+},
+{
+"nam": "New York",
+"lon": -74.00597,
+"lat": 40.71427,
+"jamiat": 8804190,
+"shahr": "New York City",
+"keshvar": "US"
+},
+{
+"nam": "Ottawa",
+"lon": -75.69812,
+"lat": 45.41117,
+"jamiat": 1017449,
+"shahr": "Ottawa",
+"keshvar": "CA"
+},
+{
+"nam": "Montreal",
+"lon": -73.58781,
+"lat": 45.50884,
+"jamiat": 1762949,
+"shahr": "Montréal",
+"keshvar": "CA"
+},
+{
+"nam": "Sherbrooke",
+"lon": -71.89908,
+"lat": 45.40008,
+"jamiat": 129447,
+"shahr": "Sherbrooke",
+"keshvar": "CA"
+},
+{
+"nam": "Quebec City",
+"lon": -71.21454,
+"lat": 46.81228,
+"jamiat": 531902,
+"shahr": "Québec",
+"keshvar": "CA"
+},
+{
+"nam": "Charlottetown",
+"lon": -63.12671,
+"lat": 46.23525,
+"jamiat": 38809,
+"shahr": "Charlottetown",
+"keshvar": "CA"
+},
+{
+"nam": "Moncton",
+"lon": -64.80186,
+"lat": 46.11594,
+"jamiat": 86106,
+"shahr": "Moncton",
+"keshvar": "CA"
+},
+{
+"nam": "Saint John",
+"lon": -66.06766,
+"lat": 45.27271,
+"jamiat": 71808,
+"shahr": "Saint John",
+"keshvar": "CA"
+},
+{
+"nam": "Fredericton",
+"lon": -66.66558,
+"lat": 45.94541,
+"jamiat": 63116,
+"shahr": "Fredericton",
+"keshvar": "CA"
+},
+{
+"nam": "Halifax",
+"lon": -63.57333,
+"lat": 44.646,
+"jamiat": 471559,
+"shahr": "Halifax",
+"keshvar": "CA"
+},
+{
+"nam": "Onslow",
+"lon": -63.28198,
+"lat": 45.36685,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "CA"
+},
+{
+"nam": "St John's",
+"lon": -52.70931,
+"lat": 47.56494,
+"jamiat": 110525,
+"shahr": "St. John's",
+"keshvar": "CA"
+},
+{
+"nam": "Calgary",
+"lon": -114.08529,
+"lat": 51.05011,
+"jamiat": 1306784,
+"shahr": "Calgary",
+"keshvar": "CA"
+}
+]
+}

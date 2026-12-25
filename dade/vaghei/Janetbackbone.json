@@ -1,0 +1,243 @@
+{
+"topoloji": "Janetbackbone",
+"eslah": [
+[
+19,
+"az_nam"
+]
+],
+"gereh": [
+{
+"nam": "UHIMI",
+"lon": -4.71,
+"lat": 57.12,
+"jamiat": 0,
+"shahr": "",
+"keshvar": "GB"
+},
+{
+"nam": "AbMAN",
+"lon": -2.09814,
+"lat": 57.14369,
+"jamiat": 198590,
+"shahr": "Aberdeen",
+"keshvar": "GB"
+},
+{
+"nam": "FaTMAN",
+"lon": -2.79902,
+"lat": 56.33871,
+"jamiat": 148210,
+"shahr": "Dundee",
+"keshvar": "GB"
+},
+{
+"nam": "EaStMAN",
+"lon": -3.2,
+"lat": 55.95,
+"jamiat": 514990,
+"shahr": "Edinburgh",
+"keshvar": "GB"
+},
+{
+"nam": "Clydenet",
+"lon": -4.25763,
+"lat": 55.86515,
+"jamiat": 626410,
+"shahr": "Glasgow",
+"keshvar": "GB"
+},
+{
+"nam": "NorMAN",
+"lon": -1.61396,
+"lat": 54.97328,
+"jamiat": 300125,
+"shahr": "Newcastle upon Tyne",
+"keshvar": "GB"
+},
+{
+"nam": "YHMAN",
+"lon": -0.40443,
+"lat": 54.27966,
+"jamiat": 61749,
+"shahr": "Scarborough",
+"keshvar": "GB"
+},
+{
+"nam": "NNW",
+"lon": -2.23743,
+"lat": 53.48095,
+"jamiat": 568996,
+"shahr": "Manchester",
+"keshvar": "GB"
+},
+{
+"nam": "C&NLMAN",
+"lon": -2.83333,
+"lat": 54.58333,
+"jamiat": 16700,
+"shahr": "Penrith",
+"keshvar": "GB"
+},
+{
+"nam": "NIRAN",
+"lon": -6.5,
+"lat": 54.5,
+"jamiat": 59236,
+"shahr": "Craigavon",
+"keshvar": "GB"
+},
+{
+"nam": "MidMAN",
+"lon": -1.96667,
+"lat": 52.5,
+"jamiat": 1157603,
+"shahr": "Birmingham",
+"keshvar": "GB"
+},
+{
+"nam": "WREN",
+"lon": -3.18,
+"lat": 51.48,
+"jamiat": 372089,
+"shahr": "Cardiff",
+"keshvar": "GB"
+},
+{
+"nam": "TVN",
+"lon": -0.93083,
+"lat": 51.46117,
+"jamiat": 318014,
+"shahr": "Reading",
+"keshvar": "GB"
+},
+{
+"nam": "SWERN",
+"lon": -2.35907,
+"lat": 51.37795,
+"jamiat": 479024,
+"shahr": "Bristol",
+"keshvar": "GB"
+},
+{
+"nam": "LeNSE",
+"lon": -1.40428,
+"lat": 50.90395,
+"jamiat": 269781,
+"shahr": "Southampton",
+"keshvar": "GB"
+},
+{
+"nam": "Kentish MAN",
+"lon": 0.54863,
+"lat": 51.38914,
+"jamiat": 295310,
+"shahr": "Southend-on-Sea",
+"keshvar": "GB"
+},
+{
+"nam": "LMN",
+"lon": -0.12574,
+"lat": 51.50853,
+"jamiat": 8961989,
+"shahr": "London",
+"keshvar": "GB"
+},
+{
+"nam": "EastNet",
+"lon": 0.11667,
+"lat": 52.2,
+"jamiat": 145674,
+"shahr": "Cambridge",
+"keshvar": "GB"
+},
+{
+"nam": "EMMAN",
+"lon": -1.32806,
+"lat": 52.83111,
+"jamiat": 323632,
+"shahr": "Nottingham",
+"keshvar": "GB"
+},
+{
+"nam": "Dublin",
+"lon": -6.24889,
+"lat": 53.33306,
+"jamiat": 1024027,
+"shahr": "Dublin",
+"keshvar": "IE"
+},
+{
+"nam": "Glasgow",
+"lon": -4.25763,
+"lat": 55.86515,
+"jamiat": 626410,
+"shahr": "Glasgow",
+"keshvar": "GB"
+},
+{
+"nam": "Warrington",
+"lon": -2.58024,
+"lat": 53.39254,
+"jamiat": 568996,
+"shahr": "Manchester",
+"keshvar": "GB"
+},
+{
+"nam": "Leeds",
+"lon": -1.54785,
+"lat": 53.79648,
+"jamiat": 536280,
+"shahr": "Leeds",
+"keshvar": "GB"
+},
+{
+"nam": "Reading",
+"lon": -0.97113,
+"lat": 51.45625,
+"jamiat": 318014,
+"shahr": "Reading",
+"keshvar": "GB"
+},
+{
+"nam": "Bristol",
+"lon": -2.58333,
+"lat": 51.45,
+"jamiat": 479024,
+"shahr": "Bristol",
+"keshvar": "GB"
+},
+{
+"nam": "London",
+"lon": -0.12574,
+"lat": 51.50853,
+"jamiat": 8961989,
+"shahr": "London",
+"keshvar": "GB"
+},
+{
+"nam": "Telecity",
+"lon": -0.12574,
+"lat": 51.50853,
+"jamiat": 8961989,
+"shahr": "London",
+"keshvar": "GB"
+},
+{
+"nam": "Telehouse",
+"lon": -0.12574,
+"lat": 51.50853,
+"jamiat": 8961989,
+"shahr": "London",
+"keshvar": "GB"
+},
+{
+"nam": "Sco-locate",
+"lon": -3.2,
+"lat": 55.95,
+"jamiat": 514990,
+"shahr": "Edinburgh",
+"keshvar": "GB"
+}
+]
+}

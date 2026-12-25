@@ -1,0 +1,11 @@
+instances 160, feasible 141, equal to the second engine 160, plans without violation 141, infeasible with core and verified repair 19
+time mean 1.80 s, longest 18.17 s, iterations up to 106, scenarios up to 201
+exposed links 78.3 %, exposed control channels 87.9 %, fragile channels 73, legacy 3.8 %
+OPP: exposed 98.2 [95.8, 99.8], outage 0.06, missed 0.0, correct 0 of 141, verifiers agree 160, other violations 0
+DEPEND: exposed 95.6 [92.7, 97.6], outage 4.92, missed 0.0, correct 0 of 141, verifiers agree 160, other violations 0
+STATIC: exposed 87.2 [83.8, 90.3], outage 5.60, missed 0.0, correct 0 of 141, verifiers agree 160, other violations 0
+LINK: exposed 81.3 [76.5, 85.7], outage 5.60, missed 0.0, correct 0 of 141, verifiers agree 160, other violations 0
+PIN: exposed 0.0 [0.0, 0.0], outage 5.63, missed 0.0, correct 0 of 141, verifiers agree 160, other violations 0
+GATE: exposed 0.0 [0.0, 0.0], outage 0.11, missed 2.9, correct 93 of 141, verifiers agree 160, other violations 0
+GREEDY: exposed 0.0 [0.0, 0.0], outage 0.20, missed 0.0, correct 133 of 141, verifiers agree 160, other violations 0
+portfolio of all seven strategies correct on 133 of 141
